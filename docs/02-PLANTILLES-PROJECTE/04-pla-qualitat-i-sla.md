@@ -4,7 +4,7 @@
 
 | Codi | Indicador (KPI) | Objectiu / Llindar SLA | Instrument de mesura | Freqüència de revisió |
 | :--- | :--- | :--- | :--- | :--- |
-| **KPI-01** | Disponibilitat dels serveis crítics (AD, DNS, Xarxa Core, Tallafocs) | ≥ 99,5 % mensual | Zabbix 8.0 LTS (checks ICMP/TCP/Agent) | Setmanal / Mensual |
+| **KPI-01** | Disponibilitat dels serveis crítics (AD, DNS, Xarxa Core, Tallafocs) | ≥ 99,5 % mensual | Zabbix, versió LTS del laboratori (checks ICMP/TCP/Agent) | Setmanal / Mensual |
 | **KPI-02** | Temps màxim de recuperació davant fallada greu (RTO) | ≤ 2 hores | Proves de restauració Proxmox / Backup | Trimestral |
 | **KPI-03** | Pèrdua màxima tolerable de dades (RPO) | ≤ 24 hores (còpia diària) | Logs de tasques de còpia de seguretat | Diària |
 | **KPI-04** | Temps de primera resposta davant incidència Crítica (P1) | ≤ 30 minuts | Sistema de tiquets / Registre d'incidències | Per incident |

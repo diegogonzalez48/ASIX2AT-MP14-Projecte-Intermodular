@@ -1,48 +1,30 @@
 # 🚀 MP14 (0379) · Projecte Intermodular d'Administració de Sistemes Informàtics en Xarxa
 
-**Cicle Formatiu:** CFGS Administració de Sistemes Informàtics en Xarxa (ASIX · Perfil Ciberseguretat)  
-**Centre:** Institut Nicolau Copèrnic (Terrassa) · **Grup:** ASIX2AT  
-**Càrrega horària:** 198 hores (6 hores/setmana) · **Equivalència:** 5 crèdits ECTS  
+**CFGS ASIX · Perfil Ciberseguretat** · Institut Nicolau Copèrnic (Terrassa) · Grup ASIX2AT · Curs 2026–2027
+**198 hores** (6 h/setmana × 33 setmanes) · 5 crèdits ECTS
 
----
+📖 **Web del mòdul:** https://diegogonzalez48.github.io/ASIX2AT-MP14-Projecte-Intermodular/
 
-## 🎯 Per què aquest mòdul defineix el teu perfil professional?
+Guia metodològica, calendari de fites, plantilles, rúbriques i sistema de qualificació del Projecte Intermodular (RA1–RA4), integrat a l'ABP sincronitzat de 2n d'ASIX (0370, 0374, 0375, C037, C038).
 
-A la resta de mòduls demostres que saps configurar un tallafocs, aixecar un Active Directory, desplegar serveis en contenidors o auditar una xarxa. **Al Projecte Intermodular (0379) demostres que saps fer enginyeria de sistemes de principi a fi**: detectar una necessitat real d'empresa, dissenyar una arquitectura viable tècnicament i econòmicament, planificar-ne el desplegament amb seguretat, definir-ne el control de qualitat i defensar-la davant d'un tribunal tècnic.
+## Estructura
 
-Aquest projecte és la teva **carta de presentació professional** davant d'empreses i processos de selecció. Un projecte ben documentat, rigorós i desplegat sobre infraestructura real val més que deu exàmens teòrics.
+| Carpeta | Contingut |
+| :--- | :--- |
+| `docs/01-GUIA-METODOLOGICA/` | Fases, calendari i entregables; estil de redacció, APA 7, anglès i ús d'IA; guia de defensa oral |
+| `docs/02-PLANTILLES-PROJECTE/` | Avantprojecte, memòria tècnica, pressupost i finançament, pla d'execució i PRL, pla de qualitat i SLA, manuals |
+| `docs/03-AVALUACIO-I-RUBRIQUES/` | Qualificació, rúbriques de la memòria, de la defensa i del seguiment individual, checklist final |
+| `docs/04-RECURSOS-I-EXEMPLES/` | Materials oficials, guies d'estil, ciberseguretat i normativa, repositoris de referència |
 
----
+## Construir el web en local
 
-## 🏗️ Connexió amb l'ABP Sincronitzat de 2n d'ASIX
+```bash
+pip install -r requirements.txt
+mkdocs serve
+```
 
-El projecte no és un document teòric aïllat: s'alimenta i dona sentit a tota l'arquitectura que desplegues al laboratori de 2n curs:
-- **`0370` · Planificació i administració de xarxes (MP07):** Disseny lògic/físic, VLANs, encaminament, WiFi corporativa i seguretat perimetral.
-- **`0374` · Administració de sistemes operatius (MP06):** Virtualització (Proxmox VE), serveis de directori, interoperabilitat híbrida i automatització.
-- **`0375` · Serveis de xarxa i Internet (MP08):** Serveis centrals d'infraestructura, resolució de noms, serveis web, missatgeria i transferència.
-- **`C037` i `C038` · Perfil de Ciberseguretat:** Bastionat defensiu (*hardening*), monitoratge, auditoria de vulnerabilitats i anàlisi d'incidents.
+Cada *push* a `main` construeix el web amb `mkdocs build --strict` i el publica a GitHub Pages.
 
----
+## Llicència
 
-## 📋 Resultats d'Aprenentatge (RA) i Estructura del Projecte
-
-D'acord amb el desplegament curricular vigent del Mòdul Professional de Projecte Intermodular (198 h), l'avaluació es fonamenta en **4 grans Resultats d'Aprenentatge (RA1 a RA4)** vinculats a l'execució tècnica real al taller:
-
-| Fase / RA | Competència principal | Entregable clau del projecte |
-| :--- | :--- | :--- |
-| **RA1 · Anàlisi del sector i necessitats** | Classificar l'empresa, detectar necessitats TIC/ciberseguretat, analitzar viabilitat legal/fiscal/subvencions i definir l'abast (`CA 1.1 – 1.9`). | **Capítol 1:** Estudi de mercat, caracterització de l'organització, marc normatiu i guió de treball. |
-| **RA2 · Disseny de la solució** | Realitzar l'estudi de viabilitat tècnica, fixar objectius, descompondre fases, calcular el pressupost i definir el finançament (`CA 2.1 – 2.9`). | **Capítol 2:** Arquitectura tècnica proposada, diagrama de xarxa/sistemes, estudi econòmic i pla de finançament. |
-| **RA3 · Planificació de l'execució** | Seqüenciar tasques (Gantt), assignar recursos i temps, gestionar permisos, establir procediments i definir el Pla de Prevenció de Riscos (`CA 3.1 – 3.8`). | **Capítol 3:** Pla d'intervenció, cronograma, procediments operatius estàndard (SOP) i estudi de PRL. |
-| **RA4 · Seguiment, control i qualitat** | Definir KPIs/SLAs, protocols de registre i resolució d'incidències, control de canvis, enquestes de satisfacció i plec de condicions (`CA 4.1 – 4.7`). | **Capítol 4:** Pla de garantia de qualitat, gestió d'incidències/canvis i avaluació del servei. |
-| **Bloc Tècnic · Execució i Operació** | Implantació real al laboratori (sincronitzada amb 0370/0374/0375/C037/C038), verificació de serveis, guia d'administrador i guia d'usuari. | **Annexos Tècnics:** Evidències de desplegament, manual d'administració i manual d'usuari final. |
-
----
-
-## 🗂️ Navegació pel Repositori
-
-📖 **Web publicada:** https://diegogonzalez48.github.io/ASIX2AT-MP14-Projecte-Intermodular/
-
-- 📁 **`01-GUIA-METODOLOGICA/`**: Fases del curs, normes de redacció tècnica, citació APA 7a edició i guia de defensa oral.
-- 📁 **`02-PLANTILLES-PROJECTE/`**: Plantilles estructurades per a l'avantprojecte, la memòria completa (`RA1–RA4`), el pressupost, el pla d'execució i PRL, el pla de qualitat/SLA i els manuals tècnics.
-- 📁 **`03-AVALUACIO-I-RUBRIQUES/`**: Rúbriques detallades de la memòria escrita, de l'exposició oral i llista de verificació final (*checklist*).
-- 📁 **`04-RECURSOS-I-EXEMPLES/`**: Enllaços als materials oficials de l'IOC (FOL/EIE), repositoris universitaris de TFG/TFM (UAB/UPC) i guies d'estil.
+[CC BY-SA 4.0](LICENSE) · Diego González

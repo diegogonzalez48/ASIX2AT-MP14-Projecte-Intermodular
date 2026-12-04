@@ -9,5 +9,8 @@ Revisa tots aquests punts abans d'exportar la versió definitiva en PDF:
 - [ ] **Prevenció de Riscos Laborals:** S'han identificat els riscos específics de la implantació TIC i les mesures preventives/EPIs corresponents.
 - [ ] **Qualitat i SLA:** Hi ha indicadors mesurables (KPIs) i un procediment clar per gestionar incidències i canvis.
 - [ ] **Citació APA 7a edició:** Totes les fonts externes citades al text apareixen a la bibliografia final amb el format correcte.
+- [ ] **Anglès:** L'*abstract* en anglès és correcte i la comparativa d'alternatives cita documentació tècnica original en anglès.
+- [ ] **Sostenibilitat:** S'ha estimat el consum elèctric de la solució i s'han justificat les mesures d'eficiència i la gestió de residus.
+- [ ] **Ús d'IA declarat:** Si s'han fet servir eines d'IA, l'apartat de metodologia explica per a què i com s'ha validat el resultat.
 - [ ] **Revisió lingüística:** S'ha passat el corrector ortogràfic i s'ha revisat que no quedin marques d'esborrany ni textos sense traduir.
 - [ ] **Manuals adjunts:** S'inclouen el Manual d'Administrador i la Guia d'Usuari Final als annexos.

@@ -2,14 +2,14 @@
 
 ## Portada i Dades del Projecte
 - Títol del projecte, autor/a, cicle formatiu (`CFGS ASIX · Perfil Ciberseguretat`), centre (`Institut Nicolau Copèrnic`), curs acadèmic i data.
-- Resum executiu (Abstract) i paraules clau.
+- Resum executiu en català i **Abstract en anglès** (200–300 paraules cadascun) i paraules clau / *keywords* (`CA 2.10 (*)`).
 - Índex general, índex de taules i índex de figures.
 
 ---
 
 ## Capítol 1 · Anàlisi del Sector i Necessitats de l'Organització (`RA1`)
 - **1.1. Classificació i caracterització de l'empresa client** (`CA 1.1`, `CA 1.2`): Sector, activitat, organigrama i fluxos d'informació departamentals.
-- **1.2. Anàlisi de necessitats i oportunitats tecnològiques** (`CA 1.3`, `CA 1.4`): Diagnòstic de la situació inicial, anàlisi DAFO i detecció de punts crítics de negoci i ciberseguretat.
+- **1.2. Anàlisi de necessitats i oportunitats tecnològiques** (`CA 1.3`, `CA 1.4`): Diagnòstic de la situació inicial, anàlisi DAFO, detecció de punts crítics de negoci i ciberseguretat, i valoració de l'oportunitat de negoci amb una proposta de valor o un model *Lean Canvas* del servei.
 - **1.3. Definició i abast del projecte** (`CA 1.5`, `CA 1.6`): Justificació del tipus de projecte escollit, objectius generals/específics i delimitació de l'abast.
 - **1.4. Marc normatiu, fiscal, laboral i subvencions** (`CA 1.7`, `CA 1.8`): Compliment legal (RGPD, ENS, LSSI, seguretat industrial/PRL) i estudi d'ajuts o bonificacions aplicables.
 - **1.5. Guió metodològic de treball** (`CA 1.9`): Metodologia de gestió del projecte i estructura documental.
@@ -28,6 +28,8 @@
   - Llistat detallat de maquinari, programari/llicències i costos d'enginyeria/mà d'obra.
 - **2.5. Pla de finançament i anàlisi de rendibilitat** (`CA 2.7`): Fonts de finançament, amortització i retorn de la inversió (ROI / estalvi operatiu).
 - **2.6. Documentació de disseny i criteris de qualitat** (`CA 2.8`, `CA 2.9`): Plànols de xarxa, esquemes lògics i estàndards aplicats.
+- **2.7. Sostenibilitat i impacte ambiental de la solució** (`CA 2.2`, `CA 2.9`): Consum elèctric estimat de la solució (servidors, xarxa, SAI) i comparativa amb l'alternativa descartada, mesures d'eficiència (virtualització i consolidació, apagada programada, maquinari reacondicionat), cicle de vida i gestió de residus RAEE, i ODS relacionats.
+- **2.8. Fonts tècniques en anglès** (`CA 2.10 (*)`): La comparativa d'alternatives es basa en documentació oficial dels fabricants, RFC o guies internacionals, citades en APA 7.
 
 ---
 
