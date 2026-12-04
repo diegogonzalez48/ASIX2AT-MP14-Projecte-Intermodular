@@ -38,4 +38,8 @@ El mòdul té una durada total de **198 hores (6 hores setmanals × 33 setmanes)
 - **Objectiu:** Consolidar la memòria definitiva amb els annexos d'implantació real al taller (manual d'administrador, guia d'usuari i evidències de funcionament: registres de monitoratge, tiquets i RFC reals) i defensar el projecte davant el tribunal docent.
 - **Entregable:** Memòria definitiva en format PDF + Presentació visual + Defensa oral (15 minuts + 5 minuts de preguntes tècniques).
 
+## Premis i concursos (opcional)
+
+Els equips que ho vulguin poden presentar el projecte a concursos externs, com els Premis Noves i Nous Professionals de Terrassa (termini habitual al maig). La versió per al concurs es prepara a les setmanes 31–32, a partir de la memòria definitiva. Vegeu [Premis i concursos](../04-RECURSOS-I-EXEMPLES/premis-i-concursos.md) i la [guia de documentació per a premis](04-documentacio-per-a-premis.md).
+
 La qualificació de cada lliurament i del mòdul es descriu a [Avaluació i qualificació](../03-AVALUACIO-I-RUBRIQUES/qualificacio.md).

@@ -43,6 +43,7 @@ D'acord amb el desplegament curricular vigent del Mòdul Professional de Project
 - 📁 **[Guia metodològica](01-GUIA-METODOLOGICA/01-fases-i-entregables.md)**: Fases del curs, normes de redacció tècnica, citació APA 7a edició i guia de defensa oral.
 - 📁 **[Plantilles del projecte](02-PLANTILLES-PROJECTE/00-avantprojecte-proposta.md)**: Plantilles estructurades per a l'avantprojecte, la memòria completa (`RA1–RA4`), el pressupost, el pla d'execució i PRL, el pla de qualitat/SLA i els manuals tècnics.
 - 📁 **[Avaluació i rúbriques](03-AVALUACIO-I-RUBRIQUES/rubrica-memoria-tecnica.md)**: Sistema de qualificació, rúbriques de la memòria, de la defensa i del seguiment individual, i llista de verificació final (*checklist*).
+- 🏆 **[Premis i concursos](04-RECURSOS-I-EXEMPLES/premis-i-concursos.md)**: on presentar el projecte (Premis Noves i Nous Professionals de Terrassa, Premi UPC, Premi Argó), Premis DonaTIC per a alumnes, i competicions tècniques (Ciberhack, CatSkills, CTF), amb una [guia per adaptar-hi la documentació](01-GUIA-METODOLOGICA/04-documentacio-per-a-premis.md).
 - 📁 **[Recursos i bibliografia](04-RECURSOS-I-EXEMPLES/enllacos-oficials.md)**: Enllaços als materials oficials de l'IOC (FOL/EIE), repositoris universitaris de TFG/TFM (UAB/UPC) i guies d'estil.
 
 ---

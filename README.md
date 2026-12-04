@@ -11,10 +11,10 @@ Guia metodològica, calendari de fites, plantilles, rúbriques i sistema de qual
 
 | Carpeta | Contingut |
 | :--- | :--- |
-| `docs/01-GUIA-METODOLOGICA/` | Fases, calendari i entregables; estil de redacció, APA 7, anglès i ús d'IA; guia de defensa oral |
+| `docs/01-GUIA-METODOLOGICA/` | Fases, calendari i entregables; estil de redacció, APA 7, anglès i ús d'IA; guia de defensa oral; documentació per a premis |
 | `docs/02-PLANTILLES-PROJECTE/` | Avantprojecte, memòria tècnica, pressupost i finançament, pla d'execució i PRL, pla de qualitat i SLA, manuals |
 | `docs/03-AVALUACIO-I-RUBRIQUES/` | Qualificació, rúbriques de la memòria, de la defensa i del seguiment individual, checklist final |
-| `docs/04-RECURSOS-I-EXEMPLES/` | Materials oficials, guies d'estil, ciberseguretat i normativa, repositoris de referència |
+| `docs/04-RECURSOS-I-EXEMPLES/` | Materials oficials, guies d'estil, ciberseguretat i normativa, repositoris de referència, premis i concursos |
 
 ## Construir el web en local
 

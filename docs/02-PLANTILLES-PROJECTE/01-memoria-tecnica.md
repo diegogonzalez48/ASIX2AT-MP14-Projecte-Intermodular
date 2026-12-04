@@ -1,5 +1,8 @@
 # 📘 Estructura Completa de la Memòria Tècnica (`RA1 – RA4` + Annexos)
 
+!!! tip "Presentar-se a premis"
+    Aquesta estructura ja cobreix els criteris dels concursos de projectes. Per fer-ne la versió de 60 pàgines, seguiu la [guia de documentació per a premis](../01-GUIA-METODOLOGICA/04-documentacio-per-a-premis.md).
+
 ## Portada i Dades del Projecte
 - Títol del projecte, autor/a, cicle formatiu (`CFGS ASIX · Perfil Ciberseguretat`), centre (`Institut Nicolau Copèrnic`), curs acadèmic i data.
 - Resum executiu en català i **Abstract en anglès** (200–300 paraules cadascun) i paraules clau / *keywords* (`CA 2.10 (*)`).
@@ -13,6 +16,8 @@
 - **1.3. Definició i abast del projecte** (`CA 1.5`, `CA 1.6`): Justificació del tipus de projecte escollit, objectius generals/específics i delimitació de l'abast.
 - **1.4. Marc normatiu, fiscal, laboral i subvencions** (`CA 1.7`, `CA 1.8`): Compliment legal (RGPD, ENS, LSSI, seguretat industrial/PRL) i estudi d'ajuts o bonificacions aplicables.
 - **1.5. Guió metodològic de treball** (`CA 1.9`): Metodologia de gestió del projecte i estructura documental.
+- **1.6. Model de negoci i estratègia comercial** (`CA 1.4`, `CA 1.7`): Proposta de valor validada amb clients potencials (entrevistes o enquesta), segment de clients, competència, preus, canals de promoció, forma jurídica de l'empresa que ofereix el servei i escalabilitat (com es replica en altres pimes).
+- **1.7. Responsabilitat social empresarial** (`CA 1.7`): Condicions laborals i tipus de contractació, pla d'igualtat i llenguatge no sexista, teletreball i conciliació, i possible contractació de col·lectius amb poca ocupabilitat o cooperació amb entitats d'economia social del territori.
 
 ---
 
@@ -28,7 +33,7 @@
   - Llistat detallat de maquinari, programari/llicències i costos d'enginyeria/mà d'obra.
 - **2.5. Pla de finançament i anàlisi de rendibilitat** (`CA 2.7`): Fonts de finançament, amortització i retorn de la inversió (ROI / estalvi operatiu).
 - **2.6. Documentació de disseny i criteris de qualitat** (`CA 2.8`, `CA 2.9`): Plànols de xarxa, esquemes lògics i estàndards aplicats.
-- **2.7. Sostenibilitat i impacte ambiental de la solució** (`CA 2.2`, `CA 2.9`): Consum elèctric estimat de la solució (servidors, xarxa, SAI) i comparativa amb l'alternativa descartada, mesures d'eficiència (virtualització i consolidació, apagada programada, maquinari reacondicionat), cicle de vida i gestió de residus RAEE, i ODS relacionats.
+- **2.7. Sostenibilitat i impacte ambiental de la solució** (`CA 2.2`, `CA 2.9`): Consum elèctric estimat de la solució (servidors, xarxa, SAI) i comparativa amb l'alternativa descartada, mesures d'eficiència (virtualització i consolidació, apagada programada, maquinari reacondicionat), cicle de vida i gestió de residus RAEE, ODS relacionats i, si és possible, una estimació de la petjada de carboni (per exemple, amb la calculadora de CO₂ de la Cecot).
 - **2.8. Fonts tècniques en anglès** (`CA 2.10 (*)`): La comparativa d'alternatives es basa en documentació oficial dels fabricants, RFC o guies internacionals, citades en APA 7.
 
 ---
