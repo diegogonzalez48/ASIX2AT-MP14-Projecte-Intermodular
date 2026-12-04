@@ -1,7 +1,9 @@
 # 📘 Estructura Completa de la Memòria Tècnica (`RA1 – RA4` + Annexos)
 
-!!! tip "Presentar-se a premis"
-    Aquesta estructura ja cobreix els criteris dels concursos de projectes. Per fer-ne la versió de 60 pàgines, seguiu la [guia de documentació per a premis](../01-GUIA-METODOLOGICA/04-documentacio-per-a-premis.md).
+!!! tip "Format i premis"
+    **Format de la memòria:** Arial 11, interlineat 1,5, marges de 2,5 cm i pàgines numerades. És el format que demanen els premis, i així no cal tornar-la a maquetar.
+
+    Aquesta estructura cobreix els criteris dels concursos de projectes (Terrassa, Premi UPC, Premi Argó). Per fer-ne la versió de 60 pàgines o la versió anònima, seguiu la [guia de documentació per a premis](../01-GUIA-METODOLOGICA/04-documentacio-per-a-premis.md).
 
 ## Portada i Dades del Projecte
 - Títol del projecte, autor/a, cicle formatiu (`CFGS ASIX · Perfil Ciberseguretat`), centre (`Institut Nicolau Copèrnic`), curs acadèmic i data.
@@ -12,12 +14,13 @@
 
 ## Capítol 1 · Anàlisi del Sector i Necessitats de l'Organització (`RA1`)
 - **1.1. Classificació i caracterització de l'empresa client** (`CA 1.1`, `CA 1.2`): Sector, activitat, organigrama i fluxos d'informació departamentals.
-- **1.2. Anàlisi de necessitats i oportunitats tecnològiques** (`CA 1.3`, `CA 1.4`): Diagnòstic de la situació inicial, anàlisi DAFO, detecció de punts crítics de negoci i ciberseguretat, i valoració de l'oportunitat de negoci amb una proposta de valor o un model *Lean Canvas* del servei.
+- **1.2. Anàlisi de necessitats i oportunitats tecnològiques** (`CA 1.3`, `CA 1.4`): Diagnòstic de la situació inicial a partir de l'estudi de mercat (entrevistes i enquesta, [plantilla](06-estudi-de-mercat.md)), anàlisi DAFO, detecció de punts crítics de negoci i ciberseguretat, i valoració de l'oportunitat de negoci amb una proposta de valor o un model *Lean Canvas* del servei.
 - **1.3. Definició i abast del projecte** (`CA 1.5`, `CA 1.6`): Justificació del tipus de projecte escollit, objectius generals/específics i delimitació de l'abast.
 - **1.4. Marc normatiu, fiscal, laboral i subvencions** (`CA 1.7`, `CA 1.8`): Compliment legal (RGPD, ENS, LSSI, seguretat industrial/PRL) i estudi d'ajuts o bonificacions aplicables.
 - **1.5. Guió metodològic de treball** (`CA 1.9`): Metodologia de gestió del projecte i estructura documental.
 - **1.6. Model de negoci i estratègia comercial** (`CA 1.4`, `CA 1.7`): Proposta de valor validada amb clients potencials (entrevistes o enquesta), segment de clients, competència, preus, canals de promoció, forma jurídica de l'empresa que ofereix el servei i escalabilitat (com es replica en altres pimes).
 - **1.7. Responsabilitat social empresarial** (`CA 1.7`): Condicions laborals i tipus de contractació, pla d'igualtat i llenguatge no sexista, teletreball i conciliació, i possible contractació de col·lectius amb poca ocupabilitat o cooperació amb entitats d'economia social del territori.
+- **1.8. Equip, interdisciplinarietat i col·laboracions** (`CA 1.9`): Rols de l'equip, mòduls i cicles que hi intervenen (p. ex. DAM, DAW, Administració i finances) i empreses o entitats que han col·laborat (entrevistes, validació o lliurament).
 
 ---
 
@@ -33,7 +36,11 @@
   - Llistat detallat de maquinari, programari/llicències i costos d'enginyeria/mà d'obra.
 - **2.5. Pla de finançament i anàlisi de rendibilitat** (`CA 2.7`): Fonts de finançament, amortització i retorn de la inversió (ROI / estalvi operatiu).
 - **2.6. Documentació de disseny i criteris de qualitat** (`CA 2.8`, `CA 2.9`): Plànols de xarxa, esquemes lògics i estàndards aplicats.
-- **2.7. Sostenibilitat i impacte ambiental de la solució** (`CA 2.2`, `CA 2.9`): Consum elèctric estimat de la solució (servidors, xarxa, SAI) i comparativa amb l'alternativa descartada, mesures d'eficiència (virtualització i consolidació, apagada programada, maquinari reacondicionat), cicle de vida i gestió de residus RAEE, ODS relacionats i, si és possible, una estimació de la petjada de carboni (per exemple, amb la calculadora de CO₂ de la Cecot).
+- **2.7. Sostenibilitat de la solució: ambiental, social i ètica** (`CA 2.2`, `CA 2.9`):
+    - **Ambiental:** consum elèctric estimat (servidors, xarxa, SAI) i comparativa amb l'alternativa descartada; mesures d'eficiència (virtualització i consolidació, apagada programada, maquinari reacondicionat); cicle de vida i gestió de residus RAEE; petjada de carboni si és possible (p. ex. calculadora de CO₂ de la Cecot).
+    - **Social i ètica:** protecció de la privadesa i de les dades personals, accessibilitat per a totes les persones usuàries, bretxa digital, dependència de proveïdors (*vendor lock-in*) i ús responsable de la monitorització i dels registres dels treballadors.
+    - **Llarg termini:** vida útil prevista, escalabilitat, mantenibilitat i què passa amb la solució d'aquí a 5–10 anys.
+    - **Visió integrada:** com es relacionen les tres dimensions i quins ODS se'n beneficien. El Premi UPC valora explícitament aquests quatre punts.
 - **2.8. Fonts tècniques en anglès** (`CA 2.10 (*)`): La comparativa d'alternatives es basa en documentació oficial dels fabricants, RFC o guies internacionals, citades en APA 7.
 
 ---
@@ -57,6 +64,14 @@
 
 ---
 
+## Capítol 5 · Conclusions
+- **5.1. Grau d'assoliment dels objectius:** taula amb cada objectiu de l'apartat 1.3, l'evidència que en demostra l'assoliment (prova, KPI, captura, annex) i l'estat (assolit, parcial o no assolit).
+- **5.2. Valoració crítica i limitacions:** què ha funcionat, què no, quines desviacions hi ha hagut respecte al pla (temps, costos, abast) i per què.
+- **5.3. Línies de futur:** millores i ampliacions possibles, i com es podria escalar o comercialitzar la solució.
+- **5.4. Aprenentatges de l'equip** (opcional): competències adquirides i què es faria diferent.
+
+---
+
 ## Bibliografia (Format APA 7a edició)
 - Llistat ordenat alfabèticament de totes les fonts citades.
 
@@ -66,3 +81,6 @@
 - **Annex A:** Manual d'implantació i configuració (evidències del desplegament real al taller).
 - **Annex B:** Manual d'administració i manteniment del sistema.
 - **Annex C:** Guia ràpida per a l'usuari final.
+- **Annex D:** Estudi de mercat: registre d'entrevistes i resultats de l'enquesta, sense dades personals ([plantilla](06-estudi-de-mercat.md)).
+- **Annex E** *(opcional, per a premis)*: Pla d'empresa autònom, segons el guió de les bases ([com fer-lo](../01-GUIA-METODOLOGICA/04-documentacio-per-a-premis.md#3-del-guio-del-pla-dempresa-de-les-bases-a-la-memoria)).
+- **Annex F** *(opcional)*: Vídeo de presentació de 2–3 minuts (enllaç o fitxer).

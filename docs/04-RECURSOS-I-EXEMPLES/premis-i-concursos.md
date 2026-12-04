@@ -9,8 +9,9 @@ El Projecte Intermodular es pot presentar a concursos externs. Participar-hi **n
 | Concurs | Tipus | Encaix amb ASIX | Què es presenta | Quan (referència) |
 | :--- | :--- | :---: | :--- | :--- |
 | **Premis Noves i Nous Professionals** (Terrassa) | Projecte | ⭐⭐⭐ | Memòria de fins a 60 pàgines + pla d'empresa | Presentació al maig · Premis al juny |
-| **Premi UPC** (projectes de CFGS) | Projecte | ⭐⭐ | Projecte de cicle (consulteu-ne les bases) | Primavera |
-| **Premi Argó** (UAB) | Projecte | ⭐⭐ | Projecte de cicle (consulteu-ne les bases) | Primavera |
+| **Premi UPC** (projectes de CFGS) | Projecte | ⭐⭐ | PDF del projecte amb criteris de sostenibilitat (i vídeo opcional) | Fins al 21 de maig de 2027 |
+| **Premi Argó** (UAB) | Projecte | ⭐⭐ | Projecte **anònim**, qualificat amb excel·lent (60 pàgines recomanades) | Juny (referència 2026: 10 de juny) |
+| **Premis Recerca Jove (PRJ)** (Generalitat) | Treball de recerca | ⭐ | Treball del curs (alumnat de 14 a 23 anys) | Juliol – setembre, després del curs |
 | **Ciberhack** (Agència de Ciberseguretat de Catalunya i ENTI-UB) | Hackató | ⭐⭐⭐ | Participació presencial en equip | Anual |
 | **CatSkills → SpainSkills → EuroSkills / WorldSkills** · especialitats 39 *Suport de xarxes*, 53 *Cloud Computing* i 54 *Ciberseguretat* | Competició tècnica | ⭐⭐⭐ | Proves pràctiques | CatSkills: març de 2027 (Lleida) |
 | **CTF de ciberseguretat** (INCIBE, universitats, ECSC) | Competició tècnica | ⭐⭐ | Reptes de seguretat en equip | Durant el curs |
@@ -23,9 +24,10 @@ El Projecte Intermodular es pot presentar a concursos externs. Participar-hi **n
 | Durant el curs | CTF de ciberseguretat (INCIBE, universitats) |
 | **Març de 2027** | **CatSkills** a Lleida (Palau de Vidre) |
 | Març – abril | Candidatures als **Premis DonaTIC** (referència 2026: fins al 29 d'abril) |
-| Primavera | **Premi UPC** i **Premi Argó** (consulteu-ne les bases) |
 | **Maig** | Presentació als **Premis Noves i Nous Professionals** (referència 2026: 11–31 de maig) |
-| Juny | Lliurament dels premis de Terrassa |
+| **21 de maig de 2027 (10 h)** | Termini del **Premi UPC** |
+| Juny | Lliurament dels premis de Terrassa · termini del **Premi Argó** (referència 2026: 10 de juny) |
+| Juliol – setembre | **Premis Recerca Jove (PRJ)** (referència 2026: 7 de juliol – 17 de setembre) |
 | 2027 | **SpainSkills** i **EuroSkills Düsseldorf 2027** (per als guanyadors de CatSkills) |
 
 Els concursos de **projecte** (Terrassa, UPC, Argó) premien la memòria: necessitat, viabilitat, innovació i sostenibilitat. Les **competicions tècniques** (Ciberhack, Skills, CTF) premien habilitats pràctiques. No es presenta la memòria, però el treball fet al laboratori és la millor preparació.
@@ -101,11 +103,29 @@ Premis de la Secretaria de Polítiques Digitals per reconèixer i visibilitzar e
 
 ## 4. Altres concursos de projectes
 
-### Premi UPC per a projectes de CFGS
-Premi de la UPC per a treballs de recerca de batxillerat i **projectes de cicles formatius de grau superior** d'arquitectura, enginyeria, ciències i tecnologia sostenibles. Fins ara l'han guanyat sobretot projectes de disseny i d'electrònica, però està oberta a qualsevol especialitat tècnica. Un projecte d'ASIX amb una component clara de sostenibilitat hi pot competir. Bases i calendari: [upc.edu/premi-secundaria](https://www.upc.edu/premi-secundaria/ca).
+### Premi UPC per a projectes de CFGS (curs 2026-27)
+Premi de la UPC per a treballs de recerca de batxillerat i **projectes de CFGS** d'arquitectura, enginyeria, ciències i tecnologia **sostenibles**.
 
-### Premi Argó (UAB)
-Premi de la UAB a treballs de recerca de batxillerat i **projectes de CFGS** (el 2026 va ser la 23a edició). Bases i calendari: [uab.cat/ca/ice/premi-argo](https://www.uab.cat/ca/ice/premi-argo).
+- **Qui hi pot participar:** alumnat de CFGS de Catalunya que vulgui **començar estudis a la UPC el curs 2027-2028**. El projecte ha d'estar relacionat amb els àmbits de la UPC i **incloure criteris de sostenibilitat**.
+- **Què es presenta:** el projecte en PDF, en català, castellà o anglès, i material complementari opcional (vídeo, presentació, annexos, fotos). El material audiovisual es valora.
+- **Com:** a la seu electrònica de la UPC, amb certificat digital o idCAT. No s'accepta per correu.
+- **Termini:** fins al **21 de maig de 2027 a les 10 h**. Veredicte al juliol de 2027 i lliurament de premis al setembre–octubre de 2027.
+- **Premi al millor projecte de CFGS:** una tauleta i una beca que cobreix la matrícula dels crèdits matriculats per primera vegada el curs 2027-2028 en estudis oficials de la UPC (més una targeta regal de 100 € per al tutor o tutora). El projecte finalista rep una tauleta.
+- **Criteris:** adequació al currículum del cicle i als recursos de l'alumnat, i sostenibilitat en quatre punts: impacte ambiental, social i ètic; impacte a llarg termini; visió integrada de les tres dimensions; i innovació i aplicabilitat pràctica. El jurat pot convidar els autors a presentar el projecte.
+- Bases: [upc.edu/premi-secundaria](https://www.upc.edu/premi-secundaria/ca/bases-del-premi) · contacte: [premi.upc@upc.edu](mailto:premi.upc@upc.edu)
+
+### Premi Argó (UAB) · referència: bases de 2026
+Premi de la UAB a treballs de recerca de batxillerat i **projectes de CFGS** (23a edició el 2026). ASIX va a la categoria de **la resta de famílies professionals**.
+
+- **Qui hi pot participar:** alumnat de CFGS de qualsevol centre de Catalunya amb un projecte **seleccionat pel centre i qualificat amb excel·lent**. Individual o en grup. Màxim **4 projectes per categoria i centre**.
+- **Què es presenta:** el projecte en PDF o zip (es recomanen 60 pàgines com a màxim, sense annexos), en català, castellà, anglès o francès, **de manera anònima o amb pseudònim**: no hi poden constar ni el nom del tutor o tutora ni el del centre. Cal adjuntar el formulari d'acceptació signat per tots els autors i l'autorització del centre signada digitalment per la direcció. S'envia a [premi.argo@uab.cat](mailto:premi.argo@uab.cat).
+- **Calendari de 2026:** lliurament fins al 10 de juny, veredicte l'1 de juliol i lliurament de premis el 9 de juliol.
+- **Premis (2026):** 1r, matrícula gratuïta del primer curs d'un grau de la UAB i 300 €; 2n, 150 €; 3r, 100 €; mencions, 50 €.
+- **Criteris:** rellevància i impacte; creativitat i originalitat; coherència entre plantejament, objectius, desenvolupament i conclusions; capacitat d'extreure dades; síntesi i valoració crítica; estructura, presentació i llengua; i adequació i citació de les fonts.
+- Vegeu com preparar la [versió anònima](../01-GUIA-METODOLOGICA/04-documentacio-per-a-premis.md#5-versio-anonima-premi-argo). Bases: [uab.cat/ca/ice/premi-argo](https://www.uab.cat/ca/ice/premi-argo).
+
+### Premis Recerca Jove (PRJ) · Generalitat de Catalunya
+Premis per fomentar l'esperit científic, oberts a estudiants **d'entre 14 i 23 anys** de 3r i 4t d'ESO, batxillerat i **cicles formatius de grau mitjà o superior** que hagin fet el treball durant el curs. L'edició de 2026 es va tramitar del **7 de juliol al 17 de setembre de 2026**, és a dir, després d'acabar el curs. El límit d'edat deixa fora una part de l'alumnat d'ASIX. Tràmit: *Premis Recerca Jove per fomentar l'esperit científic del jovent* a [tramits.gencat.cat](https://tramits.gencat.cat/).
 
 ### Premis FP Emprèn (Fundació BCN Formació Professional)
 Premis a projectes emprenedors d'alumnat d'FP, que es lliuren cada juny (el 2026 va ser la 17a edició). Històricament s'adrecen a centres de la ciutat de Barcelona: **comproveu a les bases si un centre de Terrassa hi pot participar**.
