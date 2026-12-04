@@ -33,14 +33,16 @@ D'acord amb el desplegament curricular vigent del Mòdul Professional de Project
 | **RA1 · Anàlisi del sector i necessitats** | Classificar l'empresa, detectar necessitats TIC/ciberseguretat, analitzar viabilitat legal/fiscal/subvencions i definir l'abast (`CA 1.1 – 1.9`). | **Capítol 1:** Estudi de mercat, caracterització de l'organització, marc normatiu i guió de treball. |
 | **RA2 · Disseny de la solució** | Realitzar l'estudi de viabilitat tècnica, fixar objectius, descompondre fases, calcular el pressupost i definir el finançament (`CA 2.1 – 2.9`). | **Capítol 2:** Arquitectura tècnica proposada, diagrama de xarxa/sistemes, estudi econòmic i pla de finançament. |
 | **RA3 · Planificació de l'execució** | Seqüenciar tasques (Gantt), assignar recursos i temps, gestionar permisos, establir procediments i definir el Pla de Prevenció de Riscos (`CA 3.1 – 3.8`). | **Capítol 3:** Pla d'intervenció, cronograma, procediments operatius estàndard (SOP) i estudi de PRL. |
-| **RA4 · Seguiment, control i qualitat** | Definir KPIs/SLAs, protocols de registre i resolució d'incidències, control de canvis, enquestes de satisfacció i plec de condicions (`CA 4.1 – 4.8`). | **Capítol 4:** Pla de garantia de qualitat, gestió d'incidències/canvis i avaluació del servei. |
+| **RA4 · Seguiment, control i qualitat** | Definir KPIs/SLAs, protocols de registre i resolució d'incidències, control de canvis, enquestes de satisfacció i plec de condicions (`CA 4.1 – 4.7`). | **Capítol 4:** Pla de garantia de qualitat, gestió d'incidències/canvis i avaluació del servei. |
 | **Bloc Tècnic · Execució i Operació** | Implantació real al laboratori (sincronitzada amb 0370/0374/0375/C037/C038), verificació de serveis, guia d'administrador i guia d'usuari. | **Annexos Tècnics:** Evidències de desplegament, manual d'administració i manual d'usuari final. |
 
 ---
 
 ## 🗂️ Navegació pel Repositori
 
+📖 **Web publicada:** https://diegogonzalez48.github.io/ASIX2AT-MP14-Projecte-Intermodular/
+
 - 📁 **`01-GUIA-METODOLOGICA/`**: Fases del curs, normes de redacció tècnica, citació APA 7a edició i guia de defensa oral.
-- 📁 **`02-PLANTILLES-PROJECTE/`**: Plantilles estructurades per a l'avantprojecte, la memòria completa (`RA1–RA4`), el pla de PRL, el pla de qualitat/SLA i els manuals tècnics.
+- 📁 **`02-PLANTILLES-PROJECTE/`**: Plantilles estructurades per a l'avantprojecte, la memòria completa (`RA1–RA4`), el pressupost, el pla d'execució i PRL, el pla de qualitat/SLA i els manuals tècnics.
 - 📁 **`03-AVALUACIO-I-RUBRIQUES/`**: Rúbriques detallades de la memòria escrita, de l'exposició oral i llista de verificació final (*checklist*).
 - 📁 **`04-RECURSOS-I-EXEMPLES/`**: Enllaços als materials oficials de l'IOC (FOL/EIE), repositoris universitaris de TFG/TFM (UAB/UPC) i guies d'estil.

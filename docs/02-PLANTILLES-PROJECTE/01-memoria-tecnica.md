@@ -42,10 +42,11 @@
 
 ## Capítol 4 · Seguiment, Control i Garantia de Qualitat (`RA4`)
 - **4.1. Sistema d'avaluació i indicadors de qualitat (KPIs i SLAs)** (`CA 4.1`, `CA 4.2`): Mètriques de disponibilitat, latència, temps de recuperació (RTO/RPO) i seguretat.
-- **4.2. Protocol de gestió i registre d'incidències** (`CA 4.3`, `CA 4.4`): Classificació per severitat, flux d'escalat, registre de tiquets i accions correctives.
-- **4.3. Procediment de gestió de canvis** (`CA 4.5`): Sol·licitud de canvi (RFC), anàlisi d'impacte, aprovació i pla de marxa enrere (*rollback*).
-- **4.4. Participació i avaluació de l'usuari final** (`CA 4.6`, `CA 4.7`): Proves d'acceptació d'usuari (UAT), enquestes de satisfacció i acta de lliurament.
-- **4.5. Verificació del compliment del plec de condicions** (`CA 4.8`).
+- **4.2. Protocol de gestió i registre d'incidències** (`CA 4.3`): Classificació per severitat, flux d'escalat, registre de tiquets, solució i accions correctives.
+- **4.3. Procediment de gestió de canvis en recursos i tasques** (`CA 4.4`): Sol·licitud de canvi (RFC), anàlisi d'impacte, aprovació, registre i pla de marxa enrere (*rollback*).
+- **4.4. Documentació per a l'avaluació de les tasques i del projecte** (`CA 4.5`): Fulls de seguiment, informes de proves, actes de reunió i informe final.
+- **4.5. Participació i avaluació de l'usuari final** (`CA 4.6`): Proves d'acceptació d'usuari (UAT), enquestes de satisfacció i acta de lliurament.
+- **4.6. Verificació del compliment del plec de condicions** (`CA 4.7`).
 
 ---
 
