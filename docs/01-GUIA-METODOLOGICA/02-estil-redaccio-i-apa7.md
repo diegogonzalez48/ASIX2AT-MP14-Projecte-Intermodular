@@ -2,6 +2,12 @@
 
 Un projecte d'enginyeria de sistemes es jutja tant per la solidesa de la seva arquitectura com per la claredat i rigor de la seva documentació.
 
+## 0. Format de la memòria
+- **Arial 11, interlineat 1,5, marges de 2,5 cm**, pàgines numerades i justificació a l'esquerra o completa.
+- Títols de capítol i d'apartat amb estils de títol (per generar l'índex automàtic).
+- Lliurament en **PDF** amb les fonts incrustades.
+- És el format que demanen els Premis Noves i Nous Professionals de Terrassa, i serveix també per als altres premis.
+
 ## 1. Estil de redacció tècnica
 - **Registre formal i impersonal:** Utilitza formes impersonals o la tercera persona (*"S'ha desplegat..."*, *"Aquest disseny permet..."*). Evita expressions col·loquials.
 - **Justificació basada en evidències:** No n'hi ha prou amb dir *"Instal·larem Zabbix"*. Cal presentar una taula comparativa breu amb alternatives (p. ex. Zabbix vs. Nagios vs. Prometheus) i justificar l'elecció per requisits tècnics, llicenciament i escalabilitat.
