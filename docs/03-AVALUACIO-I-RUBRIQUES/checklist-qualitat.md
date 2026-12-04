@@ -14,3 +14,7 @@ Revisa tots aquests punts abans d'exportar la versió definitiva en PDF:
 - [ ] **Ús d'IA declarat:** Si s'han fet servir eines d'IA, l'apartat de metodologia explica per a què i com s'ha validat el resultat.
 - [ ] **Revisió lingüística:** S'ha passat el corrector ortogràfic i s'ha revisat que no quedin marques d'esborrany ni textos sense traduir.
 - [ ] **Manuals adjunts:** S'inclouen el Manual d'Administrador i la Guia d'Usuari Final als annexos.
+
+## Si us presenteu a premis
+
+- [ ] Heu seguit la [llista de comprovació de la guia per a premis](../01-GUIA-METODOLOGICA/04-documentacio-per-a-premis.md#6-llista-de-comprovacio-abans-denviar): 60 pàgines o menys, Arial 11, interlineat 1,5, punt d'equilibri, responsabilitat social, Annex 2 signat i fitxers de 10 MB com a màxim.

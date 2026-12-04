@@ -32,4 +32,45 @@ Indica també els **costos recurrents anuals** (subscripcions, manteniment, cons
 | Subvencions o ajuts *(Ex. programes de digitalització o ciberseguretat vigents)* | | *(Convocatòria, termini i requisits; comprova que estigui oberta)* |
 | Rènting / lísing de maquinari | | |
 
-**Rendibilitat:** estima l'estalvi operatiu o el cost evitat (aturades, incidents, llicències) i calcula el període de retorn de la inversió.
+**Rendibilitat per al client:** estima l'estalvi operatiu o el cost evitat (aturades, incidents, llicències) i calcula el període de retorn de la inversió.
+
+---
+
+## 4. Model de negoci i previsió d'ingressos i despeses (3 anys)
+
+> Aquest apartat i el següent són imprescindibles per presentar-se a [premis](../04-RECURSOS-I-EXEMPLES/premis-i-concursos.md): el jurat de Terrassa demana, per a tots els projectes de grau superior, que la previsió d'ingressos i despeses sigui coherent amb el pla d'empresa i que hi hagi el càlcul del punt d'equilibri.
+
+Planteja el projecte des del punt de vista de **l'empresa que ofereix el servei**: la vostra empresa d'enginyeria de sistemes que implanta i manté la solució per a diversos clients com el del projecte.
+
+- **Serveis i preus:** implantació (preu tancat per projecte) i manteniment o servei gestionat (quota mensual per client).
+- **Previsió de vendes:** nombre de clients nous per any, justificat amb l'estudi de mercat.
+
+| Concepte | Any 1 | Any 2 | Any 3 |
+| :--- | :---: | :---: | :---: |
+| Ingressos per implantacions (clients × preu) | | | |
+| Ingressos per quotes de manteniment | | | |
+| **Total ingressos** | | | |
+| Costos variables (maquinari revenut, llicències, desplaçaments) | | | |
+| Costos fixos: personal (salaris + Seguretat Social) | | | |
+| Costos fixos: local, subministraments, assegurances, gestoria | | | |
+| Amortitzacions de la inversió inicial | | | |
+| **Total despeses** | | | |
+| **Resultat abans d'impostos** | | | |
+
+Inclou també la **inversió inicial de l'empresa** (equips, eines, laboratori de proves, constitució) i com es finança (capital propi, préstec, capitalització de l'atur, ajuts a l'emprenedoria).
+
+## 5. Punt d'equilibri
+
+El punt d'equilibri és el volum de vendes a partir del qual l'empresa deixa de perdre diners.
+
+**Unitats d'equilibri = Costos fixos anuals ÷ (Preu per unitat − Cost variable per unitat)**
+
+| Dada | Valor |
+| :--- | :---: |
+| Costos fixos anuals (€) | |
+| Preu mitjà per client o per contracte (€) | |
+| Cost variable per client o per contracte (€) | |
+| **Clients o contractes necessaris per cobrir costos** | |
+| **Facturació d'equilibri (€)** | |
+
+Explica en dues o tres frases si la previsió de vendes de l'apartat 4 supera el punt d'equilibri i en quin any.

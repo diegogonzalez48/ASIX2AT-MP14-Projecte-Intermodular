@@ -1,5 +1,7 @@
 # 📚 Recursos Oficials, Guies d'Estil i Repositoris de Referència
 
+> Per a premis, hackatons i competicions, vegeu [Premis i concursos](premis-i-concursos.md).
+
 ## 1. Materials Oficials de Suport (IOC · Generalitat de Catalunya)
 - **Itinerari Personal per a l'Ocupabilitat I · IPO I (Marc laboral, contractació i Prevenció de Riscos Laborals - `RA3`):**
   [Materials IPO I · Institut Obert de Catalunya](https://ioc.xtec.cat/materials/FP/Recursos/fp_trs_ipo_i_/web/fp_trs_ipo_i_htmlindex/material_pdf.html)

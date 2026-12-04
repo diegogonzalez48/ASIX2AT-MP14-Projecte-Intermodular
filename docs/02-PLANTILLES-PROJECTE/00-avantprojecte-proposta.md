@@ -44,4 +44,12 @@
   - Fase 2 · Disseny i pressupost (setm. 6–12): ___ h *(referència: 42 h)*
   - Fase 3 · Planificació, PRL i qualitat (setm. 13–23): ___ h *(referència: 66 h)*
   - Fase 4 · Implantació, documentació i defensa (setm. 24–33): ___ h *(referència: 60 h)*
+## 7. Participació en premis i concursos (opcional)
+- **Voleu optar a algun premi?** `[ ] No  [ ] Premis Noves i Nous Professionals (Terrassa)  [ ] Premi UPC  [ ] Premi Argó  [ ] Premis DonaTIC (alumnes)  [ ] Altres: ______`
+- **Categoria prevista** *(Terrassa: C Industrial · E Economia social · F Economia circular)*: 
+- **Interès en competicions tècniques** *(Ciberhack, CatSkills, CTF)*: `[ ] Sí  [ ] No`
+
+Vegeu [Premis i concursos](../04-RECURSOS-I-EXEMPLES/premis-i-concursos.md).
+
+## 8. Organització de l'equip
 - **Eines de gestió de l'equip** *(repositori Git, Redmine, calendari compartit)*: 
