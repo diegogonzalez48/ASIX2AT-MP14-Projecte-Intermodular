@@ -12,9 +12,21 @@ El Projecte Intermodular es pot presentar a concursos externs. Participar-hi **n
 | **Premi UPC** (projectes de CFGS) | Projecte | ⭐⭐ | Projecte de cicle (consulteu-ne les bases) | Primavera |
 | **Premi Argó** (UAB) | Projecte | ⭐⭐ | Projecte de cicle (consulteu-ne les bases) | Primavera |
 | **Ciberhack** (Agència de Ciberseguretat de Catalunya i ENTI-UB) | Hackató | ⭐⭐⭐ | Participació presencial en equip | Anual |
-| **CatSkills → SpainSkills** · modalitat 39 *Administració de sistemes en xarxa* | Competició tècnica individual | ⭐⭐⭐ | Proves pràctiques al laboratori | Fase catalana i fase estatal |
+| **CatSkills → SpainSkills → EuroSkills / WorldSkills** · especialitats 39 *Suport de xarxes*, 53 *Cloud Computing* i 54 *Ciberseguretat* | Competició tècnica | ⭐⭐⭐ | Proves pràctiques | CatSkills: març de 2027 (Lleida) |
 | **CTF de ciberseguretat** (INCIBE, universitats, ECSC) | Competició tècnica | ⭐⭐ | Reptes de seguretat en equip | Durant el curs |
 | **Premis DonaTIC** (Generalitat de Catalunya) | Reconeixement individual a dones | ⭐⭐⭐ | Candidatura d'una alumna a *Estudiant TIC · FP* | Candidatures al març–abril |
+
+### Calendari orientatiu del curs 2026-27
+
+| Quan | Oportunitat |
+| :--- | :--- |
+| Durant el curs | CTF de ciberseguretat (INCIBE, universitats) |
+| **Març de 2027** | **CatSkills** a Lleida (Palau de Vidre) |
+| Març – abril | Candidatures als **Premis DonaTIC** (referència 2026: fins al 29 d'abril) |
+| Primavera | **Premi UPC** i **Premi Argó** (consulteu-ne les bases) |
+| **Maig** | Presentació als **Premis Noves i Nous Professionals** (referència 2026: 11–31 de maig) |
+| Juny | Lliurament dels premis de Terrassa |
+| 2027 | **SpainSkills** i **EuroSkills Düsseldorf 2027** (per als guanyadors de CatSkills) |
 
 Els concursos de **projecte** (Terrassa, UPC, Argó) premien la memòria: necessitat, viabilitat, innovació i sostenibilitat. Les **competicions tècniques** (Ciberhack, Skills, CTF) premien habilitats pràctiques. No es presenta la memòria, però el treball fet al laboratori és la millor preparació.
 
@@ -106,7 +118,17 @@ Premis a projectes emprenedors d'alumnat d'FP, que es lliuren cada juny (el 2026
 Hackató anual de ciberseguretat **adreçada a alumnat de cicles formatius**, organitzada per l'[Agència de Ciberseguretat de Catalunya](https://ciberseguretat.gencat.cat/) i l'ENTI-UB. Pel perfil de ciberseguretat, és la que hi encaixa millor. Els continguts de C037 i C038 i el laboratori de l'ABP en són la preparació.
 
 ### CatSkills → SpainSkills → EuroSkills / WorldSkills
-Campionat de FP per especialitats. La modalitat **39 · Administració de sistemes en xarxa** (*IT Network Systems Administration*) correspon al nostre cicle. Els guanyadors de la fase catalana van a SpainSkills i poden arribar a EuroSkills i WorldSkills. Convoca el Departament d'Educació i Formació Professional, i el centre inscriu els participants: cal confirmar-ne la convocatòria cada curs.
+Campionats de Formació Professional per especialitats. Els guanyadors de **CatSkills** representen Catalunya a **SpainSkills**, i d'allà es pot arribar a **EuroSkills** i **WorldSkills**. El centre inscriu els participants a la convocatòria del Departament d'Educació i Formació Professional.
+
+| Especialitat CatSkills | Equivalent a WorldSkills | Encaix amb ASIX (Ciberseguretat) |
+| :--- | :--- | :--- |
+| **39 · Suport de xarxes** | 212 · *IT Network Systems Administration* | Xarxes i sistemes: 0370, 0374, 0375 |
+| **53 · Cloud Computing** | 545 · *Cloud Computing* | Virtualització, contenidors i serveis al núvol: 0374, 0375 |
+| **54 · Ciberseguretat** | 546 · *Cyber Security* | Bastionat, auditoria i resposta a incidents: C037, C038 |
+
+**Calendari 2026-27:** CatSkills al **març de 2027 a Lleida (Palau de Vidre)**, després SpainSkills i **EuroSkills Düsseldorf 2027**. WorldSkills es va fer a Xangai el 2026.
+
+**Preparació:** el laboratori de l'ABP (Proxmox, Cisco, OpenWrt, tallafocs, Zabbix) cobreix bona part de les proves. Les descripcions tècniques de cada especialitat a [worldskills.org](https://worldskills.org/) indiquen els continguts i el format de les proves. Com que CatSkills és al març, la preparació encaixa amb el 2n trimestre (Fita 3).
 
 ### CTF (*Capture The Flag*)
 Competicions de reptes de seguretat per equips. N'organitzen INCIBE i les seves càtedres universitàries (per exemple, al Campus Nord de la UPC). Per a l'alumnat més avançat, hi ha la selecció de l'[equip espanyol per a l'European Cybersecurity Challenge](https://www.incibe.es/eventos/ecsc), oberta a joves de 18 a 25 anys.

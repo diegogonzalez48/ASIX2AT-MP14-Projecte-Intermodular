@@ -47,7 +47,7 @@
 ## 7. Participació en premis i concursos (opcional)
 - **Voleu optar a algun premi?** `[ ] No  [ ] Premis Noves i Nous Professionals (Terrassa)  [ ] Premi UPC  [ ] Premi Argó  [ ] Premis DonaTIC (alumnes)  [ ] Altres: ______`
 - **Categoria prevista** *(Terrassa: C Industrial · E Economia social · F Economia circular)*: 
-- **Interès en competicions tècniques** *(Ciberhack, CatSkills, CTF)*: `[ ] Sí  [ ] No`
+- **Interès en competicions tècniques** *(Ciberhack, CatSkills 39 Suport de xarxes / 53 Cloud Computing / 54 Ciberseguretat, CTF)*: `[ ] Sí  [ ] No`
 
 Vegeu [Premis i concursos](../04-RECURSOS-I-EXEMPLES/premis-i-concursos.md).
 
