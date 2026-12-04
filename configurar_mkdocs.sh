@@ -1,4 +1,3 @@
-cat << 'EOF' > configurar_mkdocs.sh
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -106,7 +105,3 @@ jobs:
 YAML
 
 echo "✅ Configuració de MkDocs Material creada!"
-EOF
-chmod +x configurar_mkdocs.sh
-./configurar_mkdocs.sh
-rm configurar_mkdocs.sh
