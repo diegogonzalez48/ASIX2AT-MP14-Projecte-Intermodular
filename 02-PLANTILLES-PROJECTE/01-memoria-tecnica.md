@@ -1,0 +1,60 @@
+# 📘 Estructura Completa de la Memòria Tècnica (`RA1 – RA4` + Annexos)
+
+## Portada i Dades del Projecte
+- Títol del projecte, autor/a, cicle formatiu (`CFGS ASIX · Perfil Ciberseguretat`), centre (`Institut Nicolau Copèrnic`), curs acadèmic i data.
+- Resum executiu (Abstract) i paraules clau.
+- Índex general, índex de taules i índex de figures.
+
+---
+
+## Capítol 1 · Anàlisi del Sector i Necessitats de l'Organització (`RA1`)
+- **1.1. Classificació i caracterització de l'empresa client** (`CA 1.1`, `CA 1.2`): Sector, activitat, organigrama i fluxos d'informació departamentals.
+- **1.2. Anàlisi de necessitats i oportunitats tecnològiques** (`CA 1.3`, `CA 1.4`): Diagnòstic de la situació inicial, anàlisi DAFO i detecció de punts crítics de negoci i ciberseguretat.
+- **1.3. Definició i abast del projecte** (`CA 1.5`, `CA 1.6`): Justificació del tipus de projecte escollit, objectius generals/específics i delimitació de l'abast.
+- **1.4. Marc normatiu, fiscal, laboral i subvencions** (`CA 1.7`, `CA 1.8`): Compliment legal (RGPD, ENS, LSSI, seguretat industrial/PRL) i estudi d'ajuts o bonificacions aplicables.
+- **1.5. Guió metodològic de treball** (`CA 1.9`): Metodologia de gestió del projecte i estructura documental.
+
+---
+
+## Capítol 2 · Disseny de la Solució i Estudi de Viabilitat (`RA2`)
+- **2.1. Recopilació de requisits tècnics i funcionals** (`CA 2.1`): Requisits d'usuari, rendiment, disponibilitat, escalabilitat i seguretat.
+- **2.2. Estudi de viabilitat tècnica i comparativa d'alternatives** (`CA 2.2`):
+  - Arquitectura física i lògica de xarxa (VLANs, adreçament IP, encaminament, WiFi, VPN).
+  - Plataforma de virtualització i maquinari de servidor.
+  - Sistemes operatius, serveis centrals (AD/LDAP, DNS, DHCP, Web, Fitxers) i contenidors.
+  - Arquitectura de ciberseguretat (tallafocs perimetral, segmentació, IDS/IPS, bastionat, còpies de seguretat) i monitoratge.
+- **2.3. Objectius tècnics i descomposició en fases (EDT / WBS)** (`CA 2.3`, `CA 2.4`).
+- **2.4. Recursos materials, humans i pressupost econòmic** (`CA 2.5`, `CA 2.6`):
+  - Llistat detallat de maquinari, programari/llicències i costos d'enginyeria/mà d'obra.
+- **2.5. Pla de finançament i anàlisi de rendibilitat** (`CA 2.7`): Fonts de finançament, amortització i retorn de la inversió (ROI / estalvi operatiu).
+- **2.6. Documentació de disseny i criteris de qualitat** (`CA 2.8`, `CA 2.9`): Plànols de xarxa, esquemes lògics i estàndards aplicats.
+
+---
+
+## Capítol 3 · Planificació de l'Execució i Prevenció de Riscos (`RA3`)
+- **3.1. Seqüenciació de tasques i diagrama de Gantt** (`CA 3.1`, `CA 3.6`): Dependències entre tasques, camí crític i assignació de recursos per fase.
+- **3.2. Logística, permisos i autoritzacions** (`CA 3.2`, `CA 3.3`): Aprovisionament d'equips, finestres de manteniment, talls de servei programats i autoritzacions de direcció/RGPD.
+- **3.3. Procediments operatius d'execució (SOP)** (`CA 3.4`, `CA 3.8`): Protocols pas a pas per al muntatge, configuració base, migració de dades i proves de posada en marxa.
+- **3.4. Pla de Prevenció de Riscos Laborals (PRL) i gestió ambiental** (`CA 3.5`): Avaluació de riscos específics de la intervenció TIC (risc elèctric, manipulació de càrregues en racks, treball en alçada/fals sostre, PVD, residus RAEE) i EPIs necessaris.
+- **3.5. Pressupost d'execució material i control de costos** (`CA 3.7`).
+
+---
+
+## Capítol 4 · Seguiment, Control i Garantia de Qualitat (`RA4`)
+- **4.1. Sistema d'avaluació i indicadors de qualitat (KPIs i SLAs)** (`CA 4.1`, `CA 4.2`): Mètriques de disponibilitat, latència, temps de recuperació (RTO/RPO) i seguretat.
+- **4.2. Protocol de gestió i registre d'incidències** (`CA 4.3`, `CA 4.4`): Classificació per severitat, flux d'escalat, registre de tiquets i accions correctives.
+- **4.3. Procediment de gestió de canvis** (`CA 4.5`): Sol·licitud de canvi (RFC), anàlisi d'impacte, aprovació i pla de marxa enrere (*rollback*).
+- **4.4. Participació i avaluació de l'usuari final** (`CA 4.6`, `CA 4.7`): Proves d'acceptació d'usuari (UAT), enquestes de satisfacció i acta de lliurament.
+- **4.5. Verificació del compliment del plec de condicions** (`CA 4.8`).
+
+---
+
+## Bibliografia (Format APA 7a edició)
+- Llistat ordenat alfabèticament de totes les fonts citades.
+
+---
+
+## Annexos Tècnics (Execució i Operació al Laboratori)
+- **Annex A:** Manual d'implantació i configuració (evidències del desplegament real al taller).
+- **Annex B:** Manual d'administració i manteniment del sistema.
+- **Annex C:** Guia ràpida per a l'usuari final.
