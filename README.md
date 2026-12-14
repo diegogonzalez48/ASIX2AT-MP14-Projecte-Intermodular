@@ -11,6 +11,7 @@ Guia metodològica, calendari de fites, plantilles, rúbriques i sistema de qual
 
 | Carpeta | Contingut |
 | :--- | :--- |
+| `docs/05-TEORIA/` | Teoria general per RA i criteris d'avaluació oficials, amb glossari i autoavaluació |
 | `docs/01-GUIA-METODOLOGICA/` | Fases, calendari i entregables; estil de redacció, APA 7, anglès i ús d'IA; guia de defensa oral; documentació per a premis |
 | `docs/02-PLANTILLES-PROJECTE/` | Avantprojecte, memòria tècnica, pressupost i finançament, pla d'execució i PRL, pla de qualitat i SLA, manuals |
 | `docs/03-AVALUACIO-I-RUBRIQUES/` | Qualificació, rúbriques de la memòria, de la defensa i del seguiment individual, checklist final |

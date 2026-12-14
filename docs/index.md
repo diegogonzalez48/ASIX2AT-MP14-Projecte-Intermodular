@@ -40,6 +40,7 @@ D'acord amb el desplegament curricular vigent del Mòdul Professional de Project
 
 ## 🗂️ Navegació
 
+- 📚 **[Teoria](05-TEORIA/index.md)**: teoria general del mòdul, una pàgina per RA amb l'enunciat oficial i un apartat per criteri d'avaluació (estudi de mercat, viabilitat, pressupost, planificació, prevenció de riscos, qualitat, incidències i canvis), amb glossari i autoavaluació.
 - 📁 **[Guia metodològica](01-GUIA-METODOLOGICA/01-fases-i-entregables.md)**: Fases del curs, normes de redacció tècnica, citació APA 7a edició i guia de defensa oral.
 - 📁 **[Plantilles del projecte](02-PLANTILLES-PROJECTE/00-avantprojecte-proposta.md)**: Plantilles estructurades per a l'avantprojecte, la memòria completa (`RA1–RA4`), el pressupost, el pla d'execució i PRL, el pla de qualitat/SLA i els manuals tècnics.
 - 📁 **[Avaluació i rúbriques](03-AVALUACIO-I-RUBRIQUES/rubrica-memoria-tecnica.md)**: Sistema de qualificació, rúbriques de la memòria, de la defensa i del seguiment individual, i llista de verificació final (*checklist*).
