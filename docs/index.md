@@ -34,7 +34,7 @@ D'acord amb el desplegament curricular vigent del Mòdul Professional de Project
 | **RA2 · Disseny de la solució** | Realitzar l'estudi de viabilitat tècnica, fixar objectius, descompondre fases, calcular el pressupost i definir el finançament (`CA 2.1 – 2.9`). | **Capítol 2:** Arquitectura tècnica proposada, diagrama de xarxa/sistemes, estudi econòmic i pla de finançament. |
 | **RA3 · Planificació de l'execució** | Seqüenciar tasques (Gantt), assignar recursos i temps, gestionar permisos, establir procediments i definir el Pla de Prevenció de Riscos (`CA 3.1 – 3.8`). | **Capítol 3:** Pla d'intervenció, cronograma, procediments operatius estàndard (SOP) i estudi de PRL. |
 | **RA4 · Seguiment, control i qualitat** | Definir KPIs/SLAs, protocols de registre i resolució d'incidències, control de canvis, enquestes de satisfacció i plec de condicions (`CA 4.1 – 4.7`). | **Capítol 4:** Pla de garantia de qualitat, gestió d'incidències/canvis i avaluació del servei. |
-| **Evidències tècniques** *(compten a RA2, RA3 i RA4)* | Implantació real al laboratori (sincronitzada amb 0370/0374/0375/C037/C038), verificació de serveis, guia d'administrador i guia d'usuari. | **Annexos Tècnics:** Evidències de desplegament, manual d'administració i manual d'usuari final. |
+| **Evidències tècniques** *(compten a RA2, RA3 i RA4; criteris afegits 3.9\*, 3.10\* i 4.8\*, de l'antic RA5)* | Implantació real al laboratori (sincronitzada amb 0370/0374/0375/C037/C038), verificació de serveis, guia d'administrador i guia d'usuari. | **Annexos Tècnics:** Evidències de desplegament, manual d'administració i manual d'usuari final. |
 
 ---
 

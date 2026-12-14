@@ -254,6 +254,49 @@ Si **no hi ha plec de condicions** (habitual en projectes petits), el document d
 
 ---
 
+## 4.8\* Configura el sistema implantat segons criteris de seguretat, fiabilitat i rendiment, n'estableix mecanismes de monitoratge i en verifica el funcionament
+
+!!! info "Criteri afegit (*) a partir de l'antic RA5"
+    Recull els antics criteris 5.3 i 5.4 del currículum del 2013. Vegeu la [correspondència](index.md#lantic-ra5-execucio-duna-part-del-projecte).
+
+### Configuració segons criteris de seguretat, fiabilitat i rendiment
+
+| Criteri | Què vol dir | Com es demostra |
+| :--- | :--- | :--- |
+| **Seguretat** | El sistema resisteix els usos no autoritzats | Configuració comparada amb una **línia de base** reconeguda (CIS Benchmarks, guies CCN-STIC), mínim privilegi, actualitzacions aplicades, serveis innecessaris desactivats, segmentació, autenticació forta, registres activats |
+| **Fiabilitat** | El sistema continua funcionant o es recupera quan alguna cosa falla | Redundància on calgui, còpies de seguretat amb **restauració provada**, procediment de recuperació amb RTO i RPO mesurats |
+| **Rendiment** | El sistema respon dins dels valors acordats amb la càrrega prevista | Proves de càrrega, mesura de temps de resposta i d'ús de recursos (CPU, memòria, disc, xarxa) |
+
+### Mecanismes de monitoratge
+
+El monitoratge és el que alimenta els indicadors de 4.2 i detecta les incidències de 4.3. Un sistema de monitoratge defineix:
+
+1. **Què es mesura:** disponibilitat (el servei respon), recursos (CPU, memòria, disc), xarxa (trànsit, errors d'interfície), serveis (estat, temps de resposta), seguretat (inicis de sessió fallits, canvis de configuració) i còpies (èxit o error).
+2. **Com es recull:** agents instal·lats, protocols estàndard (SNMPv3 per als dispositius de xarxa, syslog per als registres) o comprovacions externes.
+3. **Llindars:** a partir de quin valor hi ha avís i a partir de quin hi ha problema (p. ex. disc al 80 % avís, al 90 % alerta).
+4. **Alertes:** qui les rep, per quin canal i amb quina prioritat, sense generar tantes alertes que ningú les llegeixi.
+5. **Conservació i visualització:** quant temps es guarden les dades i quins taulers les mostren.
+
+!!! tip "Monitorar també el monitoratge"
+    Si el sistema de monitoratge cau, ningú no rep cap alerta. Cal una comprovació externa que avisi si el monitoratge deixa de funcionar.
+
+### Verificació del funcionament
+
+La verificació demostra, amb **evidències**, que el sistema implantat fa el que s'esperava. Es basa en un **pla de proves** preparat abans d'executar (RA2, 2.9):
+
+| Tipus de prova | Comprova | Exemple d'evidència |
+| :--- | :--- | :--- |
+| **Funcional** | Cada requeriment funcional | Un usuari de prova de cada grup accedeix només als seus recursos |
+| **De connectivitat i segmentació** | Comunicacions permeses i bloquejades | Proves des de cada zona cap a les altres, amb el resultat esperat i l'obtingut |
+| **De seguretat** | Línia de base i vulnerabilitats | Informe d'una eina d'auditoria de configuració o d'escaneig autoritzat |
+| **De fiabilitat** | Recuperació davant fallades | Aturada controlada d'un element i restauració d'una còpia, amb el temps mesurat |
+| **De rendiment** | Temps de resposta amb càrrega | Mesures abans i durant una prova de càrrega |
+| **De regressió** | Que un canvi no ha espatllat res | Repetició de les proves bàsiques després de cada canvi |
+
+Cada cas de prova té un identificador, el requeriment que cobreix, els passos, el **resultat esperat**, el **resultat obtingut**, l'evidència (captura, registre, sortida d'ordre) i l'estat (correcte o error). Si una prova falla, es registra com a incidència (4.3) i es torna a provar després de corregir-la.
+
+---
+
 ## Glossari
 
 | Terme | Definició |
@@ -263,6 +306,8 @@ Si **no hi ha plec de condicions** (habitual en projectes petits), el document d
 | **Definició de fet** | Condicions verificables que ha de complir una tasca per considerar-la acabada |
 | **EVM** | Mètode del valor guanyat |
 | **KPI** | Indicador clau de rendiment |
+| **Línia de base** | Configuració de referència amb què es compara un sistema per verificar-ne la seguretat |
+| **Llindar** | Valor a partir del qual el monitoratge genera un avís o una alerta |
 | **NPS / CSAT** | Índex de recomanació / de satisfacció del client |
 | **PCAP / PPT** | Plec de clàusules administratives particulars / de prescripcions tècniques |
 | **RFC** | Sol·licitud de canvi |
@@ -279,6 +324,8 @@ Si **no hi ha plec de condicions** (habitual en projectes petits), el document d
 5. Un client demana a mig projecte afegir una xarxa Wi-Fi per a visitants. Descriu els passos que seguiries abans de fer-ho.
 6. Redacta tres escenaris de prova d'acceptació, en llenguatge d'usuari, per a un servei d'accés remot.
 7. Quina diferència hi ha entre el PCAP i el PPT d'una licitació pública?
+8. Defineix què monitoraries, amb quins llindars i a qui alertaries per a un servidor de fitxers.
+9. Escriu tres casos de prova (amb resultat esperat i evidència) per verificar la segmentació d'una xarxa en tres zones.
 
 ## Relació amb el projecte
 
@@ -290,3 +337,4 @@ Si **no hi ha plec de condicions** (habitual en projectes petits), el document d
 | 4.5 | Memòria 4.4 |
 | 4.6 | Memòria 4.5 · Pla de qualitat, apartat 4 (enquesta i acta) |
 | 4.7 | Memòria 4.6 · Pla de qualitat, apartat 5 (matriu del plec) |
+| 4.8\* | Memòria 4.7 · Annex A (proves i evidències) · registres reals de monitoratge |
