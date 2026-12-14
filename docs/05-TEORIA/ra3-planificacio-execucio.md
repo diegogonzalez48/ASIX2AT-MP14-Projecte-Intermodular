@@ -250,6 +250,74 @@ Cada document porta un **control de versions** (número, data, autor, canvis). E
 
 ---
 
+!!! info "Criteris afegits (*) a partir de l'antic RA5"
+    El currículum del 2013 (MP14, DOGC 6426) tenia un **RA5 «Executa una part del projecte, aplicant els processos i tècniques pròpies de l'administració de sistemes informàtics en xarxa»**, que el currículum actual de 0379 ja no inclou. Com que els RA són tancats però es poden afegir criteris, el centre l'incorpora amb dos criteris marcats amb asterisc en aquest RA (3.9\* i 3.10\*) i un al RA4 (4.8\*). Vegeu la [correspondència](index.md#lantic-ra5-execucio-duna-part-del-projecte).
+
+## 3.9\* Executa una part del pla d'intervenció, implantant el sistema informàtic, els serveis i les aplicacions necessàries i administrant i configurant la xarxa segons la planificació realitzada
+
+### Per què s'executa una part
+
+Un pla d'execució no es pot validar del tot sobre el paper. Executar-ne **una part representativa** en un entorn controlat (laboratori, pilot) permet comprovar que les estimacions de temps són realistes, que els procediments funcionen i que el disseny resol els requeriments, abans de comprometre's amb la intervenció completa.
+
+### Quina part triar
+
+| Criteri | Pregunta |
+| :--- | :--- |
+| **Representativitat** | Inclou els elements principals de l'arquitectura (xarxa, sistemes, serveis, seguretat)? |
+| **Risc** | Prova les parts més incertes o noves per a l'equip? |
+| **Verificabilitat** | Es pot demostrar que funciona amb proves objectives? |
+| **Abast assumible** | Es pot fer amb els recursos i el temps disponibles? |
+
+Una tria habitual en administració de sistemes és un **pilot vertical**: un segment de xarxa complet amb el seu adreçament i la seva segmentació, els servidors i serveis que hi donen servei, la seguretat bàsica i el monitoratge, per a un departament o un grup reduït d'usuaris.
+
+### Entorns
+
+| Entorn | Ús |
+| :--- | :--- |
+| **Desenvolupament o laboratori** | Provar configuracions i procediments sense afectar ningú |
+| **Preproducció (proves)** | Còpia tan fidel com sigui possible de la producció, per validar abans del canvi |
+| **Producció** | Sistema real que fan servir les persones usuàries |
+
+Cada canvi passa per aquests entorns en ordre. Les diferències entre el laboratori i la producció (maquinari, volum de dades, nombre d'usuaris) s'han d'anotar, perquè limiten el que es pot concloure de les proves.
+
+### Com s'executa
+
+1. **Preparar** l'entorn: inventari, adreçament, accessos, còpia de seguretat de partida.
+2. **Seguir els procediments** (SOP) del 3.4 tal com estan escrits. Si un pas no funciona, es corregeix el procediment (no només el sistema) i es registra el canvi.
+3. **Implantar per capes**: primer la xarxa (connectivitat, segmentació, encaminament), després els sistemes (hipervisor, sistemes operatius, directori), després els serveis i les aplicacions.
+4. **Registrar** al full de treball cada acció, amb data, persona, durada real i resultat. La durada real s'acaba comparant amb l'estimada (RA4).
+5. **Desar la configuració** final de cada element en un lloc únic i versionat.
+
+### Automatització i reproductibilitat
+
+Una implantació que es pot repetir és més fiable. Les eines d'**infraestructura com a codi** (fitxers de configuració versionats, guions i eines d'automatització com Ansible) permeten reconstruir el sistema a partir de la documentació, reduir errors manuals i demostrar exactament què s'ha configurat. La configuració de xarxa dels dispositius (commutadors, encaminadors, tallafocs) també s'ha d'exportar i versionar.
+
+---
+
+## 3.10\* Elabora la documentació per a la implantació i configuració del sistema, la documentació de l'administrador i la guia d'usuari
+
+Cada tipus de documentació té un **destinatari** diferent i, per tant, un contingut i un estil diferents.
+
+| Document | Destinatari | Contingut | Estil |
+| :--- | :--- | :--- | :--- |
+| **Documentació d'implantació i configuració** | Tècnics que han de reproduir o revisar la instal·lació | Prerequisits, passos d'instal·lació, configuració final de cada element, decisions preses i desviacions respecte al disseny | Tècnic, exhaustiu, amb ordres i fitxers de configuració |
+| **Manual de l'administrador** | Qui mantindrà el sistema | Arquitectura real (*as built*), inventari, credencials (on es guarden, no quines són), tasques periòdiques, còpies i restauració, monitoratge i alertes, resolució de problemes habituals, contactes de suport | Tècnic, orientat a tasques |
+| **Guia d'usuari** | Persones que fan servir el sistema | Com accedir, com fer les tasques habituals, què fer si alguna cosa falla, a qui demanar ajuda | Senzill, sense tecnicismes, amb captures i passos numerats |
+
+### Documentació *as built*
+
+El disseny (RA2) descriu com havia de ser el sistema. La documentació **tal com s'ha construït** (*as built*) descriu com és realment, amb tots els canvis fets durant l'execució. És la que ha de rebre el client, perquè és la que farà servir per mantenir-lo.
+
+### Bones pràctiques
+
+- **Control de versions** a cada document (versió, data, autor, canvis).
+- **Sense secrets:** les contrasenyes i claus no s'escriuen mai a la documentació; s'indica on es guarden (gestor de contrasenyes, caixa forta).
+- **Captures** llegibles, retallades a la zona rellevant i sense dades personals.
+- **Prova per una altra persona:** un company segueix la documentació d'implantació o la guia d'usuari sense ajuda; on s'encalla, cal millorar el document.
+- **Accessibilitat** de la guia d'usuari: llenguatge clar, estructura amb títols, text alternatiu a les imatges.
+
+---
+
 ## Glossari
 
 | Terme | Definició |
@@ -261,6 +329,8 @@ Cada document porta un **control de versions** (número, data, autor, canvis). E
 | **Go/no-go** | Punt de decisió per continuar o fer marxa enrere |
 | **PERT** | Mètode d'estimació amb tres durades (optimista, probable, pessimista) |
 | **RACI** | Matriu de responsabilitats (responsable, aprovador, consultat, informat) |
+| ***As built*** | Documentació que descriu el sistema tal com s'ha construït realment |
+| **Pilot** | Execució d'una part del projecte amb un abast reduït per validar-lo abans del desplegament complet |
 | ***Rollback*** | Procediment per tornar a l'estat anterior a un canvi |
 | **SOP** | Procediment operatiu estàndard |
 
@@ -272,6 +342,8 @@ Cada document porta un **control de versions** (número, data, autor, canvis). E
 4. Escriu el procediment operatiu, amb verificació i marxa enrere, per actualitzar el firmware d'un commutador.
 5. Identifica tres riscos laborals en la instal·lació d'un rack en un fals terra i proposa'n les mesures preventives.
 6. En una matriu RACI, per què només hi pot haver una A per activitat?
+7. Quina part d'un projecte de renovació de xarxa i servidors triaries per executar com a pilot? Justifica-ho amb els quatre criteris de 3.9\*.
+8. Indica tres diferències entre el manual de l'administrador i la guia d'usuari d'un mateix servei d'accés remot.
 
 ## Relació amb el projecte
 
@@ -282,3 +354,5 @@ Cada document porta un **control de versions** (número, data, autor, canvis). E
 | 3.4, 3.8 | Memòria 3.3 · Pla d'execució, apartat 2 |
 | 3.5 | Memòria 3.4 · Pla d'execució, apartat 3 (matriu de PRL) |
 | 3.7 | Memòria 3.5 |
+| 3.9\* | Memòria 3.6 · Annex A (evidències del laboratori) |
+| 3.10\* | Annexos A, B i C · [Manuals d'administració i d'usuari](../02-PLANTILLES-PROJECTE/05-manual-admin-i-usuari.md) |

@@ -51,6 +51,7 @@
 - **3.3. Procediments operatius d'execució (SOP)** (`CA 3.4`, `CA 3.8`): Protocols pas a pas per al muntatge, configuració base, migració de dades i proves de posada en marxa.
 - **3.4. Pla de Prevenció de Riscos Laborals (PRL) i gestió ambiental** (`CA 3.5`): Avaluació de riscos específics de la intervenció TIC (risc elèctric, manipulació de càrregues en racks, treball en alçada/fals sostre, PVD, residus RAEE) i EPIs necessaris.
 - **3.5. Pressupost d'execució material i control de costos** (`CA 3.7`).
+- **3.6. Execució d'una part del projecte al laboratori** (`CA 3.9*`): Part executada i per què s'ha triat, entorn utilitzat i diferències amb la producció, resum de la implantació (xarxa, sistemes, serveis) i comparació entre el temps estimat i el real. El detall va a l'Annex A.
 
 ---
 
@@ -61,6 +62,7 @@
 - **4.4. Documentació per a l'avaluació de les tasques i del projecte** (`CA 4.5`): Fulls de seguiment, informes de proves, actes de reunió i informe final.
 - **4.5. Participació i avaluació de l'usuari final** (`CA 4.6`): Proves d'acceptació d'usuari (UAT), enquestes de satisfacció i acta de lliurament.
 - **4.6. Verificació del compliment del plec de condicions** (`CA 4.7`).
+- **4.7. Configuració segura, monitoratge i verificació del sistema implantat** (`CA 4.8*`): Línia de base de seguretat aplicada, mesures de fiabilitat (còpies amb restauració provada), mètriques i llindars del monitoratge amb registres reals, i resultats del pla de proves (funcionals, segmentació, seguretat, recuperació i rendiment).
 
 ---
 
@@ -78,9 +80,9 @@
 ---
 
 ## Annexos Tècnics (Execució i Operació al Laboratori)
-- **Annex A:** Manual d'implantació i configuració (evidències del desplegament real al taller).
-- **Annex B:** Manual d'administració i manteniment del sistema.
-- **Annex C:** Guia ràpida per a l'usuari final.
+- **Annex A:** Manual d'implantació i configuració, amb les evidències del desplegament real al taller i els casos de prova (`CA 3.9*`, `CA 3.10*`, `CA 4.8*`).
+- **Annex B:** Manual d'administració i manteniment del sistema (`CA 3.10*`).
+- **Annex C:** Guia ràpida per a l'usuari final (`CA 3.10*`).
 - **Annex D:** Estudi de mercat: registre d'entrevistes i resultats de l'enquesta, sense dades personals ([plantilla](06-estudi-de-mercat.md)).
 - **Annex E** *(opcional, per a premis)*: Pla d'empresa autònom, segons el guió de les bases ([com fer-lo](../01-GUIA-METODOLOGICA/04-documentacio-per-a-premis.md#3-del-guio-del-pla-dempresa-de-les-bases-a-la-memoria)).
 - **Annex F** *(opcional)*: Vídeo de presentació de 2–3 minuts (enllaç o fitxer).

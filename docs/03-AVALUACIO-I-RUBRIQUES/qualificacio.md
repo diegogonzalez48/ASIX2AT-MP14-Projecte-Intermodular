@@ -20,7 +20,7 @@ El mòdul 0379 no té estada a l'empresa associada, de manera que la qualificaci
 | **E2** | Capítol 2 + pressupost i finançament | Lliurament d'equip | Final de la Fita 2 (setm. 12) |
 | **E3** | Capítol 3 (pla d'execució, Gantt, SOP, PRL) | Lliurament d'equip | Final de la Fita 3 (setm. 23) |
 | **E4** | Capítol 4 (qualitat, incidències, canvis, plec) | Lliurament d'equip | Final de la Fita 3 (setm. 23) |
-| **EV** | Evidències tècniques del laboratori i annexos (manual d'administració, guia d'usuari, registres reals de Zabbix, tiquets i RFC) | Lliurament d'equip | Fita 4 (setm. 31) |
+| **EV** | Evidències tècniques del laboratori i annexos: execució d'una part del projecte (`CA 3.9*`), manuals d'implantació, d'administració i d'usuari (`CA 3.10*`), configuració segura, monitoratge i proves (`CA 4.8*`), tiquets i RFC reals | Lliurament d'equip | Fita 4 (setm. 31) |
 | **SG** | Seguiment individual: diari de projecte, observació a l'aula i coavaluació | Individual | Continu |
 | **DO** | Defensa oral i torn de preguntes | Individual | Setm. 32–33 |
 
