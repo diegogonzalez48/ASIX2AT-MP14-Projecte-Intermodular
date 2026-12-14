@@ -46,6 +46,12 @@ markdown_extensions:
 
 nav:
   - Inici: index.md
+  - Teoria:
+      - Presentació: 05-TEORIA/index.md
+      - "RA1 · Necessitats del sector": 05-TEORIA/ra1-necessitats-sector.md
+      - "RA2 · Disseny del projecte": 05-TEORIA/ra2-disseny-projecte.md
+      - "RA3 · Planificació de l'execució": 05-TEORIA/ra3-planificacio-execucio.md
+      - "RA4 · Seguiment i control": 05-TEORIA/ra4-seguiment-control.md
   - Guia Metodològica:
       - Fases, Calendari i Entregables (198 h): 01-GUIA-METODOLOGICA/01-fases-i-entregables.md
       - Estil de Redacció, APA 7, Anglès i IA: 01-GUIA-METODOLOGICA/02-estil-redaccio-i-apa7.md

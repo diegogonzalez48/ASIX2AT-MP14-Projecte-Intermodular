@@ -1,0 +1,292 @@
+# RA4. Defineix els procediments per al seguiment i control en l'execució del projecte, justificant la selecció de variables i instruments emprats
+
+> **On s'aplica:** capítol 4 de la [memòria](../02-PLANTILLES-PROJECTE/01-memoria-tecnica.md) i plantilla del [pla de qualitat i SLA](../02-PLANTILLES-PROJECTE/04-pla-qualitat-i-sla.md).
+
+Cap projecte no s'executa exactament com es va planificar. El **seguiment i control** consisteix a mesurar contínuament què passa, comparar-ho amb el pla, detectar desviacions i corregir-les. Aquest RA demana definir **com** es farà: quins procediments, quines variables es mesuraran, amb quins instruments i per què s'han triat. Inclou la gestió de les incidències i dels canvis, la documentació de l'avaluació, la participació de les persones usuàries i el compliment del plec de condicions.
+
+---
+
+## 4.1 Defineix el procediment d'avaluació de les tasques o intervencions
+
+### El cicle de seguiment
+
+El seguiment és periòdic i segueix sempre els mateixos passos:
+
+1. **Recollir dades** de l'avanç real: tasques acabades, hores dedicades, costos, incidències.
+2. **Comparar** amb la línia de base (el pla aprovat de calendari, cost i abast).
+3. **Analitzar** les desviacions: quines són, per què s'han produït i quin efecte tindran.
+4. **Decidir** accions correctives (tornar al pla) o preventives (evitar que es repeteixin).
+5. **Informar** les persones interessades.
+
+### Criteris per avaluar una tasca
+
+Una tasca es considera acabada quan compleix la seva **definició de fet**: un conjunt de condicions verificables acordades abans de començar. Per exemple, per a «configurar el servidor de fitxers»:
+
+- [ ] El servei funciona segons el procediment i els casos de prova s'han superat.
+- [ ] Els permisos s'han comprovat amb usuaris de prova de cada grup.
+- [ ] La còpia de seguretat del servidor s'ha fet i s'ha restaurat amb èxit.
+- [ ] La configuració està documentada i desada al repositori.
+- [ ] El responsable n'ha fet la revisió.
+
+### Mètode del valor guanyat (EVM)
+
+El **valor guanyat** combina abast, calendari i cost en una sola mesura. Fa servir tres valors en una data de control:
+
+| Valor | Significat |
+| :--- | :--- |
+| **PV** (valor planificat) | Cost pressupostat del treball que **s'hauria** d'haver fet fins ara |
+| **EV** (valor guanyat) | Cost pressupostat del treball que **realment** s'ha fet |
+| **AC** (cost real) | El que **realment** s'ha gastat |
+
+| Indicador | Fórmula | Interpretació |
+| :--- | :--- | :--- |
+| Desviació de calendari (SV) | EV − PV | Negativa: anem endarrerits |
+| Desviació de cost (CV) | EV − AC | Negativa: gastem més del previst |
+| Índex de rendiment del calendari (SPI) | EV / PV | Menor que 1: endarrerits |
+| Índex de rendiment del cost (CPI) | EV / AC | Menor que 1: per sobre del pressupost |
+
+Exemple: a la meitat del projecte, PV = 10.000 €, EV = 8.000 € i AC = 9.000 €. SPI = 0,8 (s'ha fet el 80 % del que tocava) i CPI = 0,89 (cada euro gastat ha produït 0,89 € de feina). El projecte va endarrerit i per sobre del pressupost.
+
+---
+
+## 4.2 Defineix els indicadors de qualitat per realitzar l'avaluació
+
+### Indicadors (KPI)
+
+Un **indicador clau de rendiment** (KPI) és una variable mesurable que mostra si s'està assolint un objectiu. Un bon indicador té:
+
+| Element | Exemple |
+| :--- | :--- |
+| **Nom i definició** | Disponibilitat del servei de fitxers |
+| **Fórmula** | (Temps total − temps d'aturada no planificada) / temps total × 100 |
+| **Font i instrument de mesura** | Eina de monitoratge amb comprovacions cada minut |
+| **Freqüència** | Mensual |
+| **Valor objectiu** i **llindar d'alerta** | ≥ 99,5 %; alerta per sota del 99,7 % |
+| **Responsable** | Responsable de sistemes |
+
+### Tipus d'indicadors en un projecte de sistemes
+
+| Categoria | Indicadors |
+| :--- | :--- |
+| **Del projecte** | Compliment del calendari (SPI), del pressupost (CPI), percentatge de tasques acabades, nombre de canvis aprovats |
+| **Del servei** | Disponibilitat, temps de resposta, capacitat utilitzada |
+| **De suport** | Temps de resposta i de resolució d'incidències, incidències resoltes al primer contacte |
+| **De continuïtat** | RPO (pèrdua màxima de dades acceptable) i RTO (temps màxim de recuperació), percentatge de restauracions de prova correctes |
+| **De seguretat** | Vulnerabilitats crítiques pendents, temps d'aplicació de pegats, equips amb protecció actualitzada, comptes amb MFA |
+| **De satisfacció** | Puntuació d'enquestes, queixes |
+
+### Disponibilitat i el que significa
+
+| Disponibilitat | Aturada màxima per any | Per mes (30 dies) |
+| :---: | :---: | :---: |
+| 99 % | 3,65 dies | 7,2 hores |
+| 99,5 % | 1,83 dies | 3,6 hores |
+| 99,9 % | 8,76 hores | 43,2 minuts |
+| 99,99 % | 52,6 minuts | 4,3 minuts |
+
+### Acords de nivell de servei (SLA)
+
+Un **SLA** és el compromís formal entre el proveïdor i el client sobre els nivells que es garanteixen: servei cobert, horari de servei, indicadors i objectius, temps de resposta per prioritat, responsabilitats de cada part, com es mesura i s'informa, i **penalitzacions** si no es compleix. Internament, els compromisos entre equips del proveïdor s'anomenen **OLA** (acords de nivell operatiu).
+
+### Justificar la selecció de variables
+
+El RA demana **justificar** les variables. Un indicador es justifica si:
+
+- **Respon a un objectiu** del projecte (RA2, 2.4) o a un requeriment del client.
+- **Es pot mesurar** de manera objectiva i fiable amb un instrument disponible.
+- **És accionable:** si empitjora, se sap què cal fer.
+- **No és redundant** amb un altre indicador.
+
+Pocs indicadors ben triats són més útils que molts que ningú no revisa.
+
+---
+
+## 4.3 Defineix el procediment per a l'avaluació de les incidències que puguin presentar-se durant la realització de les activitats, la seva possible solució i registre
+
+### Incidència, problema i esdeveniment (ITIL 4)
+
+| Concepte | Definició |
+| :--- | :--- |
+| **Esdeveniment** | Qualsevol canvi d'estat significatiu (p. ex. una alerta de monitoratge) |
+| **Incidència** | Interrupció no planificada o reducció de la qualitat d'un servei |
+| **Problema** | Causa, real o possible, d'una o més incidències |
+| **Error conegut** | Problema analitzat amb causa identificada i, sovint, una solució temporal |
+
+L'objectiu de la **gestió d'incidències** és restablir el servei com més aviat millor; el de la **gestió de problemes** és trobar i eliminar la causa perquè no es repeteixi.
+
+### Prioritat
+
+La prioritat es calcula a partir de l'**impacte** (quanta gent o quants serveis afecta) i de la **urgència** (com de ràpid cal resoldre-ho):
+
+| | Urgència alta | Urgència mitjana | Urgència baixa |
+| :--- | :---: | :---: | :---: |
+| **Impacte alt** | P1 Crítica | P2 Alta | P3 Mitjana |
+| **Impacte mitjà** | P2 Alta | P3 Mitjana | P4 Baixa |
+| **Impacte baix** | P3 Mitjana | P4 Baixa | P4 Baixa |
+
+Cada prioritat té un **temps de resposta** i un **temps de resolució** objectiu, que són els que fixa l'SLA.
+
+### Cicle de vida d'una incidència
+
+1. **Detecció i registre:** per una alerta o per una persona usuària; s'assigna un identificador únic.
+2. **Classificació i priorització:** categoria (xarxa, servidor, aplicació…) i prioritat.
+3. **Diagnòstic:** primer nivell; si no es resol, **escalat** funcional (a un especialista) o jeràrquic (a un responsable).
+4. **Resolució i recuperació:** s'aplica la solució o una solució temporal.
+5. **Tancament:** es comprova amb la persona usuària que el servei funciona i es documenta la solució.
+
+### Registre
+
+Cada incidència es registra en un **sistema de tiquets** amb: identificador, data i hora, qui la comunica, descripció, sistemes afectats, prioritat, persona assignada, accions fetes, solució, temps de resposta i de resolució, i causa (si es coneix). El registre permet calcular els indicadors de suport i detectar **problemes** recurrents.
+
+### Incidències de seguretat
+
+Les incidències que afecten la confidencialitat, la integritat o la disponibilitat de la informació tenen un procediment específic: contenció, preservació d'evidències, erradicació, recuperació i lliçons apreses. Si afecten dades personals, poden obligar a **notificar** l'autoritat de protecció de dades en un termini de 72 hores (RGPD, article 33). Les entitats subjectes a NIS2 tenen obligacions de notificació pròpies.
+
+---
+
+## 4.4 Defineix el procediment per gestionar i registrar els possibles canvis en els recursos i en les tasques
+
+### Per què cal gestionar els canvis
+
+Durant l'execució sorgeixen peticions de canvi: un requeriment nou, un equip que no arriba, una persona que no està disponible, una tasca que no es pot fer com estava previst. Si s'accepten sense control, el projecte creix sense límit (**desviació de l'abast**) i en perd el control de cost i de calendari.
+
+### Procediment de control de canvis
+
+1. **Sol·licitud de canvi (RFC):** qui el demana, què, per què.
+2. **Registre** amb un identificador únic.
+3. **Anàlisi d'impacte:** efecte sobre l'abast, el calendari, el cost, la qualitat, els riscos i els recursos.
+4. **Decisió:** aprovar, rebutjar o ajornar. Els canvis importants els aprova un **comitè de canvis** (CAB) o el patrocinador del projecte.
+5. **Planificació i implementació:** amb finestra, procediment i pla de marxa enrere.
+6. **Verificació** del resultat.
+7. **Actualització** de la línia de base i de la documentació.
+8. **Comunicació** a les persones afectades.
+
+### Tipus de canvis (ITIL 4)
+
+| Tipus | Característiques | Aprovació |
+| :--- | :--- | :--- |
+| **Estàndard** | De baix risc, freqüent, amb un procediment provat | Preaprovat |
+| **Normal** | Cal avaluar-lo | Segons el nivell de risc, responsable o comitè |
+| **D'emergència** | Cal fer-lo immediatament per resoldre una incidència greu | Aprovació ràpida i documentació posterior |
+
+### Canvis en recursos i tasques
+
+Els canvis de **recursos** (una persona substituïda, un equip diferent) i de **tasques** (una tasca afegida, eliminada o reordenada) segueixen el mateix procediment. Un canvi de recurs pot afectar el calendari (la persona nova ha de conèixer el projecte) i un canvi de tasca, el camí crític.
+
+---
+
+## 4.5 Defineix i elabora la documentació necessària per a l'avaluació de les tasques i del projecte
+
+| Document | Contingut | Quan |
+| :--- | :--- | :--- |
+| **Fulls de seguiment** o **diari de projecte** | Tasques fetes, hores, problemes | Diari o setmanal |
+| **Informe d'estat** | Avanç, indicadors (semàfor verd/groc/vermell), riscos, incidències, canvis, propers passos | Setmanal o quinzenal |
+| **Actes de reunió** | Assistents, temes, acords, responsables i terminis | Cada reunió |
+| **Registres** | De riscos, d'incidències, de canvis | Continu |
+| **Informes de proves** | Casos de prova, resultat, evidències | En acabar cada fase de proves |
+| **Acta d'acceptació** | Conformitat del client amb el que s'ha lliurat | Al tancament de cada fita o del projecte |
+| **Informe final** | Objectius assolits, desviacions finals de cost i calendari, incidències rellevants, estat de la documentació | Tancament |
+| **Lliçons apreses** | Què ha funcionat, què no, què es faria diferent | Tancament (i durant el projecte) |
+
+Un **informe d'estat** útil és breu (una o dues pàgines), comença per un resum de l'estat general i destaca les decisions que cal prendre.
+
+---
+
+## 4.6 Estableix el procediment per a la participació en l'avaluació dels usuaris o clients i elabora documents específics
+
+### Proves d'acceptació d'usuari (UAT)
+
+Les **proves d'acceptació** les fan les persones usuàries o el client, no l'equip tècnic. Comproven que el sistema serveix per a la feina real. Procediment:
+
+1. Definir els **escenaris** a partir dels requeriments, en llenguatge de l'usuari («Un treballador de comptabilitat pot obrir la carpeta del seu departament des de casa»).
+2. Fixar els **criteris d'acceptació** de cada escenari.
+3. Preparar l'entorn i els usuaris de prova.
+4. Executar les proves amb les persones usuàries i **registrar** el resultat i les observacions.
+5. Corregir els defectes i tornar a provar.
+6. Signar l'**acta d'acceptació**, amb les possibles reserves.
+
+### Enquestes de satisfacció
+
+| Mètode | Pregunta típica | Ús |
+| :--- | :--- | :--- |
+| **Escala de Likert** | Grau d'acord de l'1 al 5 amb una afirmació | Aspectes concrets (facilitat d'ús, rapidesa del suport) |
+| **CSAT** (satisfacció del client) | Com de satisfet estàs amb…? | Després d'una interacció o d'un lliurament |
+| **NPS** (índex de recomanació) | Amb quina probabilitat ens recomanaries (0–10)? | Fidelitat global |
+| **Preguntes obertes** | Què milloraries? | Informació qualitativa |
+
+Les enquestes han de ser **breus**, **anònimes** si es pregunta per persones, i amb preguntes **neutres** (que no indueixin la resposta). Els resultats s'analitzen i es fan servir per millorar: preguntar sense fer res amb les respostes reté la participació futura.
+
+### Altres formes de participació
+
+- **Reunions de revisió** al final de cada fase.
+- **Pilot** amb un grup reduït d'usuaris abans del desplegament general.
+- **Canal de suggeriments** durant el període de garantia.
+- **Formació** amb una avaluació final de la comprensió.
+
+---
+
+## 4.7 Estableix un sistema per garantir el compliment del plec de condicions del projecte quan aquest existeix
+
+### El plec de condicions
+
+El **plec de condicions** és el document que fixa les condicions que ha de complir el projecte i la seva execució. Segons la UNE 157001 té diverses parts: condicions **generals**, **facultatives** (funcions de cada part), **econòmiques** (pagaments, garanties, penalitzacions), **legals** i **tècniques** (característiques dels materials i de l'execució, proves de recepció).
+
+### Contractació pública
+
+Quan el client és una administració pública, la contractació es regeix per la **Llei 9/2017 de contractes del sector públic**. La licitació es publica amb dos plecs:
+
+- **Plec de clàusules administratives particulars (PCAP):** requisits dels licitadors, criteris d'adjudicació, terminis, garanties, penalitzacions.
+- **Plec de prescripcions tècniques (PPT):** què s'ha de lliurar i amb quines característiques.
+
+L'oferta s'ha d'ajustar exactament a tots dos: un incompliment pot suposar l'exclusió de la licitació o penalitzacions durant l'execució.
+
+### Sistema de compliment
+
+| Element | Funció |
+| :--- | :--- |
+| **Matriu de compliment** | Cada requisit del plec, amb la part del projecte que el compleix, l'evidència i l'estat |
+| **Pla de proves de recepció** | Les proves que el plec exigeix per acceptar el treball |
+| **Revisions periòdiques** | Comprovar la matriu en cada fita, no només al final |
+| **Gestió de les desviacions** | Si un requisit no es pot complir, comunicar-ho i acordar-ne l'alternativa per escrit (control de canvis) |
+| **Acta de recepció** | Document signat pel client que certifica el compliment |
+
+Si **no hi ha plec de condicions** (habitual en projectes petits), el document de referència és la proposta acceptada o el contracte, i la matriu de compliment es fa amb els requeriments acordats.
+
+---
+
+## Glossari
+
+| Terme | Definició |
+| :--- | :--- |
+| **CAB** | Comitè assessor de canvis |
+| **CPI / SPI** | Índex de rendiment del cost / del calendari |
+| **Definició de fet** | Condicions verificables que ha de complir una tasca per considerar-la acabada |
+| **EVM** | Mètode del valor guanyat |
+| **KPI** | Indicador clau de rendiment |
+| **NPS / CSAT** | Índex de recomanació / de satisfacció del client |
+| **PCAP / PPT** | Plec de clàusules administratives particulars / de prescripcions tècniques |
+| **RFC** | Sol·licitud de canvi |
+| **RPO / RTO** | Pèrdua màxima de dades acceptable / temps màxim de recuperació |
+| **SLA / OLA** | Acord de nivell de servei / acord de nivell operatiu |
+| **UAT** | Proves d'acceptació d'usuari |
+
+## Autoavaluació
+
+1. En una data de control, PV = 20.000 €, EV = 22.000 € i AC = 25.000 €. Calcula SV, CV, SPI i CPI i interpreta'ls.
+2. Defineix completament (fórmula, instrument, freqüència, objectiu i justificació) un indicador per a un servei de còpies de seguretat.
+3. Quants minuts d'aturada al mes permet un SLA del 99,9 %?
+4. Classifica per prioritat: «la impressora d'una planta no funciona» i «el correu de tota l'empresa no envia missatges». Justifica-ho amb impacte i urgència.
+5. Un client demana a mig projecte afegir una xarxa Wi-Fi per a visitants. Descriu els passos que seguiries abans de fer-ho.
+6. Redacta tres escenaris de prova d'acceptació, en llenguatge d'usuari, per a un servei d'accés remot.
+7. Quina diferència hi ha entre el PCAP i el PPT d'una licitació pública?
+
+## Relació amb el projecte
+
+| Criteri | On es treballa |
+| :--- | :--- |
+| 4.1 – 4.2 | Memòria 4.1 · Pla de qualitat, apartat 1 (KPI i SLA) |
+| 4.3 | Memòria 4.2 · Pla de qualitat, apartat 2 (incidències) |
+| 4.4 | Memòria 4.3 · Pla de qualitat, apartat 3 (RFC) |
+| 4.5 | Memòria 4.4 |
+| 4.6 | Memòria 4.5 · Pla de qualitat, apartat 4 (enquesta i acta) |
+| 4.7 | Memòria 4.6 · Pla de qualitat, apartat 5 (matriu del plec) |
