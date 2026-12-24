@@ -9,7 +9,7 @@ El currículum del mòdul no fixa continguts: diu que **«els determina el centr
 - Hi ha **una pàgina per RA**, amb l'enunciat literal del RA com a títol.
 - Cada pàgina té **un apartat per criteri d'avaluació**, amb el text oficial del criteri com a títol i la mateixa numeració (1.1, 1.2…). Els criteris afegits pel centre porten un asterisc (3.9\*, 3.10\* i 4.8\*).
 - Dins de cada apartat s'hi explica la teoria que cal per complir el criteri: conceptes, mètodes, normativa, exemples i errors habituals.
-- Cada pàgina acaba amb un **glossari**, una **autoavaluació** i la relació amb les **plantilles** del projecte.
+- Cada pàgina té un **aprofundiment** amb casos calculats i acaba amb un **glossari**, una **autoavaluació amb respostes** i la relació amb les **plantilles** del projecte.
 
 !!! note "Errates del text oficial"
     S'han corregit dues errates evidents del currículum publicat: al criteri 1.1, «les empreses **del** sector» (el text oficial diu «dels sector»), i al criteri 1.7, «prevenció de **riscos**» (el text oficial diu «prevenció de discos»).
@@ -54,7 +54,7 @@ A la qualificació, aquests criteris s'avaluen amb l'instrument **EV** (evidènc
 | Marc | Per a què serveix al mòdul |
 | :--- | :--- |
 | **UNE 157001** (criteris generals per a l'elaboració formal dels documents que constitueixen un projecte tècnic) | Estructura de la memòria, plec de condicions, pressupost i annexos |
-| **ISO 21500** i **PMBOK** (Project Management Institute) | Fases, abast, planificació, costos, riscos i seguiment |
+| **ISO 21500 i 21502** i **PMBOK** (Project Management Institute) | Fases, abast, planificació, costos, riscos i seguiment |
 | **ITIL 4** | Gestió d'incidents, de canvis i de nivells de servei |
 | **ISO 9001** | Qualitat, indicadors i millora contínua |
 | **Llei 31/1995** de prevenció de riscos laborals i normes que la despleguen | Pla de prevenció de les intervencions |

@@ -74,7 +74,7 @@ Una alternativa no és viable si el producte arribarà a la **fi de suport** dur
 
 ### Cicle de vida d'un projecte
 
-Segons els marcs de gestió de projectes (ISO 21500, PMBOK), tot projecte passa per cinc grups de processos:
+Segons els marcs de gestió de projectes (la família ISO 21500, amb la guia ISO 21502, i el PMBOK), tot projecte passa per cinc grups de processos. Les edicions recents del PMBOK posen l'accent en **principis** i **dominis**, però aquests cinc grups continuen sent la manera més clara d'ordenar la feina:
 
 | Fase | Contingut | Lliurament típic |
 | :--- | :--- | :--- |
@@ -310,6 +310,96 @@ Totes dues són necessàries. Un sistema perfectament configurat segons un disse
 
 ---
 
+## Aprofundiment
+
+### Dimensionar amb números
+
+Un dimensionament es justifica amb **demanda actual + creixement + marge**, i cada xifra té una font.
+
+**Memòria i processador d'un servidor de virtualització.** Màquines previstes:
+
+| Màquina | vCPU | RAM | Disc |
+| :--- | :---: | :---: | :---: |
+| Directori i DNS | 2 | 4 GB | 60 GB |
+| Fitxers | 2 | 8 GB | 1.200 GB |
+| Aplicació de gestió | 4 | 16 GB | 200 GB |
+| Monitoratge | 2 | 8 GB | 150 GB |
+| **Total** | **10** | **36 GB** | **1.610 GB** |
+
+- **RAM:** 36 GB + 4 GB per a l'hipervisor = 40 GB; amb un 30 % de creixement, 52 GB → es compren **64 GB**.
+- **Processador:** 10 vCPU amb una relació de 3 a 1 demanen 3,3 nuclis; n'hi ha prou amb **8 nuclis** físics, amb marge.
+- **Disc:** 1.610 GB amb un 20 % de creixement anual durant tres anys: 1.610 × 1,2³ = **2.782 GB** útils. En RAID 1, dos discos de 3,84 TB.
+
+I la pregunta que sempre surt a la defensa: **què passa si s'espatlla aquest servidor?** Amb un de sol no hi ha alta disponibilitat. O es posa un segon equip o es justifica que el temps de recuperació acordat ho permet.
+
+### El cost total, no el preu de compra
+
+Comparar només el preu de compra enganya. El **cost total de propietat** (TCO) a cinc anys:
+
+| Concepte | Servidor propi | Servei al núvol |
+| :--- | ---: | ---: |
+| Inversió inicial | 7.500 € | 900 € (migració) |
+| Quota o llicències (5 anys) | 2.500 € | 5 × 12 × 210 € = 12.600 € |
+| Electricitat (250 W, 24 h, 0,18 €/kWh) | 1.971 € | — |
+| Manteniment i garantia | 1.800 € | — |
+| Hores d'administració (30 €/h) | 60 h/any → 9.000 € | 25 h/any → 3.750 € |
+| **Total a 5 anys** | **22.771 €** | **17.250 €** |
+
+L'electricitat: 0,25 kW × 8.760 h × 5 anys × 0,18 €. El resultat depèn molt de les **hores d'administració**, que se solen oblidar. Convé fer una **anàlisi de sensibilitat**: si la quota puja a 300 €/mes, el núvol passa a 22.650 € i pràcticament s'igualen. La decisió s'ha de prendre també amb criteris no econòmics.
+
+### Indicadors de rendibilitat, calculats
+
+Inversió de 14.800 €; estalvi estimat de 4.900 € l'any durant cinc anys; tipus d'interès del 6 %.
+
+- **Període de retorn:** 14.800 / 4.900 = **3,02 anys**.
+- **ROI:** (24.500 − 14.800) / 14.800 = **65,5 %** en cinc anys.
+- **VAN:** cada estalvi es divideix per 1,06 elevat a l'any:
+
+| Any | Flux | Actualitzat al 6 % |
+| :---: | ---: | ---: |
+| 0 | −14.800 € | −14.800,00 € |
+| 1 | 4.900 € | 4.622,64 € |
+| 2 | 4.900 € | 4.360,98 € |
+| 3 | 4.900 € | 4.114,13 € |
+| 4 | 4.900 € | 3.881,26 € |
+| 5 | 4.900 € | 3.661,57 € |
+| | **VAN** | **5.840,58 €** |
+
+- **TIR:** 19,6 %, molt per sobre del 6 %.
+
+El projecte és rendible **si l'estalvi és real**. La pregunta clau és d'on surten els 4.900 €. Si només fossin 3.500 €, el VAN seria de −57 €: el marge és menor del que sembla.
+
+Al full de càlcul: `=VNA(6%;B2:B6)+B1` i `=TIR(B1:B6)`. La inversió de l'any 0 va **fora** de `VNA`.
+
+### Fixar el preu
+
+**Cost**, **preu** i **marge** no són el mateix. Amb un cost de 8.000 € i un marge del 20 % **sobre el preu de venda**, el preu és 8.000 / 0,80 = 10.000 €. Sumar-hi un 20 % (9.600 €) només dona un marge del 16,7 %. Al pressupost s'hi afegeix l'IVA al final, en una línia pròpia.
+
+La **contingència** (sovint un 5–15 %) cobreix riscos identificats. No és un calaix de sastre: s'ha de poder explicar amb el registre de riscos.
+
+### L'EDT, amb diccionari
+
+L'EDT diu **què** es lliura; el **diccionari** aclareix cada paquet de treball:
+
+| Camp | Exemple |
+| :--- | :--- |
+| Codi i nom | 2.3 Segmentació de la xarxa |
+| Descripció | Crear les VLAN, els troncals i les regles entre zones |
+| Lliurable | Commutadors configurats i matriu de comunicació signada |
+| Criteri d'acceptació | Les 12 proves de la matriu donen el resultat esperat |
+| Responsable i esforç | Tècnica de xarxes, 16 hores |
+| Exclou | Cablatge nou |
+
+Un paquet de treball té una mida raonable si es pot assignar a una persona, estimar i donar per acabat **sense discussions**.
+
+### Construir una matriu de decisió honesta
+
+1. **Descartar** les opcions que no compleixen un requisit obligatori. No es puntuen.
+2. Fixar els **pesos abans** de mirar les opcions, i que sumin 100 %.
+3. Definir què vol dir cada puntuació (10 = compleix sense limitacions; 5 = amb una limitació assumible).
+4. Puntuar amb **evidència**: documentació, prova o oferta.
+5. **Sensibilitat:** si un canvi de 5 punts en un pes fa canviar el guanyador, s'ha de dir i justificar amb arguments.
+
 ## Glossari
 
 | Terme | Definició |
@@ -326,12 +416,59 @@ Totes dues són necessàries. Un sistema perfectament configurat segons un disse
 
 ## Autoavaluació
 
-1. Escriu dos objectius específics SMART per a un projecte de còpies de seguretat d'una pime.
-2. Fes una EDT de tres nivells per a la instal·lació d'una xarxa Wi-Fi a una escola. Comprova que compleix la regla del 100 %.
-3. Construeix una matriu de decisió ponderada per triar entre tres hipervisors. Justifica els pesos abans de puntuar.
-4. Un servidor costa 4.500 €, té una vida útil de 4 anys i un valor residual de 500 €. Quina és l'amortització anual?
-5. Explica la diferència entre lísing i rènting. Quin recomanaries per als ordinadors d'una oficina i per què?
-6. Posa un exemple d'un sistema que passa la verificació però no la validació.
+Intenteu respondre abans d'obrir la resposta. En les preguntes obertes, la resposta és un **model**: n'hi pot haver d'altres d'igual de bones.
+
+??? question "1. Escriu dos objectius específics SMART per a un projecte de còpies de seguretat d'una pime."
+    1. «Abans del 30 d'abril, fer còpies diàries automàtiques del 100 % dels servidors, amb una còpia fora de l'edifici, i un 98 % de còpies correctes al mes.»
+    2. «Abans de l'acceptació, restaurar un servidor complet en menys de 4 hores, amb una prova documentada i signada pel client.»
+
+    Comproveu les cinc lletres: específic, mesurable, assolible, rellevant i **amb data**.
+
+??? question "2. Fes una EDT de tres nivells per a la instal·lació d'una xarxa Wi-Fi a una escola. Comprova que compleix la regla del 100 %."
+    ```text
+    1 Xarxa Wi-Fi de l'escola
+    ├── 1.1 Disseny
+    │   ├── 1.1.1 Estudi de cobertura
+    │   └── 1.1.2 Pla de canals, xarxes i seguretat
+    ├── 1.2 Infraestructura
+    │   ├── 1.2.1 Cablatge i alimentació PoE
+    │   └── 1.2.2 Muntatge dels punts d'accés
+    ├── 1.3 Configuració
+    │   ├── 1.3.1 Controlador i SSID
+    │   └── 1.3.2 Autenticació i xarxa de convidats
+    ├── 1.4 Proves i posada en servei
+    │   ├── 1.4.1 Mesures de cobertura
+    │   └── 1.4.2 Proves de càrrega
+    └── 1.5 Gestió, documentació i formació
+        ├── 1.5.1 Manuals i formació
+        └── 1.5.2 Seguiment i tancament
+    ```
+
+    Regla del 100 %: sumant els fills s'obté **tot** el treball del pare, ni més ni menys. L'oblit habitual és la branca 1.5.
+
+??? question "3. Construeix una matriu de decisió ponderada per triar entre tres hipervisors. Justifica els pesos abans de puntuar."
+    Exemple per a una pime que ja té coneixements de Linux:
+
+    | Criteri | Pes | Opció A | Opció B | Opció C |
+    | :--- | :---: | :---: | :---: | :---: |
+    | Cost a 5 anys | 30 % | 9 | 5 | 7 |
+    | Coneixement de l'equip | 25 % | 8 | 6 | 5 |
+    | Còpies i alta disponibilitat | 25 % | 7 | 9 | 7 |
+    | Suport del fabricant | 20 % | 6 | 9 | 8 |
+    | **Total** | 100 % | **7,65** | **7,05** | **6,70** |
+
+    A: 2,7 + 2 + 1,75 + 1,2. Els pesos es justifiquen amb les restriccions del client: el pressupost és limitat i no hi ha contracte de suport extern. Primer s'han hagut de descartar les opcions incompatibles amb el maquinari.
+
+??? question "4. Un servidor costa 4.500 €, té una vida útil de 4 anys i un valor residual de 500 €. Quina és l'amortització anual?"
+    (4.500 − 500) / 4 = **1.000 € l'any**. Al final del quart any, el valor comptable és el residual, 500 €.
+
+??? question "5. Explica la diferència entre lísing i rènting. Quin recomanaries per als ordinadors d'una oficina i per què?"
+    El **lísing** és un lloguer a llarg termini amb **opció de compra** al final; el manteniment sol anar a càrrec del client. El **rènting** inclou manteniment i substitució, i en acabar es retorna l'equip.
+
+    Per als ordinadors d'oficina, normalment **rènting**: envelleixen en 4 o 5 anys, la quota és previsible i una avaria la resol el proveïdor. Si l'empresa els vol conservar més temps i té personal tècnic, la compra surt més barata. Cal comparar el total de les quotes.
+
+??? question "6. Posa un exemple d'un sistema que passa la verificació però no la validació."
+    Una VPN configurada **exactament** com deia l'especificació, amb certificat i doble factor: totes les proves tècniques passen (**verificació**: s'ha construït bé). Però el personal comercial treballa amb tauletes on el client no es pot instal·lar, i ningú no la fa servir (**validació**: no era el que calia).
 
 ## Relació amb el projecte
 

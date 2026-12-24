@@ -318,6 +318,93 @@ El disseny (RA2) descriu com havia de ser el sistema. La documentació **tal com
 
 ---
 
+## Aprofundiment
+
+### Camí crític: un cas amb dues bifurcacions
+
+Renovació de la xarxa d'una oficina:
+
+| Activitat | Dies | Pred. | IMD | FMD | IMT | FMT | Folgança |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| A Relleu i disseny | 2 | — | 0 | 2 | 0 | 2 | **0** |
+| B Compra i recepció | 5 | A | 2 | 7 | 2 | 7 | **0** |
+| C Preparar el cablatge | 3 | A | 2 | 5 | 6 | 9 | 4 |
+| D Configuració al taller | 2 | B | 7 | 9 | 7 | 9 | **0** |
+| E Instal·lació i migració | 4 | C, D | 9 | 13 | 9 | 13 | **0** |
+| F Proves | 3 | E | 13 | 16 | 13 | 16 | **0** |
+| G Documentació | 2 | E | 13 | 15 | 14 | 16 | 1 |
+| H Acceptació | 1 | F, G | 16 | 17 | 16 | 17 | **0** |
+
+Camí crític: **A → B → D → E → F → H, 17 dies**. Què se'n treu:
+
+- El que marca el termini és **la compra**, no la feina tècnica. Demanar el material abans val més que treballar més de pressa.
+- Escurçar C no serveix de res: té 4 dies de marge.
+- Si C s'endarrereix 5 dies, **passa a ser crítica** i el projecte s'allarga 1 dia. El camí crític canvia: s'ha de recalcular a cada seguiment.
+
+Per escurçar el termini hi ha dues tècniques: **afegir recursos** a activitats crítiques (*crashing*, costa diners) o **encavalcar** activitats (*fast tracking*, augmenta el risc). Per exemple, començar la documentació durant la migració.
+
+### Quina probabilitat hi ha de complir?
+
+PERT també dona la **incertesa** de cada activitat: desviació = (P − O) / 6. Per a les activitats crítiques:
+
+| Activitat | O | M | P | Esperada | Variància |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| A | 1 | 2 | 3 | 2,00 | 0,11 |
+| B | 3 | 5 | 9 | 5,33 | 1,00 |
+| D | 1 | 2 | 3 | 2,00 | 0,11 |
+| E | 3 | 4 | 7 | 4,33 | 0,44 |
+| F | 2 | 3 | 5 | 3,17 | 0,25 |
+| H | 1 | 1 | 1 | 1,00 | 0,00 |
+| **Total** | | | | **17,83** | **1,92** |
+
+Desviació del total: √1,92 = **1,38 dies** (se sumen les variàncies, no les desviacions). Suposant una distribució normal:
+
+- complir en 18 dies: poc més del 50 %;
+- complir en 20 dies: (20 − 17,83) / 1,38 = 1,57 → aproximadament el **94 %**.
+
+Comprometre's a 17 dies seria apostar a cara o creu. Al client se li ofereix el termini amb una confiança raonable, i es controla sobretot B, que aporta més de la meitat de la incertesa.
+
+### Un pla de tall, hora a hora
+
+Migració d'un servidor de fitxers un divendres:
+
+| Hora | Acció | Responsable | Verificació | Punt de decisió |
+| :---: | :--- | :--- | :--- | :--- |
+| 17:30 | Avís als usuaris i còpia final | Administradora | Còpia correcta i **restauració de prova** | Si falla, **no es comença** |
+| 18:30 | Bloqueig d'escriptura al servidor antic | Administradora | Cap fitxer obert | |
+| 18:45 | Última sincronització | Tècnic | Mateix nombre de fitxers i mida | |
+| 20:00 | Canvi de noms i permisos | Tècnic | Accés amb un usuari de cada grup | |
+| **21:00** | **Seguir o tornar enrere?** | Cap de projecte | Llista de 10 proves | **Límit de marxa enrere** |
+| 21:30 | Reactivar les còpies al servidor nou | Administradora | Primera còpia feta | |
+| Dilluns 8:00 | Suport presencial | Tots dos | Incidències registrades | |
+
+L'**hora límit** es calcula cap enrere: si tornar al sistema antic costa dues hores i a les 23:00 tothom ha de poder treballar, la decisió no pot passar de les 21:00. S'ha d'escriure abans, perquè a mig tall tothom vol «provar una cosa més».
+
+### Registre de riscos amb números
+
+| Risc | Prob. (1–5) | Impacte (1–5) | Nivell | Resposta | Disparador |
+| :--- | :---: | :---: | :---: | :--- | :--- |
+| El material arriba tard | 4 | 4 | **16** | Reduir: demanar-lo el primer dia, proveïdor alternatiu | Sense confirmació en 48 h |
+| La còpia no es pot restaurar | 2 | 5 | **10** | Evitar: provar-la abans del tall | Error a la prova |
+| Baixa d'un membre de l'equip | 2 | 3 | 6 | Reduir: documentar i fer feina en parelles | Absència de més de 2 dies |
+| Un usuari troba lent el sistema | 3 | 2 | 6 | Acceptar i mesurar | Més de 5 queixes |
+
+Les quatre respostes són **evitar, reduir, transferir** (assegurança, subcontractació) i **acceptar**. Sense **disparador** ni responsable, el registre és un document decoratiu.
+
+### Un SOP complet
+
+**SOP-07 · Donar d'alta una persona nova.** *Versió 1.2. Responsable: administració de sistemes. Durada: 20 minuts.*
+
+1. **Condició prèvia:** petició signada pel departament de personal, amb data d'inici i lloc de treball.
+2. Crear el compte amb el nom `nom.cognom` i contrasenya temporal d'un sol ús. *Verificació: el compte surt a la unitat organitzativa correcta.*
+3. Afegir-lo **només** als grups del lloc de treball. *Verificació: comparar amb la taula de rols, no amb el compte d'un company.*
+4. Registrar el segon factor en persona. *Verificació: inici de sessió complet.*
+5. Comunicar la contrasenya per un canal diferent del correu.
+6. **Marxa enrere:** deshabilitar el compte, no esborrar-lo.
+7. **Registre:** tancar la petició amb data i autoria.
+
+Un bon SOP el pot executar **una altra persona** sense preguntar. És la prova que cal fer abans d'aprovar-lo.
+
 ## Glossari
 
 | Terme | Definició |
@@ -336,14 +423,64 @@ El disseny (RA2) descriu com havia de ser el sistema. La documentació **tal com
 
 ## Autoavaluació
 
-1. Calcula el camí crític d'un projecte amb aquestes activitats: A (2 dies), B (3, després d'A), C (1, després d'A), D (2, després de B i C), E (1, després de D). Quina folgança té C?
-2. Calcula la durada esperada PERT d'una tasca amb O = 1, M = 2 i P = 9 hores.
-3. Quines autoritzacions necessites abans de fer un escaneig de vulnerabilitats a la xarxa d'un client? Què hi ha de constar?
-4. Escriu el procediment operatiu, amb verificació i marxa enrere, per actualitzar el firmware d'un commutador.
-5. Identifica tres riscos laborals en la instal·lació d'un rack en un fals terra i proposa'n les mesures preventives.
-6. En una matriu RACI, per què només hi pot haver una A per activitat?
-7. Quina part d'un projecte de renovació de xarxa i servidors triaries per executar com a pilot? Justifica-ho amb els quatre criteris de 3.9\*.
-8. Indica tres diferències entre el manual de l'administrador i la guia d'usuari d'un mateix servei d'accés remot.
+Intenteu respondre abans d'obrir la resposta. En les preguntes obertes, la resposta és un **model**: n'hi pot haver d'altres d'igual de bones.
+
+??? question "1. Calcula el camí crític d'un projecte amb aquestes activitats: A (2 dies), B (3, després d'A), C (1, després d'A), D (2, després de B i C), E (1, després de D). Quina folgança té C?"
+    | Activitat | Durada | IMD | FMD | IMT | FMT | Folgança |
+    | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+    | A | 2 | 0 | 2 | 0 | 2 | 0 |
+    | B | 3 | 2 | 5 | 2 | 5 | 0 |
+    | C | 1 | 2 | 3 | 4 | 5 | **2** |
+    | D | 2 | 5 | 7 | 5 | 7 | 0 |
+    | E | 1 | 7 | 8 | 7 | 8 | 0 |
+
+    Camí crític **A → B → D → E: 8 dies**. C té **2 dies** de folgança.
+
+??? question "2. Calcula la durada esperada PERT d'una tasca amb O = 1, M = 2 i P = 9 hores."
+    (1 + 4 × 2 + 9) / 6 = 18 / 6 = **3 hores**. És més que la més probable (2 h) perquè el cas pessimista pesa.
+
+??? question "3. Quines autoritzacions necessites abans de fer un escaneig de vulnerabilitats a la xarxa d'un client? Què hi ha de constar?"
+    Autorització **per escrit** de qui té potestat sobre els sistemes (no n'hi ha prou amb el contacte tècnic). Si hi ha serveis en un proveïdor, també les seves condicions.
+
+    Hi ha de constar: qui autoritza i qui executa, adreces i sistemes **inclosos i exclosos**, tipus de proves permeses, dates i horari, contacte d'emergència, tractament i destrucció de la informació, confidencialitat i signatures. Sense autorització pot ser delicte.
+
+??? question "4. Escriu el procediment operatiu, amb verificació i marxa enrere, per actualitzar el firmware d'un commutador."
+    1. **Prèvia:** finestra aprovada, avís als usuaris, imatge oficial amb el resum verificat, model i espai comprovats, accés per consola.
+    2. Desar la configuració fora de l'equip. *Verificació: el fitxer s'obre i és complet.*
+    3. Copiar-hi la imatge nova **sense esborrar l'antiga**. *Verificació: resum correcte.*
+    4. Indicar la imatge d'arrencada, desar i reiniciar.
+    5. *Verificació:* versió nova, ports i troncals actius, VLAN, veïns, i accés des d'un equip de cada VLAN.
+    6. **Marxa enrere:** si en 20 minuts alguna prova falla, tornar a arrencar amb la imatge antiga i restaurar la configuració.
+    7. **Registre:** hora, versions, resultat i incidències.
+
+??? question "5. Identifica tres riscos laborals en la instal·lació d'un rack en un fals terra i proposa'n les mesures preventives."
+    | Risc | Mesures |
+    | :--- | :--- |
+    | Caiguda per obertures del fals terra | Senyalitzar i tancar la zona, obrir només les lloses imprescindibles, tapar-les en acabar |
+    | Sobreesforç o atrapament en moure el rack i els equips | Mitjans mecànics, dues persones, calçat i guants, equips pesants a baix |
+    | Contacte elèctric amb cables sota el terra | Treball sense tensió fet per personal qualificat, comprovació prèvia, eines aïllades |
+
+    També cal comprovar que la llosa aguanta el pes del rack ple.
+
+??? question "6. En una matriu RACI, per què només hi pot haver una A per activitat?"
+    La **A** és qui respon del resultat i té l'última paraula. Amb dues, cadascuna pot suposar que ho fa l'altra, i en un desacord ningú no pot decidir. En canvi, de R n'hi pot haver diverses.
+
+??? question "7. Quina part d'un projecte de renovació de xarxa i servidors triaries per executar com a pilot? Justifica-ho amb els quatre criteris de 3.9\*."
+    Exemple: **una planta**, amb el seu commutador, dues VLAN, el Wi-Fi i un servei migrat (fitxers).
+
+    - **Representativitat:** inclou xarxa, sistemes, serveis i seguretat, com la resta del projecte.
+    - **Risc:** prova el que l'equip no ha fet mai, la migració amb usuaris reals, i es pot tornar enrere.
+    - **Verificabilitat:** hi ha proves clares de connectivitat, segmentació i restauració.
+    - **Abast assumible:** es pot fer amb el material i les hores disponibles.
+
+??? question "8. Indica tres diferències entre el manual de l'administrador i la guia d'usuari d'un mateix servei d'accés remot."
+    | | Manual de l'administrador | Guia d'usuari |
+    | :--- | :--- | :--- |
+    | Objectiu | Mantenir i recuperar el servei | Connectar-se i treballar |
+    | Llenguatge | Tècnic, amb ordres i fitxers | Planer, amb captures i passos |
+    | Contingut | Certificats, comptes, registres, còpies, actualitzacions | Instal·lar el client, entrar, què fer si falla i a qui trucar |
+
+    El manual de l'administrador és **restringit**; la guia, no, i no ha de revelar dades internes.
 
 ## Relació amb el projecte
 

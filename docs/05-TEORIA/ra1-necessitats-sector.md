@@ -129,7 +129,7 @@ Una oportunitat és una **necessitat que encara no està ben resolta** i per la 
 
 ### Tendències que generen oportunitats en sistemes i ciberseguretat
 
-- **Normativa de ciberseguretat** més exigent (directiva NIS2 i la seva transposició, Esquema Nacional de Seguretat per al sector públic i els seus proveïdors).
+- **Normativa de ciberseguretat** més exigent (directiva europea NIS2, que a finals de 2026 Espanya encara no havia transposat; Esquema Nacional de Seguretat per al sector públic i els seus proveïdors).
 - **Serveis gestionats:** moltes pimes no poden tenir personal TIC propi i prefereixen pagar una quota.
 - **Núvol híbrid** i migracions.
 - **Fi de suport** de sistemes operatius i aplicacions, que obliga a renovar.
@@ -192,12 +192,18 @@ El mètode **MoSCoW** classifica els requeriments en: **Must** (imprescindibles)
 
 | Obligació | En què consisteix | Qui hi està obligat |
 | :--- | :--- | :--- |
-| **Alta censal** (models 036/037) | Declarar l'inici de l'activitat a l'Agència Tributària | Tota persona o empresa que comença una activitat |
+| **Alta censal** (model 036; el 037 simplificat es va suprimir el febrer de 2025) | Declarar l'inici de l'activitat a l'Agència Tributària | Tota persona o empresa que comença una activitat |
 | **Impost sobre activitats econòmiques (IAE)** | Impost municipal per exercir una activitat | Alta obligatòria; n'estan exemptes les persones físiques i les empreses que facturen menys d'1 milió d'euros |
 | **IVA** | Impost sobre el consum que es repercuteix a les factures (tipus general del 21 %) i es liquida trimestralment | Empreses i professionals |
 | **IRPF** | Impost sobre la renda de les persones físiques; les empreses hi practiquen retencions (nòmines, professionals) | Persones autònomes; retencions, totes les empreses |
 | **Impost sobre societats** | Impost sobre els beneficis de les societats | Societats (SL, SA, cooperatives…) |
-| **Facturació** | Requisits de les factures i, progressivament, factura electrònica obligatòria entre empreses | Empreses i professionals |
+| **Facturació** | Requisits de les factures, **factura electrònica** entre empreses (RD 238/2026) i programes adaptats a **VERI\*FACTU** (RD 1007/2023); vegeu el calendari a sota | Empreses i professionals |
+
+!!! info "Calendari de facturació (desembre de 2026)"
+    - **Factura electrònica entre empreses:** obligatòria des del 6 d'octubre de 2027 per a les que facturen més de 8 milions d'euros, i des del 6 d'octubre de 2028 per a la resta.
+    - **Programes adaptats a VERI\*FACTU:** abans del 6 d'octubre de 2028. Ho fixa el Reial decret llei 43/2026 (BOE del 25 de novembre), convalidat pel Congrés el 22 de desembre de 2026.
+
+    Aquests terminis s'han ajornat diverses vegades: **comproveu-los al BOE** abans de citar-los a la memòria.
 
 ### Obligacions laborals
 
@@ -222,7 +228,7 @@ La **Llei 31/1995 de prevenció de riscos laborals** obliga l'empresa a **avalua
 ### Altres obligacions que afecten els projectes de sistemes
 
 - **Protecció de dades:** Reglament general de protecció de dades (RGPD) i Llei orgànica 3/2018 (LOPDGDD). Si el projecte accedeix a dades personals del client, cal un **contracte d'encàrrec del tractament**.
-- **Ciberseguretat:** Esquema Nacional de Seguretat (Reial decret 311/2022) per al sector públic i els seus proveïdors; directiva NIS2 per a entitats essencials i importants.
+- **Ciberseguretat:** Esquema Nacional de Seguretat (Reial decret 311/2022) per al sector públic i els seus proveïdors; directiva NIS2 per a entitats essencials i importants (pendent de llei de transposició a finals de 2026: comproveu-ne l'estat).
 - **Serveis de la societat de la informació:** Llei 34/2002 (LSSI), si el projecte inclou serveis web o comerç electrònic.
 - **Residus d'aparells elèctrics i electrònics (RAEE):** els equips retirats s'han de gestionar per un gestor autoritzat.
 
@@ -252,7 +258,7 @@ La **Llei 31/1995 de prevenció de riscos laborals** obliga l'empresa a **avalua
 1. **Requisits:** mida de l'empresa, sector, territori, que no tingui deutes amb Hisenda ni amb la Seguretat Social.
 2. **Despeses subvencionables:** què cobreix (maquinari, programari, consultoria) i què no.
 3. **Terminis:** de sol·licitud, d'execució i de justificació.
-4. **Règim de *minimis*:** límit d'ajuts públics que pot rebre una empresa en tres anys.
+4. **Règim de *minimis*:** límit d'ajuts públics que pot rebre una empresa: amb caràcter general, 300.000 € en tres anys (Reglament UE 2023/2831).
 5. **Vigència:** els programes canvien cada any. Cal citar la **convocatòria concreta** i comprovar que és oberta.
 
 ---
@@ -282,6 +288,80 @@ El guió de treball és el **pla per fer el projecte** (no el pla d'execució al
 
 ---
 
+## Aprofundiment
+
+### De la queixa a la necessitat
+
+El client gairebé mai no formula una necessitat: es queixa o demana un producte. La feina és **preguntar fins a arribar a la necessitat**.
+
+| El que diu el client | Què és | Pregunta útil | Necessitat |
+| :--- | :--- | :--- | :--- |
+| «Volem un servidor nou» | Solució | Què no podeu fer ara? | Els fitxers compartits han d'estar disponibles tota la jornada |
+| «Internet va fatal» | Símptoma | Quan, a qui i fent què? | Les videotrucades amb clients no s'han de tallar |
+| «Necessitem estar al núvol» | Moda | Què espereu guanyar-hi? | El personal comercial ha de treballar des de fora |
+| «Fem còpies, crec» | Risc | Quan vau restaurar per última vegada? | Poder recuperar la feina d'ahir en menys de 4 hores |
+
+Una necessitat ben escrita **no anomena cap tecnologia**. Si la frase conté un producte, encara és una solució.
+
+### Guió per a l'entrevista de diagnosi
+
+1. **Negoci:** què fa l'empresa? Què passa si s'aturen els sistemes una hora? I un dia?
+2. **Actius:** quins equips, serveis i dades hi ha? Qui els administra?
+3. **Dolor:** quines tres coses us fan perdre més temps?
+4. **Seguretat:** hi ha hagut incidents? Qui té accés a què? Què passa quan algú plega?
+5. **Futur:** quanta gent sereu d'aquí a tres anys? Obrireu seus?
+6. **Límits:** pressupost, terminis, normativa, coses que no es poden tocar.
+
+S'entrevista com a mínim **qui decideix, qui administra i qui fa servir** els sistemes: solen explicar tres realitats diferents.
+
+### Posar xifres a la necessitat
+
+Un problema amb un cost convenç; una opinió, no. **Cost d'una aturada:**
+
+> Persones afectades × cost horari × hores + marge perdut + cost de recuperació
+
+Una distribuïdora de 22 persones es queda sis hores sense ERP: 22 × 24 €/h × 6 h = 3.168 €, més 1.800 € de marge de comandes perdudes: **4.968 €** per incident. Amb dos incidents l'any, uns 9.900 €. Això dona un ordre de magnitud del que és raonable invertir per evitar-ho.
+
+Cal dir d'on surt cada xifra (dada del client, registre d'incidències, estimació pròpia) i ser prudent: potser no tothom està aturat del tot. Amb un 60 % d'afectació, el cost laboral baixa a 1.901 €.
+
+### Cas complet: de la necessitat al projecte
+
+| Pas | Exemple |
+| :--- | :--- |
+| Empresa | Clínica veterinària, 14 persones, dues seus |
+| Símptoma | «A la segona seu no veiem les fitxes fins a l'endemà» |
+| Necessitat | Consultar i actualitzar la història clínica des de les dues seus en temps real |
+| Requeriments funcionals | Accés simultani; registre de qui modifica què |
+| Requeriments no funcionals | Disponibilitat del 99,5 % en horari d'obertura; recuperació en menys de 4 h; trànsit xifrat |
+| Restriccions | 12.000 € i sense aturar la consulta |
+| Tipus de projecte | Integració i seguretat: interconnexió de seus, servidor central i còpies |
+| Normativa | RGPD (dades dels propietaris), contracte d'encàrrec del tractament, coordinació preventiva |
+| **Fora de l'abast** | Canviar el programa de gestió |
+
+### Requeriments: de vague a verificable
+
+| Vague | Verificable |
+| :--- | :--- |
+| «Ha d'anar ràpid» | Obrir una fitxa triga menys de 2 s amb 15 usuaris simultanis |
+| «Ha de ser segur» | Tots els accessos remots exigeixen doble factor; es comprova amb un compte de prova |
+| «Que no es perdin dades» | RPO d'1 hora i RTO de 4 hores, demostrats amb una restauració trimestral |
+| «Fàcil de fer servir» | Una persona nova crea una fitxa en menys de 5 minuts amb la guia |
+
+Prova ràpida: **si no sabeu quina prova faríeu per demostrar-ho, el requeriment encara és vague.**
+
+### DAFO que serveix per a alguna cosa
+
+El DAFO acaba amb el **CAME**: què es fa amb cada element.
+
+| Element | Acció | Exemple (equip de quatre estudiants) |
+| :--- | :--- | :--- |
+| Debilitat | **Corregir** | Poca experiència en atenció al client → assajar les entrevistes |
+| Amenaça | **Afrontar** | Grans proveïdors amb preus baixos → oferir proximitat i servei en català |
+| Fortalesa | **Mantenir** | Coneixement de programari lliure → documentar-lo com a valor |
+| Oportunitat | **Explotar** | Pimes que han de millorar la seguretat → oferta tancada i entenedora |
+
+Debilitats i fortaleses són **internes** (hi podem influir); amenaces i oportunitats, **externes**.
+
 ## Glossari
 
 | Terme | Definició |
@@ -298,12 +378,41 @@ El guió de treball és el **pla per fer el projecte** (no el pla d'execució al
 
 ## Autoavaluació
 
-1. Classifica una empresa de 35 persones que fabrica envasos i factura 8 M€ l'any. Quin tipus de pime és i quines necessitats TIC és probable que tingui?
-2. Escriu una necessitat i, a continuació, dues solucions diferents que la podrien resoldre. Per què és important separar-les?
-3. Fes l'anàlisi DAFO d'una gestoria amb 12 persones que encara fa còpies de seguretat en un disc USB.
-4. Converteix el requeriment «el correu ha de ser segur» en dos requeriments verificables.
-5. Quines obligacions de prevenció de riscos s'apliquen quan el vostre equip treballa al CPD d'un client? Quina norma regula la coordinació amb el client?
-6. On buscaries si hi ha ajuts vigents per a la ciberseguretat d'una pime a Catalunya? Quines quatre coses comprovaries d'un ajut abans de proposar-lo?
+Intenteu respondre abans d'obrir la resposta. En les preguntes obertes, la resposta és un **model**: n'hi pot haver d'altres d'igual de bones.
+
+??? question "1. Classifica una empresa de 35 persones que fabrica envasos i factura 8 M€ l'any. Quin tipus de pime és i quines necessitats TIC és probable que tingui?"
+    És una empresa **petita**: menys de 50 persones i fins a 10 M€ de facturació (la mitjana arriba a 250 persones). És industrial, del sector secundari.
+
+    Necessitats probables: ERP amb gestió d'estocs i producció, xarxa segmentada entre oficina i planta, còpies i recuperació, accés remot segur per a comercials i per al fabricant de la maquinària, factura electrònica i protecció contra el programari de segrest. Cal **confirmar-les** amb l'entrevista.
+
+??? question "2. Escriu una necessitat i, a continuació, dues solucions diferents que la podrien resoldre. Per què és important separar-les?"
+    **Necessitat:** «Si s'espatlla el servidor, hem de recuperar la feina en menys de quatre hores.»
+
+    **Solució 1:** còpies d'imatge a un equip local i a un segon lloc, amb un servidor de reserva. **Solució 2:** traslladar el servei a un proveïdor de núvol amb rèplica.
+
+    Separar-les permet comparar alternatives amb els mateixos criteris. Si es comença per la solució, no es pot demostrar que és la millor.
+
+??? question "3. Fes l'anàlisi DAFO d'una gestoria amb 12 persones que encara fa còpies de seguretat en un disc USB."
+    - **Debilitats:** còpies manuals, en un sol suport, connectat a l'equip; cap prova de restauració; dependència d'una persona.
+    - **Amenaces:** programari de segrest, robatori o incendi, obligacions del RGPD, terminis fiscals que no es poden ajornar.
+    - **Fortaleses:** plantilla petita, fàcil de formar; clientela fidel; volum de dades moderat.
+    - **Oportunitats:** ajuts a la digitalització; factura electrònica com a servei nou per als clients.
+
+    Acció prioritària: còpies automàtiques amb una còpia fora de l'oficina i una de desconnectada, i una prova de restauració.
+
+??? question "4. Converteix el requeriment «el correu ha de ser segur» en dos requeriments verificables."
+    1. «Tots els usuaris accedeixen al correu amb un segon factor. Es comprova intentant entrar només amb la contrasenya: l'accés s'ha de denegar.»
+    2. «El domini publica SPF, DKIM i una política DMARC de quarantena o rebuig. Es comprova amb una consulta DNS i enviant un missatge falsificat de prova, que no ha d'arribar a la safata d'entrada.»
+
+??? question "5. Quines obligacions de prevenció de riscos s'apliquen quan el vostre equip treballa al CPD d'un client? Quina norma regula la coordinació amb el client?"
+    Avaluar els riscos i planificar la prevenció, formar i informar qui hi intervé, i donar equips de protecció (Llei 31/1995). Al CPD: risc elèctric (RD 614/2001), càrregues (RD 487/1997), soroll, fred i sistema d'extinció per gas.
+
+    La **coordinació amb el client** la regula el **RD 171/2004**: les dues empreses s'intercanvien informació sobre riscos i mesures **abans** de començar.
+
+??? question "6. On buscaries si hi ha ajuts vigents per a la ciberseguretat d'una pime a Catalunya? Quines quatre coses comprovaries d'un ajut abans de proposar-lo?"
+    A la web d'**ACCIÓ** i de l'Agència de Ciberseguretat de Catalunya, a **INCIBE** i Red.es, i a la Base de Dades Nacional de Subvencions.
+
+    Quatre comprovacions: que la convocatòria estigui **oberta**; que l'empresa compleixi els **requisits** (mida, sector, territori, sense deutes); que les despeses siguin **subvencionables** i no s'hagin fet abans del permès; i els **terminis i la compatibilitat** amb altres ajuts (*minimis*).
 
 ## Relació amb el projecte
 

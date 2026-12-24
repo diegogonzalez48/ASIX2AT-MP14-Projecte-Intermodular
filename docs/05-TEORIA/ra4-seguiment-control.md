@@ -297,6 +297,81 @@ Cada cas de prova té un identificador, el requeriment que cobreix, els passos, 
 
 ---
 
+## Aprofundiment
+
+### Valor guanyat: de la mesura a la previsió
+
+Projecte de 24.000 € (pressupost total, **BAC**). A meitat del calendari: PV = 12.000 €, EV = 10.200 € i AC = 11.900 €.
+
+| Càlcul | Resultat | Lectura |
+| :--- | :---: | :--- |
+| SPI = 10.200 / 12.000 | 0,85 | S'ha fet el 85 % del que tocava |
+| CPI = 10.200 / 11.900 | 0,857 | Cada euro gastat produeix 86 cèntims de feina |
+| **EAC** = BAC / CPI | **28.000 €** | Cost final si es continua igual |
+| **ETC** = EAC − AC | 16.100 € | El que falta per gastar |
+| **VAC** = BAC − EAC | −4.000 € | Sobrecost previst |
+| **TCPI** = (BAC − EV) / (BAC − AC) | 1,14 | Rendiment necessari a partir d'ara per acabar amb el pressupost |
+
+El TCPI és la dada més incòmoda. Si fins ara s'ha rendit a 0,86, passar a 1,14 no és creïble **sense canviar res**. Les opcions són reduir l'abast, negociar més pressupost o canviar la manera de treballar, i s'han de presentar al client **ara**, no al final.
+
+El perill de l'EV és com es mesura l'avanç. «Està al 90 %» no vol dir res. Regles objectives: **0/100** (només compta quan està acabat) o **50/50** (meitat en començar i meitat en acabar).
+
+### L'informe d'estat, en una pàgina
+
+| Apartat | Exemple |
+| :--- | :--- |
+| Situació | 🟡 En risc |
+| Avanç | SPI 0,85 · CPI 0,86 |
+| Fet aquest període | Segmentació acabada i provada (12 de 12 proves) |
+| Proper període | Migració de fitxers, dia 14 |
+| Problemes | Els punts d'accés arriben una setmana tard |
+| **Decisions que us demanem** | Autoritzar un model equivalent abans de dijous (sense sobrecost) |
+
+Primer la conclusió i **què es necessita del lector**. El semàfor té criteri: verd, SPI i CPI ≥ 0,95; groc, entre 0,85 i 0,95; vermell, per sota de 0,85.
+
+### Un SLA que es pugui complir
+
+Quan un servei depèn de diversos elements **en sèrie**, les disponibilitats es multipliquen:
+
+> Línia 99,5 % × tallafoc 99,9 % × servidor 99,8 % = **99,2 %** → 345 minuts d'aturada en un mes de 30 dies.
+
+Encara que cap element baixi del 99,5 %, el conjunt no arriba al 99,5 %. Comprometre un 99,9 % seria signar una penalització segura. Amb **redundància**, dos elements del 99 % en paral·lel donen 1 − 0,01² = **99,99 %**, però només si fallen de manera **independent**: dues línies pel mateix tub no ho són.
+
+Al text de l'SLA hi ha de constar: com es mesura i **des d'on**, l'horari, si el manteniment planificat compta, i què passa si no es compleix.
+
+### Llindars que no cansin
+
+| Mètrica | Avís | Crític | Per què |
+| :--- | :--- | :--- | :--- |
+| Disc | 80 % | 90 % | Cal temps per reaccionar; millor encara, **dies fins a omplir-se** |
+| CPU | > 85 % durant 15 min | > 95 % durant 15 min | Un pic curt és normal |
+| Còpia de seguretat | Més de 26 h sense cap de correcta | Més de 50 h | Detecta també la còpia que **no s'ha executat** |
+| Certificat | 21 dies | 7 dies | Amb certificats curts, la renovació automàtica ja hauria d'haver actuat |
+| Servei | 2 errors seguits | 5 errors seguits | Evita falses alarmes per un paquet perdut |
+
+Regla: **cada alerta ha de tenir una acció**. Si algú la rep i no ha de fer res, no és una alerta sinó una gràfica. Massa alertes fan que s'ignorin totes.
+
+**Previsió simple:** un disc d'1 TB té 640 GB ocupats i creix 9 GB per setmana. Arribarà al 80 % en (800 − 640) / 9 = **17,8 setmanes**. Aquesta dada justifica una compra abans que hi hagi cap urgència.
+
+### Un canvi, de principi a fi
+
+| Pas | Exemple |
+| :--- | :--- |
+| Petició | El client vol Wi-Fi per a visitants |
+| Anàlisi d'impacte | +14 h, +620 € de material, +3 dies; nova VLAN i regles; informació legal per als usuaris |
+| Alternatives | a) Ara, amb ampliació. b) Al tancament, com a segona fase |
+| Decisió | El client aprova la **b** per escrit |
+| Actualització | Registre de canvis; abast sense modificar; annex amb l'oferta |
+| Comunicació | A l'equip i a l'acta de seguiment |
+
+Acceptar petits canvis «de paraula» és la causa habitual que un projecte acabi tard sense que ningú sàpiga per què (**corrupció de l'abast**).
+
+### Anàlisi de causa: els cinc perquès
+
+> El servidor de fitxers es va aturar. **Per què?** El disc estava ple. **Per què?** Els registres no es rotaven. **Per què?** El servei es va instal·lar a mà i no seguia la plantilla. **Per què?** La plantilla no és obligatòria. **Per què?** No hi ha cap revisió abans de passar a producció.
+
+Reiniciar resol la **incidència**. Buidar el disc evita la repetició immediata. Afegir la revisió prèvia resol el **problema**. L'informe posterior ha de buscar causes del **sistema**, no culpables: si la gent té por d'explicar què ha passat, no se n'aprèn res.
+
 ## Glossari
 
 | Terme | Definició |
@@ -317,15 +392,71 @@ Cada cas de prova té un identificador, el requeriment que cobreix, els passos, 
 
 ## Autoavaluació
 
-1. En una data de control, PV = 20.000 €, EV = 22.000 € i AC = 25.000 €. Calcula SV, CV, SPI i CPI i interpreta'ls.
-2. Defineix completament (fórmula, instrument, freqüència, objectiu i justificació) un indicador per a un servei de còpies de seguretat.
-3. Quants minuts d'aturada al mes permet un SLA del 99,9 %?
-4. Classifica per prioritat: «la impressora d'una planta no funciona» i «el correu de tota l'empresa no envia missatges». Justifica-ho amb impacte i urgència.
-5. Un client demana a mig projecte afegir una xarxa Wi-Fi per a visitants. Descriu els passos que seguiries abans de fer-ho.
-6. Redacta tres escenaris de prova d'acceptació, en llenguatge d'usuari, per a un servei d'accés remot.
-7. Quina diferència hi ha entre el PCAP i el PPT d'una licitació pública?
-8. Defineix què monitoraries, amb quins llindars i a qui alertaries per a un servidor de fitxers.
-9. Escriu tres casos de prova (amb resultat esperat i evidència) per verificar la segmentació d'una xarxa en tres zones.
+Intenteu respondre abans d'obrir la resposta. En les preguntes obertes, la resposta és un **model**: n'hi pot haver d'altres d'igual de bones.
+
+??? question "1. En una data de control, PV = 20.000 €, EV = 22.000 € i AC = 25.000 €. Calcula SV, CV, SPI i CPI i interpreta'ls."
+    - SV = 22.000 − 20.000 = **+2.000 €** i SPI = **1,10**: va **avançat**, s'ha fet un 10 % més del previst.
+    - CV = 22.000 − 25.000 = **−3.000 €** i CPI = **0,88**: va **per sobre del cost**.
+
+    Lectura: possiblement s'ha accelerat amb hores extra o subcontractació. Cal veure si l'avantatge de calendari val els 3.000 € i revisar la previsió final.
+
+??? question "2. Defineix completament (fórmula, instrument, freqüència, objectiu i justificació) un indicador per a un servei de còpies de seguretat."
+    **Èxit de les còpies** = còpies correctes / còpies programades × 100.
+
+    - **Instrument:** informe del programa de còpies, recollit pel monitoratge.
+    - **Freqüència:** diària; valor mensual a l'informe.
+    - **Objectiu:** ≥ 98 % mensual i mai dos dies seguits sense còpia d'un servidor.
+    - **Justificació:** detecta errors silenciosos. Es complementa amb el resultat de la **prova trimestral de restauració**, perquè una còpia «correcta» pot no ser restaurable.
+
+??? question "3. Quants minuts d'aturada al mes permet un SLA del 99,9 %?"
+    En un mes de 30 dies: 30 × 24 × 60 = 43.200 minuts; el 0,1 % són **43,2 minuts**. En un mes de 31 dies, 44,6.
+
+??? question "4. Classifica per prioritat: «la impressora d'una planta no funciona» i «el correu de tota l'empresa no envia missatges». Justifica-ho amb impacte i urgència."
+    - **Correu de tota l'empresa:** impacte **alt** (tothom) i urgència **alta** (atura la feina i els clients) → prioritat **crítica (P1)**.
+    - **Impressora d'una planta:** impacte **mitjà o baix** (una planta) i urgència **baixa o mitjana** si hi ha una altra impressora a prop → **P3 o P4**.
+
+    La prioritat pot canviar amb el context: si la impressora fa els albarans i sense albarans no surten els camions, la urgència puja.
+
+??? question "5. Un client demana a mig projecte afegir una xarxa Wi-Fi per a visitants. Descriu els passos que seguiries abans de fer-ho."
+    1. Registrar la petició per escrit i no dir que sí de seguida.
+    2. Comprovar que no era dins de l'abast.
+    3. Analitzar-ne l'impacte: hores, material, calendari, seguretat (VLAN aïllada) i aspectes legals.
+    4. Presentar alternatives amb cost i termini.
+    5. Obtenir la decisió **signada** del client.
+    6. Actualitzar abast, calendari, pressupost i proves, i comunicar-ho a l'equip.
+
+??? question "6. Redacta tres escenaris de prova d'acceptació, en llenguatge d'usuari, per a un servei d'accés remot."
+    1. «Des de casa, entro amb el meu usuari i el codi del mòbil i obro el document *Pressupost.xlsx* de la carpeta del meu departament. Espero veure'l en menys de 10 segons.»
+    2. «Intento entrar posant malament el codi. Espero un missatge clar i no poder accedir.»
+    3. «Estic connectat i em cau la Wi-Fi un minut. Espero poder continuar sense perdre el que havia escrit.»
+
+    Cada escenari porta espai per a resultat, observacions, data i signatura.
+
+??? question "7. Quina diferència hi ha entre el PCAP i el PPT d'una licitació pública?"
+    El **PCAP** (plec de clàusules administratives particulars) fixa les condicions **jurídiques i econòmiques**: procediment, solvència, criteris d'adjudicació, pagaments i penalitats. El **PPT** (plec de prescripcions tècniques) diu **què** s'ha de fer i amb quines característiques. Una oferta pot quedar exclosa per incomplir qualsevol dels dos.
+
+??? question "8. Defineix què monitoraries, amb quins llindars i a qui alertaries per a un servidor de fitxers."
+    | Què | Avís / crític | A qui |
+    | :--- | :--- | :--- |
+    | Espai de disc | 80 % / 90 % | Administració de sistemes, per correu; crític, per missatge |
+    | Servei de fitxers accessible | 2 errors / 5 errors | Guàrdia |
+    | Latència del disc | > 20 ms / > 50 ms durant 10 min | Administració |
+    | Salut del RAID | — / qualsevol disc degradat | Administració, immediat |
+    | Còpia de seguretat | > 26 h / > 50 h | Administració i responsable del servei |
+    | Molts fitxers modificats de cop | Segons el comportament habitual | Responsable de seguretat (possible segrest) |
+
+    Els valors s'ajusten després d'unes setmanes de mesures reals.
+
+??? question "9. Escriu tres casos de prova (amb resultat esperat i evidència) per verificar la segmentació d'una xarxa en tres zones."
+    Zones: usuaris, servidors i convidats.
+
+    | Cas | Acció | Resultat esperat | Evidència |
+    | :--- | :--- | :--- | :--- |
+    | 1 | Des d'usuaris, obrir la web interna per HTTPS | **Funciona** | Captura i registre del tallafoc: permès |
+    | 2 | Des d'usuaris, connectar per SSH a un servidor | **Es bloqueja** | `nc -vz` amb temps esgotat i registre: denegat |
+    | 3 | Des de convidats, provar tots els servidors i navegar per Internet | Interns **bloquejats**, Internet **funciona** | Sortida de l'escaneig i registre |
+
+    Hi ha d'haver casos **positius i negatius**: si només es prova el que ha de funcionar, una xarxa sense cap filtre també passaria.
 
 ## Relació amb el projecte
 
