@@ -248,6 +248,10 @@ En projectes llargs, és habitual facturar per **fites certificades**: el client
 
 Cada document porta un **control de versions** (número, data, autor, canvis). Els documents es desen en un lloc únic i compartit, i es fa servir sempre la versió vigent. Un sistema de control de versions com Git permet saber qui ha canviat què i quan.
 
+!!! tip "Per treballar amb Git en equip: Git segur"
+    Material opcional. La [L3 de Git segur](https://diegogonzalez48.github.io/Git-Segur/l03-equip/) explica com repartir la feina amb branques, propostes i revisions, i les [plantilles](https://diegogonzalez48.github.io/Git-Segur/annexos/plantilles/) porten una llista de comprovació per al repositori de l'equip.
+    No hi pugeu contrasenyes ni dades de clients. Els noms dels commits es poden canviar: no són, per si sols, cap prova de qui ha fet cada cosa.
+
 ---
 
 !!! info "Criteris afegits (*) a partir de l'antic RA5"
