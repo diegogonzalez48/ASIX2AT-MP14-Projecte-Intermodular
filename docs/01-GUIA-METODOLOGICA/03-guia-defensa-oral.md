@@ -15,6 +15,13 @@ La defensa oral té una durada màxima de **15 minuts d'exposició** seguits de 
 7. **Demostració / Evidències del laboratori (2 min):** Captures clau o demostració en directe dels serveis desplegats i auditats.
 8. **Conclusions i línies futures (30 s):** Grau d'assoliment dels objectius i possibles ampliacions (alta disponibilitat, cloud híbrid, etc.).
 
+!!! tip "Preparar la demostració i les diapositives"
+    Material opcional del curs [Demos segures](https://diegogonzalez48.github.io/Demos-Segures/):
+
+    - [Guió de 90 segons](https://diegogonzalez48.github.io/Demos-Segures/l0-que/): abans, després i una prova que ha de fallar.
+    - [Pantalla neta](https://diegogonzalez48.github.io/Demos-Segures/l1-pantalla/): que no s'escapi cap contrasenya.
+    - [Plantilla de diapositives](https://diegogonzalez48.github.io/Demos-Segures/l6-diapositives/) i [vídeo de respatller](https://diegogonzalez48.github.io/Demos-Segures/l7-defensa/), per si falla el directe. El vídeo no substitueix la defensa.
+
 ## Consells clau per a la nota màxima
 - **No llegeixis les diapositives:** Utilitza diagrames visuals, esquemes i xifres clau; el discurs l'aportes tu.
 - **Domina el "per què":** Les preguntes del tribunal aniran dirigides a comprovar per què has triat una tecnologia o configuració i com resoldries una caiguda o incident de seguretat.
