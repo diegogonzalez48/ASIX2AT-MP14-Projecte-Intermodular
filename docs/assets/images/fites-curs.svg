@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 344" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">El curs, en 33 setmanes</title>
+<desc id="d">Fita 1, setmanes 1 a 5, lliurament E1. Fita 2, setmanes 6 a 12, lliurament E2. Fita 3, setmanes 13 a 23, lliuraments E3 i E4. Fita 4, setmanes 24 a 33: memòria i evidències a la setmana 31 i defensa a les setmanes 32 i 33.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="342" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">El curs, en 33 setmanes</text>
+<rect x="29.0" y="60" width="268.54545454545456" height="28" rx="5" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="163.27272727272728" y="79" font-size="14" fill="#48606a" text-anchor="middle" font-weight="600">1r trimestre</text>
+<rect x="299.54545454545456" y="60" width="246.0" height="28" rx="5" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="422.5454545454546" y="79" font-size="14" fill="#48606a" text-anchor="middle" font-weight="600">2n trimestre</text>
+<rect x="547.5454545454546" y="60" width="223.45454545454547" height="28" rx="5" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="659.2727272727273" y="79" font-size="14" fill="#48606a" text-anchor="middle" font-weight="600">3r trimestre</text>
+<rect x="29.0" y="98" width="110.72727272727273" height="76" rx="7" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<text x="84.36363636363637" y="121" font-size="16" fill="#00695c" text-anchor="middle" font-weight="700">Fita 1</text>
+<text x="84.36363636363637" y="142" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">RA1</text>
+<text x="84.36363636363637" y="162" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">30 h</text>
+<rect x="141.72727272727275" y="98" width="155.8181818181818" height="76" rx="7" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.5"/>
+<text x="219.63636363636365" y="121" font-size="16" fill="#0b57a4" text-anchor="middle" font-weight="700">Fita 2</text>
+<text x="219.63636363636365" y="142" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">RA2</text>
+<text x="219.63636363636365" y="162" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">42 h</text>
+<rect x="299.54545454545456" y="98" width="246.0" height="76" rx="7" fill="#fdeedd" stroke="#a34700" stroke-width="1.5"/>
+<text x="422.54545454545456" y="121" font-size="16" fill="#a34700" text-anchor="middle" font-weight="700">Fita 3</text>
+<text x="422.54545454545456" y="142" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">RA3 i RA4</text>
+<text x="422.54545454545456" y="162" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">66 h</text>
+<rect x="547.5454545454546" y="98" width="223.45454545454547" height="76" rx="7" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.5"/>
+<text x="659.2727272727274" y="121" font-size="16" fill="#6a3d9a" text-anchor="middle" font-weight="700">Fita 4</text>
+<text x="659.2727272727274" y="142" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">validar i defensar</text>
+<text x="659.2727272727274" y="162" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">60 h</text>
+<text x="39.27272727272727" y="194" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">1</text>
+<text x="129.45454545454547" y="194" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">5</text>
+<text x="287.27272727272725" y="194" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">12</text>
+<text x="535.2727272727273" y="194" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">23</text>
+<text x="715.6363636363636" y="194" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">31</text>
+<text x="760.7272727272727" y="194" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">33</text>
+<polyline points="129.45454545454547,202 129.45454545454547,218 129.45454545454547,230" fill="none" stroke="#00695c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="106.45454545454547" y="231.1" width="46" height="23.8" rx="6" fill="#ffffff" stroke="#00695c" stroke-width="1.2"/>
+<text x="129.45454545454547" y="247.9" font-size="14" fill="#00695c" text-anchor="middle" font-weight="700">E1</text>
+<text x="129.45454545454547" y="272" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Avantprojecte</text>
+<polyline points="287.27272727272725,202 287.27272727272725,218 287.27272727272725,230" fill="none" stroke="#0b57a4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="264.27272727272725" y="231.1" width="46" height="23.8" rx="6" fill="#ffffff" stroke="#0b57a4" stroke-width="1.2"/>
+<text x="287.27272727272725" y="247.9" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">E2</text>
+<text x="287.27272727272725" y="272" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Disseny i pressupost</text>
+<polyline points="535.2727272727273,202 535.2727272727273,218 535.2727272727273,230" fill="none" stroke="#a34700" stroke-width="2" stroke-linejoin="round"/>
+<rect x="498.27272727272725" y="231.1" width="74" height="23.8" rx="6" fill="#ffffff" stroke="#a34700" stroke-width="1.2"/>
+<text x="535.2727272727273" y="247.9" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">E3 + E4</text>
+<text x="535.2727272727273" y="272" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Pla d&#x27;execució i qualitat</text>
+<polyline points="715.6363636363636,202 715.6363636363636,218 669.6363636363636,230" fill="none" stroke="#6a3d9a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="646.6363636363636" y="231.1" width="46" height="23.8" rx="6" fill="#ffffff" stroke="#6a3d9a" stroke-width="1.2"/>
+<text x="669.6363636363636" y="247.9" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="700">EV</text>
+<text x="669.6363636363636" y="272" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Memòria</text>
+<polyline points="749.4545454545455,202 749.4545454545455,218 753.4545454545455,230" fill="none" stroke="#b3261e" stroke-width="2" stroke-linejoin="round"/>
+<rect x="730.4545454545455" y="231.1" width="46" height="23.8" rx="6" fill="#ffffff" stroke="#b3261e" stroke-width="1.2"/>
+<text x="753.4545454545455" y="247.9" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">DO</text>
+<text x="753.4545454545455" y="272" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Defensa</text>
+<rect x="28" y="288" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="312" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Cada lliurament tanca una fita. Un capítol amb menys d&#x27;un 5 es torna a lliurar corregit a la fita següent.</text>
+</svg>

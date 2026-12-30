@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 468" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">D&#x27;on surt la nota</title>
+<desc id="d">Cada columna és un RA, amb l&#x27;amplada segons el seu pes: 15, 30, 30 i 25 per cent. Cada tros és un instrument. En total: lliuraments d&#x27;equip, 62,75 per cent; seguiment individual, 17,25, i defensa, 20.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="466" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">D&#x27;on surt la nota</text>
+<text x="83.8" y="78" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">RA1 · 15 %</text>
+<rect x="30" y="89" width="107.6" height="166.0" rx="5" fill="#e0f2f0" stroke="#00695c" stroke-width="1.4"/>
+<text x="83.8" y="177.0" font-size="14" fill="#00695c" text-anchor="middle" font-weight="600">E1 · 60 %</text>
+<rect x="30" y="257.0" width="107.6" height="54.0" rx="5" fill="#fdeedd" stroke="#a34700" stroke-width="1.4"/>
+<text x="83.8" y="289.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="600">SG · 20 %</text>
+<rect x="30" y="313.0" width="107.6" height="54.0" rx="5" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.4"/>
+<text x="83.8" y="345.0" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="600">DO · 20 %</text>
+<text x="251.2" y="78" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">RA2 · 30 %</text>
+<rect x="141.6" y="89" width="219.2" height="138.0" rx="5" fill="#e0f2f0" stroke="#00695c" stroke-width="1.4"/>
+<text x="251.2" y="163.0" font-size="14" fill="#00695c" text-anchor="middle" font-weight="600">E2 · 50 %</text>
+<rect x="141.6" y="229.0" width="219.2" height="26.0" rx="5" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.4"/>
+<text x="251.2" y="247.0" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="600">EV · 10 %</text>
+<rect x="141.6" y="257.0" width="219.2" height="54.0" rx="5" fill="#fdeedd" stroke="#a34700" stroke-width="1.4"/>
+<text x="251.2" y="289.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="600">SG · 20 %</text>
+<rect x="141.6" y="313.0" width="219.2" height="54.0" rx="5" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.4"/>
+<text x="251.2" y="345.0" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="600">DO · 20 %</text>
+<text x="474.4" y="78" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">RA3 · 30 %</text>
+<rect x="364.79999999999995" y="89" width="219.2" height="110.0" rx="5" fill="#e0f2f0" stroke="#00695c" stroke-width="1.4"/>
+<text x="474.4" y="149.0" font-size="14" fill="#00695c" text-anchor="middle" font-weight="600">E3 · 40 %</text>
+<rect x="364.79999999999995" y="201.0" width="219.2" height="68.0" rx="5" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.4"/>
+<text x="474.4" y="240.0" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="600">EV · 25 %</text>
+<rect x="364.79999999999995" y="271.0" width="219.2" height="40.0" rx="5" fill="#fdeedd" stroke="#a34700" stroke-width="1.4"/>
+<text x="474.4" y="296.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="600">SG · 15 %</text>
+<rect x="364.79999999999995" y="313.0" width="219.2" height="54.0" rx="5" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.4"/>
+<text x="474.4" y="345.0" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="600">DO · 20 %</text>
+<text x="679.0" y="78" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">RA4 · 25 %</text>
+<rect x="588.0" y="89" width="182.0" height="110.0" rx="5" fill="#e0f2f0" stroke="#00695c" stroke-width="1.4"/>
+<text x="679.0" y="149.0" font-size="14" fill="#00695c" text-anchor="middle" font-weight="600">E4 · 40 %</text>
+<rect x="588.0" y="201.0" width="182.0" height="68.0" rx="5" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.4"/>
+<text x="679.0" y="240.0" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="600">EV · 25 %</text>
+<rect x="588.0" y="271.0" width="182.0" height="40.0" rx="5" fill="#fdeedd" stroke="#a34700" stroke-width="1.4"/>
+<text x="679.0" y="296.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="600">SG · 15 %</text>
+<rect x="588.0" y="313.0" width="182.0" height="54.0" rx="5" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.4"/>
+<text x="679.0" y="345.0" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="600">DO · 20 %</text>
+<rect x="46" y="384" width="14" height="14" rx="3" fill="#6a3d9a"/>
+<text x="67" y="396" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Equip (E1–E4 i EV): 62,75 %</text>
+<rect x="330" y="384" width="14" height="14" rx="3" fill="#a34700"/>
+<text x="351" y="396" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Seguiment (SG): 17,25 %</text>
+<rect x="574" y="384" width="14" height="14" rx="3" fill="#b3261e"/>
+<text x="595" y="396" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Defensa (DO): 20 %</text>
+<rect x="28" y="384" width="14" height="14" rx="3" fill="#00695c"/>
+<rect x="28" y="410" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="434" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">L&#x27;àrea de cada tros és el que pesa a la nota final. Més d&#x27;un terç és individual. I cada RA ha d&#x27;arribar al 5.</text>
+</svg>

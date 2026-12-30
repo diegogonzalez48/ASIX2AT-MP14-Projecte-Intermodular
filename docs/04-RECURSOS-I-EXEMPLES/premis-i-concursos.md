@@ -13,7 +13,7 @@ El Projecte Intermodular es pot presentar a concursos externs. Participar-hi **n
 | **Premi Argó** (UAB) | Projecte | ⭐⭐ | Projecte **anònim**, qualificat amb excel·lent (60 pàgines recomanades) | Juny (referència 2026: 10 de juny) |
 | **Premis Recerca Jove (PRJ)** (Generalitat) | Treball de recerca | ⭐ | Treball del curs (alumnat de 14 a 23 anys) | Juliol – setembre, després del curs |
 | **Ciberhack** (Agència de Ciberseguretat de Catalunya i ENTI-UB) | Hackató | ⭐⭐⭐ | Participació presencial en equip | Anual |
-| **CatSkills → SpainSkills → EuroSkills / WorldSkills** · especialitats 39 *Suport de xarxes*, 53 *Cloud Computing* i 54 *Ciberseguretat* | Competició tècnica | ⭐⭐⭐ | Proves pràctiques | CatSkills: març de 2027 (Lleida) |
+| **CatSkills → SpainSkills → EuroSkills / WorldSkills** · especialitats 39 *Suport de xarxes*, 53 *Cloud Computing* i 54 *Ciberseguretat* | Competició tècnica | ⭐⭐⭐ | Proves pràctiques | CatSkills: 15–19 de març de 2027 (Lleida) |
 | **CTF de ciberseguretat** (INCIBE, universitats, ECSC) | Competició tècnica | ⭐⭐ | Reptes de seguretat en equip | Durant el curs |
 | **Premis DonaTIC** (Generalitat de Catalunya) | Reconeixement individual a dones | ⭐⭐⭐ | Candidatura d'una alumna a *Estudiant TIC · FP* | Candidatures al març–abril |
 
@@ -22,7 +22,7 @@ El Projecte Intermodular es pot presentar a concursos externs. Participar-hi **n
 | Quan | Oportunitat |
 | :--- | :--- |
 | Durant el curs | CTF de ciberseguretat (INCIBE, universitats) |
-| **Març de 2027** | **CatSkills** a Lleida (Palau de Vidre) |
+| **15–19 de març de 2027** | **CatSkills** a Lleida (Palau de Vidre), dins de la primera Fira d'Oficis |
 | Març – abril | Candidatures als **Premis DonaTIC** (referència 2026: fins al 29 d'abril) |
 | **Maig** | Presentació als **Premis Noves i Nous Professionals** (referència 2026: 11–31 de maig) |
 | **21 de maig de 2027 (10 h)** | Termini del **Premi UPC** |
@@ -146,7 +146,7 @@ Campionats de Formació Professional per especialitats. Els guanyadors de **CatS
 | **53 · Cloud Computing** | 545 · *Cloud Computing* | Virtualització, contenidors i serveis al núvol: 0374, 0375 |
 | **54 · Ciberseguretat** | 546 · *Cyber Security* | Bastionat, auditoria i resposta a incidents: C037, C038 |
 
-**Calendari 2026-27:** CatSkills al **març de 2027 a Lleida (Palau de Vidre)**, després SpainSkills i **EuroSkills Düsseldorf 2027**. WorldSkills es va fer a Xangai el 2026.
+**Calendari 2026-27:** CatSkills del **15 al 19 de març de 2027 a Lleida (Palau de Vidre)**, amb totes les especialitats alhora ([nota del Govern](https://govern.cat/gov/notes-premsa/866980/lleida-sera-al-marc-l-epicentre-de-l-fp-amb-la-primera-fira-d-oficis-la-seu-unica-dels-catskills-i-unes-jornades-sobre-l-horitzo-2030)), després SpainSkills i **EuroSkills Düsseldorf 2027**. WorldSkills es va fer a Xangai el 2026.
 
 **Preparació:** el laboratori de l'ABP (Proxmox, Cisco, OpenWrt, tallafocs, Zabbix) cobreix bona part de les proves. Les descripcions tècniques de cada especialitat a [worldskills.org](https://worldskills.org/) indiquen els continguts i el format de les proves. Com que CatSkills és al març, la preparació encaixa amb el 2n trimestre (Fita 3).
 

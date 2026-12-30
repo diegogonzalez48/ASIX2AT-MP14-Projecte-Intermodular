@@ -47,6 +47,8 @@ El **valor guanyat** combina abast, calendari i cost en una sola mesura. Fa serv
 
 Exemple: a la meitat del projecte, PV = 10.000 €, EV = 8.000 € i AC = 9.000 €. SPI = 0,8 (s'ha fet el 80 % del que tocava) i CPI = 0,89 (cada euro gastat ha produït 0,89 € de feina). El projecte va endarrerit i per sobre del pressupost.
 
+[![Corbes de valor planificat, cost real i valor guanyat fins avui](../assets/images/valor-guanyat.svg){ width="800" loading=lazy }](../assets/images/valor-guanyat.svg)
+
 ---
 
 ## 4.2 Defineix els indicadors de qualitat per realitzar l'avaluació
@@ -330,6 +332,8 @@ El perill de l'EV és com es mesura l'avanç. «Està al 90 %» no vol dir res. 
 Primer la conclusió i **què es necessita del lector**. El semàfor té criteri: verd, SPI i CPI ≥ 0,95; groc, entre 0,85 i 0,95; vermell, per sota de 0,85.
 
 ### Un SLA que es pugui complir
+
+[![Tres elements en sèrie donen un 99,2 %; dues línies en paral·lel, un 99,99 %](../assets/images/sla-serie.svg){ width="800" loading=lazy }](../assets/images/sla-serie.svg)
 
 Quan un servei depèn de diversos elements **en sèrie**, les disponibilitats es multipliquen:
 

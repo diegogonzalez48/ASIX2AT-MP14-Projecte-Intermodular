@@ -51,6 +51,8 @@ Per calcular-lo:
 
 Camí crític: **A → B → D → E** (6 dies). L'activitat C té un dia de marge.
 
+[![Xarxa d'activitats amb el camí crític A, B, D i E en vermell i l'activitat C amb un dia de folgança](../assets/images/cami-critic.svg){ width="800" loading=lazy }](../assets/images/cami-critic.svg)
+
 ### PERT: estimacions amb incertesa
 
 Quan la durada és incerta, el mètode **PERT** fa servir tres estimacions: optimista (O), més probable (M) i pessimista (P):
@@ -370,6 +372,8 @@ Comprometre's a 17 dies seria apostar a cara o creu. Al client se li ofereix el 
 
 ### Un pla de tall, hora a hora
 
+[![Línia de temps del tall, amb la decisió de seguir o tornar enrere a les 21:00](../assets/images/pla-tall.svg){ width="800" loading=lazy }](../assets/images/pla-tall.svg)
+
 Migració d'un servidor de fitxers un divendres:
 
 | Hora | Acció | Responsable | Verificació | Punt de decisió |
@@ -385,6 +389,8 @@ Migració d'un servidor de fitxers un divendres:
 L'**hora límit** es calcula cap enrere: si tornar al sistema antic costa dues hores i a les 23:00 tothom ha de poder treballar, la decisió no pot passar de les 21:00. S'ha d'escriure abans, perquè a mig tall tothom vol «provar una cosa més».
 
 ### Registre de riscos amb números
+
+[![Matriu de probabilitat i impacte amb els quatre riscos de la taula](../assets/images/matriu-riscos.svg){ width="800" loading=lazy }](../assets/images/matriu-riscos.svg)
 
 | Risc | Prob. (1–5) | Impacte (1–5) | Nivell | Resposta | Disparador |
 | :--- | :---: | :---: | :---: | :--- | :--- |

@@ -12,6 +12,8 @@ El mòdul té una durada total de **198 hores (6 hores setmanals × 33 setmanes)
 
 ## Calendari de fites
 
+[![Les quatre fites del curs sobre les 33 setmanes, amb els lliuraments E1 a E4, la memòria i la defensa](../assets/images/fites-curs.svg){ width="800" loading=lazy }](../assets/images/fites-curs.svg)
+
 | Fita | Setmanes | Hores | RA | Lliurament | Connexió amb l'ABP |
 | :--- | :---: | :---: | :---: | :--- | :--- |
 | **1 · Avantprojecte i anàlisi** | 1 – 5 | 30 h | RA1 | Avantprojecte + Capítol 1 (setm. 5) | Presentació de l'organització simulada; xarxa d'aula i Proxmox en marxa (0370, 0374). |

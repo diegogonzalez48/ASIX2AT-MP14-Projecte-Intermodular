@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 336" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">De la queixa a la prova</title>
+<desc id="d">Una queixa es converteix en necessitat, després en requeriment mesurable, després en una part del projecte i, al final, en una prova. Fins al requeriment no s&#x27;anomena cap tecnologia.</desc>
+<defs><marker id="f0b57a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b57a4"/></marker><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker></defs>
+<rect x="1" y="1" width="798" height="334" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">De la queixa a la prova</text>
+<rect x="28" y="104" width="132" height="104" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="94.0" y="142.0" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">Queixa</text>
+<text x="94.0" y="162.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">«Fem còpies,</text>
+<text x="94.0" y="180.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">crec»</text>
+<polyline points="162,156 179,156" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="181" y="104" width="132" height="104" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="247.0" y="132.5" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700">Necessitat</text>
+<text x="247.0" y="152.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Recuperar la</text>
+<text x="247.0" y="170.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">feina d&#x27;ahir en</text>
+<text x="247.0" y="188.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">menys de 4 h</text>
+<polyline points="315,156 332,156" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="334" y="104" width="132" height="104" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="400.0" y="142.0" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700">Requeriment</text>
+<text x="400.0" y="162.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">RPO ≤ 24 h</text>
+<text x="400.0" y="180.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">RTO ≤ 4 h</text>
+<polyline points="468,156 485,156" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="487" y="104" width="132" height="104" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="553.0" y="132.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Solució</text>
+<text x="553.0" y="152.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Còpies 3-2-1</text>
+<text x="553.0" y="170.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">i restauració</text>
+<text x="553.0" y="188.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">cada trimestre</text>
+<polyline points="621,156 638,156" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="640" y="104" width="132" height="104" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="706.0" y="132.5" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">Prova</text>
+<text x="706.0" y="152.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Restauració</text>
+<text x="706.0" y="170.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">cronometrada</text>
+<text x="706.0" y="188.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">i signada</text>
+<polyline points="28,96 28,86 466,86 466,96" fill="none" stroke="#a34700" stroke-width="2" stroke-linejoin="round"/>
+<text x="247.0" y="76" font-size="14" fill="#a34700" text-anchor="middle" font-weight="600">Encara no s&#x27;anomena cap producte</text>
+<polyline points="487,96 487,86 772,86 772,96" fill="none" stroke="#00695c" stroke-width="2" stroke-linejoin="round"/>
+<text x="629.5" y="76" font-size="14" fill="#00695c" text-anchor="middle" font-weight="600">Ara sí: tecnologia i evidència</text>
+<polyline points="706,214 706,236 247,236 247,214" fill="none" stroke="#0b57a4" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#f0b57a4)"/>
+<text x="476" y="256" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="400">la prova ha de respondre a la necessitat, no a la solució</text>
+<rect x="28" y="276" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="300" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Si una necessitat no té solució, falta alguna cosa. Si una solució no té necessitat, sobra.</text>
+</svg>

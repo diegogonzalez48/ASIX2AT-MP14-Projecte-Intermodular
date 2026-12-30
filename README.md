@@ -65,6 +65,10 @@ pip-compile --generate-hashes --strip-extras --allow-unsafe -o requirements.txt 
 pip-compile --generate-hashes --strip-extras --allow-unsafe -o .github/audit/requirements.txt .github/audit/requirements.in
 ```
 
+## Dibuixos
+
+Els dibuixos són a `docs/assets/images/` i es generen amb `python3 eines/dibuixos/genera.py` (només biblioteca estàndard), amb el mateix estil que MP07 i MP08. No es retoquen a mà: si canvia una taula (pesos, fites, exemples), cal canviar també la funció corresponent i tornar-los a generar. El web no carrega cap script ni cap CDN.
+
 ## Llicència
 
 [CC BY-SA 4.0](LICENSE) · Diego González

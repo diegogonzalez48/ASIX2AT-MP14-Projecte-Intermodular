@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 398" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">L&#x27;EDT: partir el projecte fins que es pugui estimar</title>
+<desc id="d">El projecte es divideix en gestió, xarxa, servidors, seguretat i formació i documentació. Xarxa i servidors es divideixen en paquets de treball.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="396" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">L&#x27;EDT: partir el projecte fins que es pugui estimar</text>
+<rect x="235" y="62" width="330" height="46" rx="9" fill="#f1f5f6" stroke="#17313a" stroke-width="1.6"/>
+<text x="400.0" y="90.0" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">1 · Renovació de la infraestructura</text>
+<polyline points="400,108 400,128" fill="none" stroke="#17313a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="94,128 706,128" fill="none" stroke="#17313a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="94,128 94,146" fill="none" stroke="#17313a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="28" y="146" width="132" height="54" rx="9" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="94.0" y="168.5" font-size="15" fill="#48606a" text-anchor="middle" font-weight="700">1.1</text>
+<text x="94.0" y="188.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Gestió</text>
+<polyline points="247,128 247,146" fill="none" stroke="#17313a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="181" y="146" width="132" height="54" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="247.0" y="168.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">1.2</text>
+<text x="247.0" y="188.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Xarxa</text>
+<polyline points="400,128 400,146" fill="none" stroke="#17313a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="334" y="146" width="132" height="54" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="400.0" y="168.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">1.3</text>
+<text x="400.0" y="188.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Servidors</text>
+<polyline points="553,128 553,146" fill="none" stroke="#17313a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="487" y="146" width="132" height="54" rx="9" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="553.0" y="168.5" font-size="15" fill="#48606a" text-anchor="middle" font-weight="700">1.4</text>
+<text x="553.0" y="188.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Seguretat</text>
+<polyline points="706,128 706,146" fill="none" stroke="#17313a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="640" y="146" width="132" height="54" rx="9" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="706.0" y="168.5" font-size="15" fill="#48606a" text-anchor="middle" font-weight="700">1.5</text>
+<text x="706.0" y="188.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Formació i doc.</text>
+<polyline points="189,200 189,242 199,242" fill="none" stroke="#00695c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="199" y="218" width="118" height="48" rx="6" fill="#ffffff" stroke="#00695c" stroke-width="1.5"/>
+<text x="258" y="237" font-size="13" fill="#00695c" text-anchor="middle" font-weight="700">1.2.1</text>
+<text x="258" y="255" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">VLAN i adreces</text>
+<polyline points="189,200 189,300 199,300" fill="none" stroke="#00695c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="199" y="276" width="118" height="48" rx="6" fill="#ffffff" stroke="#00695c" stroke-width="1.5"/>
+<text x="258" y="295" font-size="13" fill="#00695c" text-anchor="middle" font-weight="700">1.2.2</text>
+<text x="258" y="313" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Commutadors</text>
+<polyline points="342,200 342,242 352,242" fill="none" stroke="#00695c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="352" y="218" width="118" height="48" rx="6" fill="#ffffff" stroke="#00695c" stroke-width="1.5"/>
+<text x="411" y="237" font-size="13" fill="#00695c" text-anchor="middle" font-weight="700">1.3.1</text>
+<text x="411" y="255" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Hipervisor</text>
+<polyline points="342,200 342,300 352,300" fill="none" stroke="#00695c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="352" y="276" width="118" height="48" rx="6" fill="#ffffff" stroke="#00695c" stroke-width="1.5"/>
+<text x="411" y="295" font-size="13" fill="#00695c" text-anchor="middle" font-weight="700">1.3.2</text>
+<text x="411" y="313" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Migrar les VM</text>
+<text x="492" y="246" font-size="14" fill="#00695c" text-anchor="start" font-weight="600">Paquet de treball: es pot assignar a una</text>
+<text x="492" y="266" font-size="14" fill="#00695c" text-anchor="start" font-weight="600">persona, estimar en hores i donar per</text>
+<text x="492" y="286" font-size="14" fill="#00695c" text-anchor="start" font-weight="600">acabat sense discutir.</text>
+<rect x="28" y="338" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="362" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Regla del 100 %: el que no surt a l&#x27;arbre no s&#x27;estima ni es paga. Se solen oblidar la gestió i la documentació.</text>
+</svg>

@@ -6,13 +6,15 @@ La defensa oral té una durada màxima de **15 minuts d'exposició** seguits de 
     En equips de 2–3 persones, l'exposició pot arribar a **20 minuts**. Cada membre presenta una part, però **tothom ha de poder respondre sobre qualsevol part del projecte**: el tribunal adreça les preguntes a persones concretes i la nota de la defensa és individual.
 
 ## Estructura recomanada de la presentació (10–14 diapositives)
+
+[![Repartiment dels 15 minuts d'exposició i dels 5 de preguntes](../assets/images/defensa-temps.svg){ width="800" loading=lazy }](../assets/images/defensa-temps.svg)
 1. **Portada i *abstract* (1 min):** Títol del projecte, autoria, cicle (ASIX · Perfil Ciberseguretat) i centre. Presenta l'*abstract* en anglès en una diapositiva (30 s, `CA 2.10 (*)`).
 2. **Context i necessitat detectada · `RA1` (2 min):** Qui és l'empresa client, quins problemes tècnics/seguretat té i quin és l'objectiu del projecte.
 3. **Arquitectura de la solució · `RA2` (4 min):** Diagrama general de xarxa i sistemes (VLANs, tallafocs, servidors, serveis, monitoratge). Justificació de les decisions clau.
 4. **Viabilitat econòmica, ambiental i pressupost · `RA2` (2 min):** Resum de costos (maquinari, llicències, hores d'enginyeria), consum estimat i retorn/benefici per a l'empresa.
 5. **Planificació i Prevenció de Riscos · `RA3` (2 min):** Fases d'implantació (Gantt resumit) i mesures de seguretat laboral aplicades.
 6. **Qualitat, SLA i Continuïtat · `RA4` (2 min):** Indicadors de qualitat (disponibilitat, RPO/RTO), gestió d'incidències i còpies de seguretat.
-7. **Demostració / Evidències del laboratori (2 min):** Captures clau o demostració en directe dels serveis desplegats i auditats.
+7. **Demostració / Evidències del laboratori (1 min 30 s):** Captures clau o demostració en directe dels serveis desplegats i auditats.
 8. **Conclusions i línies futures (30 s):** Grau d'assoliment dels objectius i possibles ampliacions (alta disponibilitat, cloud híbrid, etc.).
 
 !!! tip "Preparar la demostració i les diapositives"

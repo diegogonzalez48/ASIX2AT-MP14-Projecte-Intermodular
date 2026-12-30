@@ -33,6 +33,8 @@ El mòdul 0379 no té estada a l'empresa associada, de manera que la qualificaci
 | **RA3** · Planificació de l'execució | | | 40 | | 25 | 15 | 20 | 100 |
 | **RA4** · Seguiment i control | | | | 40 | 25 | 15 | 20 | 100 |
 
+[![Pes de cada instrument dins de cada RA i a la nota final](../assets/images/nota-modul.svg){ width="800" loading=lazy }](../assets/images/nota-modul.svg)
+
 Les rúbriques de cada instrument són a:
 
 - [Rúbrica de la memòria tècnica](rubrica-memoria-tecnica.md) (E1–E4 i EV)

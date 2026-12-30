@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 344" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Quinze minuts, repartits</title>
+<desc id="d">Portada 1 minut, context 2, arquitectura 4, costos 2, planificació 2, qualitat 2, demostració 1 minut i mig i conclusions mig minut: 15 minuts. Després, 5 minuts de preguntes.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="342" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Quinze minuts, repartits</text>
+<rect x="29" y="66" width="35.2" height="58" rx="4" fill="#48606a" stroke="#48606a" stroke-width="1.5"/>
+<text x="46.6" y="101" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<rect x="66.2" y="66" width="72.4" height="58" rx="4" fill="#00695c" stroke="#00695c" stroke-width="1.5"/>
+<text x="102.4" y="101" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<rect x="140.60000000000002" y="66" width="146.8" height="58" rx="4" fill="#0b57a4" stroke="#0b57a4" stroke-width="1.5"/>
+<text x="214.00000000000003" y="101" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<rect x="289.40000000000003" y="66" width="72.4" height="58" rx="4" fill="#0b57a4" stroke="#0b57a4" stroke-width="1.5"/>
+<text x="325.6" y="101" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<rect x="363.80000000000007" y="66" width="72.4" height="58" rx="4" fill="#a34700" stroke="#a34700" stroke-width="1.5"/>
+<text x="400.00000000000006" y="101" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="438.20000000000005" y="66" width="72.4" height="58" rx="4" fill="#6a3d9a" stroke="#6a3d9a" stroke-width="1.5"/>
+<text x="474.40000000000003" y="101" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<rect x="512.6" y="66" width="53.800000000000004" height="58" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.5"/>
+<text x="539.5" y="101" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">7</text>
+<rect x="568.4" y="66" width="16.6" height="58" rx="4" fill="#48606a" stroke="#48606a" stroke-width="1.5"/>
+<text x="576.6999999999999" y="101" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">8</text>
+<rect x="591.0" y="66" width="181.0" height="58" rx="6" fill="#ffffff" stroke="#17313a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="679.0" y="92" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Preguntes</text>
+<text x="679.0" y="112" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">5 min</text>
+<text x="28.0" y="144" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">0</text>
+<text x="214.0" y="144" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">5 min</text>
+<text x="400.0" y="144" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">10 min</text>
+<text x="586.0" y="144" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">15 min</text>
+<text x="772.0" y="144" font-size="13" fill="#48606a" text-anchor="end" font-weight="400">20 min</text>
+<circle cx="41" cy="182" r="13" fill="#48606a"/>
+<text x="41" y="187" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="63" y="187" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Portada i abstract en anglès</text>
+<text x="379" y="187" font-size="14" fill="#48606a" text-anchor="end" font-weight="700">1 min</text>
+<circle cx="41" cy="209" r="13" fill="#00695c"/>
+<text x="41" y="214" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="63" y="214" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Context i necessitat · RA1</text>
+<text x="379" y="214" font-size="14" fill="#00695c" text-anchor="end" font-weight="700">2 min</text>
+<circle cx="41" cy="236" r="13" fill="#0b57a4"/>
+<text x="41" y="241" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="63" y="241" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Arquitectura de la solució · RA2</text>
+<text x="379" y="241" font-size="14" fill="#0b57a4" text-anchor="end" font-weight="700">4 min</text>
+<circle cx="41" cy="263" r="13" fill="#0b57a4"/>
+<text x="41" y="268" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="63" y="268" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Costos i sostenibilitat · RA2</text>
+<text x="379" y="268" font-size="14" fill="#0b57a4" text-anchor="end" font-weight="700">2 min</text>
+<circle cx="413" cy="182" r="13" fill="#a34700"/>
+<text x="413" y="187" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="435" y="187" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Planificació i PRL · RA3</text>
+<text x="751" y="187" font-size="14" fill="#a34700" text-anchor="end" font-weight="700">2 min</text>
+<circle cx="413" cy="209" r="13" fill="#6a3d9a"/>
+<text x="413" y="214" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<text x="435" y="214" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Qualitat, SLA i continuïtat · RA4</text>
+<text x="751" y="214" font-size="14" fill="#6a3d9a" text-anchor="end" font-weight="700">2 min</text>
+<circle cx="413" cy="236" r="13" fill="#b3261e"/>
+<text x="413" y="241" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">7</text>
+<text x="435" y="241" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Demostració</text>
+<text x="751" y="241" font-size="14" fill="#b3261e" text-anchor="end" font-weight="700">1 min 30 s</text>
+<circle cx="413" cy="263" r="13" fill="#48606a"/>
+<text x="413" y="268" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">8</text>
+<text x="435" y="268" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Conclusions</text>
+<text x="751" y="268" font-size="14" fill="#48606a" text-anchor="end" font-weight="700">30 s</text>
+<rect x="28" y="288" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="312" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">L&#x27;arquitectura és la part més llarga. La demostració és curta: assageu-la i porteu un vídeo de respatller.</text>
+</svg>
