@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 466" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Valor guanyat: dues preguntes amb tres línies</title>
+<desc id="d">A la data de control el pla preveia 10.000 euros de feina, se n&#x27;ha fet per valor de 8.000 i se n&#x27;han gastat 9.000. El projecte va endarrerit i per sobre del pressupost.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="464" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Valor guanyat: dues preguntes amb tres línies</text>
+<polyline points="84,380.0 560,380.0" fill="none" stroke="#c3d0d4" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="385.0" font-size="13" fill="#48606a" text-anchor="end" font-weight="400">0</text>
+<polyline points="84,308.8 560,308.8" fill="none" stroke="#c3d0d4" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="313.8" font-size="13" fill="#48606a" text-anchor="end" font-weight="400">4.000</text>
+<polyline points="84,237.6 560,237.6" fill="none" stroke="#c3d0d4" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="242.6" font-size="13" fill="#48606a" text-anchor="end" font-weight="400">8.000</text>
+<polyline points="84,166.4 560,166.4" fill="none" stroke="#c3d0d4" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="171.4" font-size="13" fill="#48606a" text-anchor="end" font-weight="400">12.000</text>
+<polyline points="84,95.19999999999999 560,95.19999999999999" fill="none" stroke="#c3d0d4" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="100.19999999999999" font-size="13" fill="#48606a" text-anchor="end" font-weight="400">16.000</text>
+<text x="28" y="68" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">Euros</text>
+<polyline points="84.0,380.0 98.8,379.3 113.6,377.4 128.4,374.3 143.2,370.0 158.0,364.7 172.8,358.4 187.6,351.1 202.4,343.0 217.2,334.0 232.0,324.4 246.8,314.0 261.6,303.1 276.4,291.6 291.2,279.7 306.0,267.4 320.8,254.7 335.6,241.7 350.4,228.6 365.2,215.3 380.0,202.0" fill="none" stroke="#0b57a4" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="380,202.0 389,193.9 398,185.8 407,177.7 416,169.7 425,161.7 434,153.8 443,146.0 452,138.3 461,130.8 470,123.3 479,116.0 488,108.9 497,102.0 506,95.2 515,88.7 524,82.4 533,76.3 542,70.5 551,64.9 560,59.7" fill="none" stroke="#0b57a4" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="84.0,380.0 98.8,379.4 113.6,377.7 128.4,374.9 143.2,371.0 158.0,366.2 172.8,360.5 187.6,354.0 202.4,346.7 217.2,338.6 232.0,329.9 246.8,320.6 261.6,310.8 276.4,300.5 291.2,289.7 306.0,278.6 320.8,267.2 335.6,255.6 350.4,243.7 365.2,231.8 380.0,219.8" fill="none" stroke="#b3261e" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="84.0,380.0 98.8,379.6 113.6,378.3 128.4,376.2 143.2,373.3 158.0,369.6 172.8,365.1 187.6,359.9 202.4,353.9 217.2,347.3 232.0,339.9 246.8,332.0 261.6,323.4 276.4,314.3 291.2,304.6 306.0,294.4 320.8,283.8 335.6,272.7 350.4,261.3 365.2,249.6 380.0,237.6" fill="none" stroke="#2e7d32" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="380,78 380,380" fill="none" stroke="#17313a" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="380" y="70" font-size="14" fill="#17313a" text-anchor="middle" font-weight="700">avui</text>
+<text x="380" y="402" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">temps</text>
+<circle cx="380" cy="202.0" r="6" fill="#0b57a4"/>
+<circle cx="380" cy="219.8" r="6" fill="#b3261e"/>
+<circle cx="380" cy="237.6" r="6" fill="#2e7d32"/>
+<rect x="584" y="94" width="188" height="74" rx="8" fill="#ffffff" stroke="#0b57a4" stroke-width="1.8"/>
+<text x="678" y="116" font-size="16" fill="#0b57a4" text-anchor="middle" font-weight="700">PV · 10.000 €</text>
+<text x="678" y="137" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">la feina que</text>
+<text x="678" y="155" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">tocava haver fet</text>
+<rect x="584" y="186" width="188" height="74" rx="8" fill="#ffffff" stroke="#b3261e" stroke-width="1.8"/>
+<text x="678" y="208" font-size="16" fill="#b3261e" text-anchor="middle" font-weight="700">AC · 9.000 €</text>
+<text x="678" y="229" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">el que s&#x27;ha</text>
+<text x="678" y="247" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">gastat</text>
+<rect x="584" y="278" width="188" height="74" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="678" y="300" font-size="16" fill="#2e7d32" text-anchor="middle" font-weight="700">EV · 8.000 €</text>
+<text x="678" y="321" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">la feina feta</text>
+<text x="678" y="339" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">de veritat</text>
+<rect x="28" y="412" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="436" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Anem tard? EV − PV = −2.000 €: sí.   Gastem massa? EV − AC = −1.000 €: també.</text>
+</svg>

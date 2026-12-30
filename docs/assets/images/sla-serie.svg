@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 414" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Per què tres peces bones fan un servei pitjor</title>
+<desc id="d">En sèrie, 99,5 per 99,9 per 99,8 per cent dona 99,2 per cent, uns 345 minuts d&#x27;aturada en 30 dies. En paral·lel, dues línies del 99 per cent donen 99,99 per cent si fallen de manera independent.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker></defs>
+<rect x="1" y="1" width="798" height="412" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Per què tres peces bones fan un servei pitjor</text>
+<text x="28" y="72" font-size="16" fill="#b3261e" text-anchor="start" font-weight="700">En sèrie: han de funcionar totes</text>
+<rect x="28" y="88" width="132" height="58" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="94.0" y="112.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Línia</text>
+<text x="94.0" y="132.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">99,5 %</text>
+<polyline points="160,117 192,117" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="196" y="88" width="132" height="58" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="262.0" y="112.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Tallafoc</text>
+<text x="262.0" y="132.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">99,9 %</text>
+<polyline points="328,117 360,117" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="364" y="88" width="132" height="58" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="430.0" y="112.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Servidor</text>
+<text x="430.0" y="132.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">99,8 %</text>
+<polyline points="496,117 528,117" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="532" y="82" width="240" height="70" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="652.0" y="112.5" font-size="20" fill="#b3261e" text-anchor="middle" font-weight="700">99,2 %</text>
+<text x="652.0" y="132.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">345 minuts aturats al mes</text>
+<polyline points="28,176 772,176" fill="none" stroke="#c3d0d4" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="28" y="206" font-size="16" fill="#2e7d32" text-anchor="start" font-weight="700">En paral·lel: n&#x27;hi ha prou amb una</text>
+<rect x="196" y="222" width="150" height="56" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="271.0" y="245.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Línia A</text>
+<text x="271.0" y="265.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">99 %</text>
+<polyline points="130,285 160,285 160,250 190,250" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="346,250 400,250 400,285 526,285" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="196" y="292" width="150" height="56" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="271.0" y="315.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Línia B</text>
+<text x="271.0" y="335.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">99 %</text>
+<polyline points="130,285 160,285 160,320 190,320" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="346,320 400,320 400,285 526,285" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="28" y="260" width="102" height="50" rx="9" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="79.0" y="290.0" font-size="15" fill="#48606a" text-anchor="middle" font-weight="700">Oficina</text>
+<rect x="532" y="250" width="240" height="70" rx="9" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="652.0" y="280.5" font-size="20" fill="#2e7d32" text-anchor="middle" font-weight="700">99,99 %</text>
+<text x="652.0" y="300.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">si fallen per separat</text>
+<rect x="28" y="362" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="386" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Dues línies pel mateix tub no són redundància: una excavadora les talla totes dues.</text>
+</svg>

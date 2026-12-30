@@ -155,6 +155,8 @@ Una oportunitat és una **necessitat que encara no està ben resolta** i per la 
 
 ### Relacionar necessitat i projecte
 
+[![De la queixa a la necessitat, el requeriment, la solució i la prova](../assets/images/necessitat-prova.svg){ width="800" loading=lazy }](../assets/images/necessitat-prova.svg)
+
 Una **matriu de traçabilitat** relaciona cada necessitat detectada amb la part del projecte que la resol. Permet comprovar que **no queda cap necessitat sense resposta** i que **no hi ha cap part del projecte que no respongui a cap necessitat** (sobredimensionament).
 
 | Necessitat | Part del projecte que la resol | Com es comprovarà |

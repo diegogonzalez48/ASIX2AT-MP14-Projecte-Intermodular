@@ -16,6 +16,8 @@ Aquest projecte és la teva **carta de presentació professional** davant d'empr
 
 ## 🏗️ Connexió amb l'ABP Sincronitzat de 2n d'ASIX
 
+[![Els cinc mòduls tècnics de 2n alimenten el projecte 0379, organitzat en quatre RA](assets/images/abp-mapa.svg){ width="800" loading=lazy }](assets/images/abp-mapa.svg)
+
 El projecte no és un document teòric aïllat: s'alimenta i dona sentit a tota l'arquitectura que desplegues al laboratori de 2n curs:
 - **`0370` · Planificació i administració de xarxes (MP07):** Disseny lògic/físic, VLANs, encaminament, WiFi corporativa i seguretat perimetral.
 - **`0374` · Administració de sistemes operatius (MP06):** Virtualització (Proxmox VE), serveis de directori, interoperabilitat híbrida i automatització.

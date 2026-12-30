@@ -10,7 +10,7 @@ Construeix el diagrama de Gantt a partir d'aquesta taula (GanttProject, ProjectL
 | **T02** | *(Ex. Instal·lació de Proxmox VE)* | T01 | | | | |
 | **T03** | *(Ex. Migració de dades)* | T02 | | | | *(Ex. Finestra de tall autoritzada per direcció)* |
 
-![Diagrama de Gantt d'exemple: T01 Rack i cablejat (3 dies), T02 Proxmox VE (2 dies) i T03 Migració de dades (2 dies, camí crític), sense caps de setmana](../assets/images/gantt-exemple.svg)
+[![Diagrama de Gantt d'exemple: T01, T02 i T03 en cadena, totes tres crítiques, sense treballar el cap de setmana](../assets/images/gantt-exemple.svg){ width="800" loading=lazy }](../assets/images/gantt-exemple.svg)
 
 ??? example "Codi Mermaid del diagrama"
     Podeu enganxar-lo a [Mermaid Live](https://mermaid.live/) o a la memòria si l'editor admet Mermaid.
@@ -23,8 +23,8 @@ Construeix el diagrama de Gantt a partir d'aquesta taula (GanttProject, ProjectL
         tickInterval 1day
         excludes    weekends
         section Infraestructura
-        T01 Rack i cablejat      :t01, 2027-01-11, 3d
-        T02 Proxmox VE           :t02, after t01, 2d
+        T01 Rack i cablejat      :crit, t01, 2027-01-11, 3d
+        T02 Proxmox VE           :crit, t02, after t01, 2d
         section Serveis
         T03 Migració de dades    :crit, t03, after t02, 2d
     ```

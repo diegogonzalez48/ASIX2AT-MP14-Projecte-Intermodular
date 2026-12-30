@@ -142,6 +142,8 @@ L'**EDT** (en anglès, *WBS*) descompon el projecte en parts cada vegada més pe
   1.5 Formació i documentació
 ```
 
+[![La mateixa EDT dibuixada com un arbre de tres nivells](../assets/images/edt-arbre.svg){ width="800" loading=lazy }](../assets/images/edt-arbre.svg)
+
 !!! tip "Regla del 100 %"
     L'EDT ha d'incloure el 100 % del treball del projecte, també la gestió, les proves, la formació i la documentació. Les tasques que no surten a l'EDT no s'estimen ni es paguen.
 

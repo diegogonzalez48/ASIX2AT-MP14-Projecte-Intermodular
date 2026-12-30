@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 366" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">El tall de divendres, i l&#x27;hora de no tornar enrere</title>
+<desc id="d">17:30 còpia final i restauració de prova; 18:30 bloqueig; 18:45 última sincronització; 20:00 noms i permisos; 21:00 decisió; 21:30 còpies al servidor nou. Tornar enrere costa dues hores i a les 23:00 tothom ha de poder treballar.</desc>
+<defs><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="364" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">El tall de divendres, i l&#x27;hora de no tornar enrere</text>
+<polyline points="60.0,180 487.0,180" fill="none" stroke="#00695c" stroke-width="7" stroke-linejoin="round"/>
+<polyline points="487.0,180 731.0,180" fill="none" stroke="#c3d0d4" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="60.0" cy="180" r="8" fill="#ffffff" stroke="#00695c" stroke-width="3.5"/>
+<polyline points="60.0,170 60.0,148" fill="none" stroke="#00695c" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="28.0" y="102" font-size="15" fill="#00695c" text-anchor="start" font-weight="700">17:30</text>
+<text x="28.0" y="121" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Còpia final</text>
+<text x="28.0" y="139" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">i restaurar-la</text>
+<circle cx="182.0" cy="180" r="8" fill="#ffffff" stroke="#00695c" stroke-width="3.5"/>
+<polyline points="182.0,190 182.0,206" fill="none" stroke="#00695c" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="182.0" y="222" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">18:30</text>
+<text x="182.0" y="241" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">Bloquejar</text>
+<text x="182.0" y="259" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">l&#x27;escriptura</text>
+<circle cx="212.5" cy="180" r="8" fill="#ffffff" stroke="#00695c" stroke-width="3.5"/>
+<polyline points="212.5,170 212.5,148" fill="none" stroke="#00695c" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="212.5" y="102" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">18:45</text>
+<text x="212.5" y="121" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">Última</text>
+<text x="212.5" y="139" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">sincronització</text>
+<circle cx="365.0" cy="180" r="8" fill="#ffffff" stroke="#00695c" stroke-width="3.5"/>
+<polyline points="365.0,190 365.0,206" fill="none" stroke="#00695c" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="365.0" y="222" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">20:00</text>
+<text x="365.0" y="241" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">Canviar noms</text>
+<text x="365.0" y="259" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">i permisos</text>
+<circle cx="548.0" cy="180" r="8" fill="#ffffff" stroke="#00695c" stroke-width="3.5"/>
+<polyline points="548.0,190 548.0,206" fill="none" stroke="#00695c" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="548.0" y="222" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">21:30</text>
+<text x="548.0" y="241" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">Còpies al</text>
+<text x="548.0" y="259" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">servidor nou</text>
+<path d="M487.0 156L511.0 180L487.0 204L463.0 180z" fill="#b3261e"/>
+<text x="487.0" y="187" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">?</text>
+<text x="487.0" y="104" font-size="17" fill="#b3261e" text-anchor="middle" font-weight="700">21:00</text>
+<text x="487.0" y="124" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="600">Seguir o</text>
+<text x="487.0" y="142" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="600">tornar enrere?</text>
+<circle cx="731.0" cy="180" r="8" fill="#17313a"/>
+<text x="731.0" y="140" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">23:00</text>
+<text x="731.0" y="160" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400">A punt</text>
+<polyline points="517.0,80 731.0,80" fill="none" stroke="#b3261e" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#fb3261e)" marker-start="url(#fb3261e)"/>
+<text x="624.0" y="70" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="600">tornar enrere: 2 h</text>
+<rect x="28" y="284" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="308" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">L&#x27;hora límit es calcula cap enrere: 23:00 menys 2 h = 21:00. S&#x27;escriu abans de començar, perquè a mig tall</text>
+<text x="44" y="330" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">tothom vol «provar una cosa més». I si la restauració de les 17:30 falla, no es comença.</text>
+</svg>
